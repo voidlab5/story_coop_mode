@@ -2,8 +2,8 @@
 
 Built on **ReVIved-MP** for **LarpCity v1.4-rc.1** (`game_scarlett_master.exe` Xbox Series `1.0.2.1`), tailored for 2-player online Story Mode co-op with independent cameras, automatic **Jason + Lucia** protagonist roles, and a **shared savegame**.
 
-## Baseline Savegame
-Pre-packaged with your **`Afternoon Delight`** (`SARC0005`, `2026-12-16 01:47:10`) savegame as Revision #1 (`shared-save/baseline-save.zip`).
+## Shared Savegame
+Pick any of your LarpCity save slots (or an existing co-op campaign `.zip`) in the launcher's **Saves** tab — the launcher packages it into `shared-save\current.zip` automatically.
 - Both you and your friend keep your own personal saves untouched — the launchers back up your personal saves to `Larp\save-backups\personal-*\` before activating Story Co-op, and **`Restore-Personal-Saves.cmd`** switches you back anytime.
 - Your personal graphics/audio/control settings (`SettingsProfileSettings`) stay on your own PC: they are not part of the shared save.
 - If LarpCity holds a newer save than the shared one (the game was closed right after saving, or you played alone meanwhile), **Host & Play** asks which of the two goes on. The other one is kept in `shared-save\backups\`.
@@ -83,7 +83,7 @@ You have **three seamless ways** to play solo-character missions:
 - **Every frame with its own time.** What a game sends is what one of its frames had, with that frame's time, so it moves evenly on the other PC also when the games run at 25 to 35 frames a second.
 - **A lost connection comes back by itself.** After 10 seconds of silence (at once when the server was started again) the game says so, and you are back in as soon as the Host can be reached; nobody has to start the game again.
 - **The Story Host is the one on the PC the server runs on,** whoever is in first, until they pass it on with `/passhost`. A friend who is in alone plays in their own world, and their saves are not shared. A save made meanwhile is fetched then.
-- **The pause menu doesn't stop the world.** While you are connected, the game goes on behind the pause menu and the map, on both PCs: the other player stays where they are, traffic drives on, and your character or car doesn't take your menu input. You can be hurt meanwhile, so stop somewhere safe. Without a connection the menu pauses as always. To have it pause in co-op too, set `REVIVED_MENU_PAUSES=1` before starting the launcher.
+- **The pause menu stops the world when alone, and keeps it running when a friend is connected (0.9.4).** While you are not connected or hosting solo, pause stops the world as usual. While another player is connected, opening the pause menu, map, or settings on either PC keeps the world running for both (traffic drives on, your partner keeps moving, and your character/car ignores menu input). If your friend joins while you are already paused, the world starts running again with your menu still open; when they leave, pause stops the world again. You can be hurt while the world runs behind the menu, so stop somewhere safe. To always pause in co-op too, set `REVIVED_MENU_PAUSES=1` before starting the launcher.
 - **Both PCs need the same version.** The server turns away a friend whose first two version numbers differ (0.8 and 0.9 don't mix).
 
 ## Logs: Finding Out Why the Two Games Differ

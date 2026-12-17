@@ -54,13 +54,30 @@ $FriendZip = Join-Path $Dist 'StoryCoop-Friend-Kit.zip'
 if (Test-Path $FriendZip) { Remove-Item $FriendZip -Force }
 Compress-Archive -Path (Join-Path $FriendKit '*') -DestinationPath $FriendZip -Force
 
+# Zip a clean Host-Kit for public sharing (no personal saves, logs, launcher state, or live password)
+$HostZip = Join-Path $Dist 'StoryCoop-Host-Kit.zip'
+$HostStage = Join-Path $Dist '.host-kit-stage'
+if (Test-Path $HostStage) { Remove-Item $HostStage -Recurse -Force }
+New-Item -ItemType Directory -Path (Join-Path $HostStage 'mods') -Force | Out-Null
+New-Item -ItemType Directory -Path (Join-Path $HostStage 'presets') -Force | Out-Null
+Copy-Item $LauncherSrc (Join-Path $HostStage 'StoryCoop-Launcher.exe') -Force
+Copy-Item $DllSrc (Join-Path $HostStage 'mods\story-coop.dll') -Force
+Copy-Item $SrvSrc (Join-Path $HostStage 'story-coop-server.exe') -Force
+if (Test-Path $Locations) { Copy-Item $Locations (Join-Path $HostStage 'presets\locations.tsv') -Force }
+foreach ($f in @('Host-StoryCoop.cmd','Host-StoryCoop.ps1','Restore-Personal-Saves.cmd','Restore-Personal-Saves.ps1','STORY-COOP-README.md','story-coop-server.toml')) {
+    Copy-Item (Join-Path $Kit $f) (Join-Path $HostStage $f) -Force
+}
+if (Test-Path $HostZip) { Remove-Item $HostZip -Force }
+Compress-Archive -Path (Join-Path $HostStage '*') -DestinationPath $HostZip -Force
+Remove-Item $HostStage -Recurse -Force
+
 # Print SHA-256 summary
 Write-Host "=== Packaged Story Co-op Release Kits ===" -ForegroundColor Green
 foreach ($p in @(
     (Join-Path $HostKit 'StoryCoop-Launcher.exe'),
     (Join-Path $HostKit 'mods\story-coop.dll'),
     (Join-Path $HostKit 'story-coop-server.exe'),
-    (Join-Path $HostKit 'shared-save\baseline-save.zip'),
+    $HostZip,
     $FriendZip
 )) {
     $h = (Get-FileHash $p -Algorithm SHA256).Hash
