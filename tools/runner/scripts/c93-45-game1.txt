@@ -1,0 +1,125 @@
+ready viewer
+wait 3
+align 20
+report a0
+world a0
+vstat a0
+door open 1
+until 2
+vstat a1
+until 6
+vstat a2
+door shut 1
+until 9
+vstat a3
+until 12
+leave_car
+until 16
+kill
+until 34
+report respawned
+world r
+until 40
+traffic r0
+npcs r0
+until 50
+traffic r1
+npcs r1
+door open 0 near
+until 55
+vstat d1
+until 60
+traffic r2
+npcs r2
+until 70
+traffic r3
+npcs r3
+cars 90 p70
+until 80
+traffic r4
+npcs r4
+until 90
+traffic r5
+npcs r5
+door open 2 near
+until 95
+vstat d2
+until 100
+traffic r6
+npcs r6
+until 110
+traffic r7
+npcs r7
+until 120
+traffic r8
+npcs r8
+door break 1 near
+until 125
+vstat d3
+until 130
+traffic r9
+npcs r9
+until 140
+traffic r10
+npcs r10
+until 150
+traffic r11
+npcs r11
+until 160
+traffic r12
+npcs r12
+pedscan shot 12
+until 170
+traffic r13
+npcs r13
+until 180
+traffic r14
+npcs r14
+cars 90 p180
+until 190
+traffic r15
+npcs r15
+until 200
+traffic r16
+npcs r16
+door damage 0 near
+until 205
+vstat d4
+until 210
+traffic r17
+npcs r17
+until 220
+traffic r18
+npcs r18
+until 230
+traffic r19
+npcs r19
+until 240
+traffic r20
+npcs r20
+door fix 0 near
+until 245
+vstat d5
+until 250
+traffic r21
+npcs r21
+until 260
+traffic r22
+npcs r22
+cars 90 p260
+until 270
+traffic r23
+npcs r23
+until 280
+traffic r24
+npcs r24
+until 290
+traffic r25
+npcs r25
+until 300
+traffic r26
+npcs r26
+until 310
+report end
+world end
+vstat end

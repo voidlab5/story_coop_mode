@@ -1,0 +1,3 @@
+# gunner 5 m in front of the Chapter 3 spawn, facing it (A78 visible-shot test)
+0 -949.93 -1839.04 2.2 2.670 0
+300 -949.93 -1839.04 2.2 2.670 0

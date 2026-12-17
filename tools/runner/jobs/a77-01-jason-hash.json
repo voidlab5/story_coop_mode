@@ -1,0 +1,42 @@
+{
+ "console": "series-s",
+ "max_seconds": 200,
+ "screenshot_every": 0,
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.31-a1-model.dll"
+ ],
+ "env": {
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_GAME_THREAD": "0",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_SERVER": "127.0.0.1:52721"
+ },
+ "bot": {
+  "bin": "revived-0.0.31-a1-model",
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "63B425611A579030908ECC3E67B4EEE01C507976EE1011A0948E51580397D418",
+   "revived-bot.exe": "AA9C7D91A559F23AE9EE39955F03EE41359A039F20CAD4608964A5944E900618"
+  },
+  "port": 52721,
+  "bots": [
+   {
+    "name": "bot1",
+    "path": "paths\\boat-walk-1.txt"
+   }
+  ]
+ },
+ "id": "a77-01-jason-hash",
+ "about": "A77: log the boat save's player model hash (Jason)",
+ "world_seconds": 25,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\0009000000000001.zip",
+ "actions": [
+  {
+   "at": 15,
+   "shot": "s15"
+  }
+ ]
+}

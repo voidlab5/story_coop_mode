@@ -1,0 +1,85 @@
+{
+ "id": "a92-07-aim-boat",
+ "about": "A92 aim task on the boat save (free roam on foot after the 21 s cutscene; the cpt3 save sat in its parking cinematic in a92-01/04 so the probe never started). REVIVED_GREY=aim: probe time counts from the first interactive frame; from 14 s the gunner body walks to 3.5 m in front of us with TASK_GO_TO_COORD_WHILE_AIMING_AT_COORD aiming at us, from 45 s it aims 12 m to our right. DLL revived-0.0.49-a92grey2 (8a8fff8c...5b4e).",
+ "console": "series-s",
+ "max_seconds": 360,
+ "world_seconds": 105,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\0009000000000001.zip",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.49-a92grey2.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52787",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_GREY": "aim"
+ },
+ "bot": {
+  "bin": "revived-0.0.49-a90",
+  "port": 52787,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "A76664D3A0378799F2EAF412188AA858E582D7498C8BB80F183D084F25655192",
+   "revived-bot.exe": "15D819590B79DC484D1F27709BF031EA59FB346D083CA4054B89E0FD47E54510"
+  },
+  "bots": [
+   {
+    "name": "gunner",
+    "circle": "-2350,-5528,7",
+    "weapon": "7f0243fe",
+    "model": "1545b75d",
+    "outfit": "025f155a:1155669136,0a10293e:1155669136,1aa4451f:1155669136,1ffa54dc:1155669136,25789079:1155669136,32fe9e34:1155669136,38c92bd2:1155669136,404369b4:1155669136,4763f298:1155669136,55a08b23:1155669136,5d08bce5:1155669136,6f26d753:1155669136,76978833:1155669136,7d49e472:866041274,879757f2:1155669136,90355d25:1155669136,97cea2b6:1155669136,9b355f82:1155669136,9bb292b4:1155669136,af03009b:1155669136,af85056d:1155669136,b0d52151:1155669136,b2024167:1155669136,b543c553:1155669136,b9bab173:1155669136,bb795106:1155669136,bdbfef4d:1155669136,bf43d9dd:1155669136,c8c73da0:1155669136,ca00e972:1155669136,8595c4c1:1155669136,6bfbdc1a:1155669136,e2e1e38b:1155669136,5f119040:506398772,683e9b0a:1155669136,afec22c6:1155669136,f454bfe1:1832015068"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 30,
+   "shot": "s030"
+  },
+  {
+   "at": 40,
+   "shot": "s040"
+  },
+  {
+   "at": 46,
+   "shot": "s046"
+  },
+  {
+   "at": 52,
+   "shot": "s052"
+  },
+  {
+   "at": 58,
+   "shot": "s058"
+  },
+  {
+   "at": 64,
+   "shot": "s064"
+  },
+  {
+   "at": 72,
+   "shot": "s072"
+  },
+  {
+   "at": 78,
+   "shot": "s078"
+  },
+  {
+   "at": 84,
+   "shot": "s084"
+  },
+  {
+   "at": 92,
+   "shot": "s092"
+  },
+  {
+   "at": 100,
+   "shot": "s100"
+  }
+ ]
+}

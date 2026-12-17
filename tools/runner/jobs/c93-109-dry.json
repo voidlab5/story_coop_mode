@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.75-c1016.dll"
+ ],
+ "id": "c93-109-dry",
+ "max_seconds": 560,
+ "world_seconds": 260,
+ "screenshot_every": 0,
+ "about": "Check of 0.0.75 (client c1016): read_outfit now skips a ped that is not in the pool or has no clothing component (A126: both joiners' games went down in the outfit capture as ambient hosts in the 0.0.73 test). The host's NPC outfits must still go out and the copies on game 2 be dressed: npcs e (outfits compared / exact), no exception.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52936",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.73-c1015",
+  "port": 52936,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "C3E1D86B6925B32E8BB73140ACFB86F60FD0B5A95804ED08CA1F528857BBBE5D",
+   "revived-bot.exe": "D356157A1B9D1A57EDD7F51656B53FEFCD2FA6EE7167366824F9A86FA47EA66F"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

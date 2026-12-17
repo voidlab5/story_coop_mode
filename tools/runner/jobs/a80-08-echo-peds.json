@@ -1,0 +1,80 @@
+{
+ "id": "a80-08-echo-peds",
+ "about": "A80 receiver peds: REVIVED_TEST_AMBIENT_ECHO=1 + REVIVED_AMBIENT_PEDS=1: copies of nearby on-foot peds (6 m to their right) walk with them; screenshots after looking down/around show what an undressed created ped looks like",
+ "console": "series-s",
+ "max_seconds": 300,
+ "world_seconds": 70,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.48-a80peds.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52737",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_GAME_THREAD": "0",
+  "REVIVED_TEST_AMBIENT_ECHO": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "bot": {
+  "bin": "revived-0.0.41-rel",
+  "port": 52737,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "7212EA7CA87BA37AFFB07C31FC867E621ECA59D03D8AAEFE9BCCD84DA56D5733",
+   "revived-bot.exe": "F4D96476A950F859CCA63B67B0B7D2C3901893D1B323F0F94BE87E9F8759884D"
+  },
+  "bots": [
+   {
+    "name": "jason",
+    "circle": "-948.0,-1840.0,2.2"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 20,
+   "mouse_dx": 0,
+   "mouse_dy": -250
+  },
+  {
+   "at": 24,
+   "shot": "s24"
+  },
+  {
+   "at": 26,
+   "mouse_dx": 600,
+   "mouse_dy": 0
+  },
+  {
+   "at": 30,
+   "shot": "s30"
+  },
+  {
+   "at": 32,
+   "mouse_dx": 600,
+   "mouse_dy": 0
+  },
+  {
+   "at": 36,
+   "shot": "s36"
+  },
+  {
+   "at": 38,
+   "mouse_dx": 600,
+   "mouse_dy": 0
+  },
+  {
+   "at": 42,
+   "shot": "s42"
+  },
+  {
+   "at": 55,
+   "shot": "s55"
+  }
+ ]
+}

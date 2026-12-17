@@ -1,0 +1,60 @@
+{
+ "id": "a86-04-paint-write",
+ "about": "A86: mode 4 writes red (+0x1e4) and blue (+0x1f0) into the shader params of the car the player is in (spawned test car, as in a86-01), every 2 s from 8 s on; screenshots before/after show whether the body colour changes",
+ "console": "series-s",
+ "max_seconds": 300,
+ "world_seconds": 60,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.48-a86write.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52737",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_GAME_THREAD": "0",
+  "REVIVED_PAINT_PROBE": "4",
+  "REVIVED_TEST_SPAWN_CAR": "bc7992d1,-967.3,-1835.9,2.3,2.72,10"
+ },
+ "bot": {
+  "bin": "revived-0.0.41-rel",
+  "port": 52737,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "7212EA7CA87BA37AFFB07C31FC867E621ECA59D03D8AAEFE9BCCD84DA56D5733",
+   "revived-bot.exe": "F4D96476A950F859CCA63B67B0B7D2C3901893D1B323F0F94BE87E9F8759884D"
+  },
+  "bots": [
+   {
+    "name": "jason",
+    "circle": "-948.0,-1840.0,2.2"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 14,
+   "shot": "s14"
+  },
+  {
+   "at": 22,
+   "shot": "s22"
+  },
+  {
+   "at": 30,
+   "shot": "s30"
+  },
+  {
+   "at": 40,
+   "shot": "s40"
+  },
+  {
+   "at": 50,
+   "shot": "s50"
+  }
+ ]
+}

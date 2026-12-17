@@ -1,0 +1,48 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.69-c996.dll"
+ ],
+ "id": "c93-80-dry",
+ "max_seconds": 420,
+ "world_seconds": 120,
+ "screenshot_every": 0,
+ "about": "A123 object sync (client and server c995, 0.0.69, new event WorldObject): both games are put inside the jewellery store. Game 1 breaks display cases (objtest frag) and marks them looted (objtest loot) on its own game; game 2 must show the same objects broken / looted (rec: obj changed on game 2, objsync counters on both).",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52891",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999",
+   "REVIVED_TEST_WATCH_OFF": "1"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.69-c995",
+  "port": 52891,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "3C20EFC4689A95812B7FCEB6522542F673093B683D8CD628CE80B65C19BE0868",
+   "revived-bot.exe": "36E12A8F84D914BAD3A7B2F74E96ECE775C411E6C5F9F769E2AC4D2B29D51BF6"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

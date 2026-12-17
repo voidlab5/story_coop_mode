@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.88-c1026.dll"
+ ],
+ "id": "c93-121-dry",
+ "max_seconds": 640,
+ "world_seconds": 170,
+ "screenshot_every": 0,
+ "about": "0.0.88 store rerun: game 2 lands on the floor (goto fix), god mode. Pass: no own peds next to copies (ownpeds), rogue_copies counts any copy that fought, game 2 alive; threats_sent on game 2 and threats_applied on game 1 when game 2 aims (fire f1/f1b), copies give in (npcs, shots); counter case objtest bones on game 2 (shots s3/s4) and the host applying it (REVIVED_OBJ_BONES=1).",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52937",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1",
+  "REVIVED_OBJ_BONES": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.88-c1026",
+  "port": 52937,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "CB53C7B7E91380F7B82AF078D32CAB7AE6CE79F946CB8EDF87BAFB57125E79FC",
+   "revived-bot.exe": "6A0DC13D45986261D33FACB642BFF45401B3169468C13D6B8DAE17DA0FE4A188"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

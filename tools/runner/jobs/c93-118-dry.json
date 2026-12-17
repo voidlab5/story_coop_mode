@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.85-c1023.dll"
+ ],
+ "id": "c93-118-dry",
+ "max_seconds": 560,
+ "world_seconds": 130,
+ "screenshot_every": 0,
+ "about": "0.0.85: both players sit still in their cars at the save's spot (the tester: the host's standing car did burnouts on the other screen). Pass: on game 2 the copy of game 1's car is left alone (car_blocked_ticks or car_rest_ticks rising, car_err stays), screenshot still. Also every body's PvP group is not a448ef1c (bodyaim diag) on both games.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52937",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.85-c1023",
+  "port": 52937,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "537F8F299D4EB1A123BCDE3595772E7C11A332DC697787D53B995FCB1C2C7A87",
+   "revived-bot.exe": "D175CDEBC9CDEF62922D99D5B411723B5094CF71BDF97CEB3681EC66502C6190"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

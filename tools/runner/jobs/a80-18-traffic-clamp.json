@@ -1,0 +1,48 @@
+{
+ "id": "a80-18-traffic-clamp",
+ "about": "A80 receiver with clamped catch-up (max 6 m/s) and warps at >12 m or >3 m height error (tester: cars flying through buildings in a88-05). The bot fixture still drives its fake cars in circles through buildings (B fixture)",
+ "console": "series-s",
+ "max_seconds": 300,
+ "world_seconds": 80,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.49-a90.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52743",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1"
+ },
+ "bot": {
+  "bin": "revived-0.0.49-a90",
+  "port": 52743,
+  "bots_at": "start",
+  "sha256": {
+   "revived-server.exe": "A76664D3A0378799F2EAF412188AA858E582D7498C8BB80F183D084F25655192",
+   "revived-bot.exe": "15D819590B79DC484D1F27709BF031EA59FB346D083CA4054B89E0FD47E54510"
+  },
+  "ambient": true,
+  "bots": [
+   {
+    "name": "traffic",
+    "circle": "-955.0,-1840.0,2.2",
+    "ambient_host": 30
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 30,
+   "shot": "s30"
+  },
+  {
+   "at": 60,
+   "shot": "s60"
+  }
+ ]
+}

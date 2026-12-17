@@ -1,0 +1,125 @@
+#!/usr/bin/env bash
+# dropin — build ReVIved for Windows (and the Linux server) and pack the drop-in zip (B93).
+#
+#   bin/dropin                 build + pack ReVIved-<version>.zip and the Linux server tarball
+#   bin/dropin --tag <tag>     same, named ReVIved-<version>-<tag>.zip (local test builds, CLAUDE.md)
+#   bin/dropin --check         build + test only, no packing (what CI runs)
+#   bin/dropin --allow-dirty   pack from a tree with uncommitted changes (name gets "-dirty")
+#
+# Output goes to target/dropin/ (ignored by git). Never overwrites: if the zip already exists the
+# script stops, so every build for the tester's PC has a new name (CLAUDE.md "Testing").
+#
+# Zip layout (unzip next to larp.exe; only mods\ is needed to play):
+#   mods/revived.dll                     the client; off until revived.toml names a server
+#   mods/revived.toml.example            copy to revived.toml and set server/name to turn it on
+#   server/revived-server.exe            + revived-server.example.toml
+#   bot/revived-bot.exe                  + bot/paths/*.txt
+#   README.txt                           version, commit, SHA-256 of every file
+#   SHA256SUMS.txt                       sha256sum -c format
+#
+# Needs: rustup target x86_64-pc-windows-gnu, the mingw-w64 linker (x86_64-w64-mingw32-gcc), zip.
+# Cloud sandbox: `rustup target add x86_64-pc-windows-gnu && apt-get install -y mingw-w64 zip`.
+
+set -euo pipefail
+ROOT="$(git rev-parse --show-toplevel)"
+cd "$ROOT"
+
+WIN=x86_64-pc-windows-gnu
+TAG=""; CHECK=0; ALLOW_DIRTY=0
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --tag) TAG="${2:?--tag needs a value}"; shift 2 ;;
+    --check) CHECK=1; shift ;;
+    --allow-dirty) ALLOW_DIRTY=1; shift ;;
+    -h|--help) sed -n '2,23p' "$0"; exit 0 ;;
+    *) echo "error: unknown argument $1" >&2; exit 2 ;;
+  esac
+done
+case "$TAG" in *[!A-Za-z0-9._-]*) echo "error: --tag may only use letters, digits, . _ -" >&2; exit 2 ;; esac
+
+die() { echo "error: $*" >&2; exit 1; }
+command -v cargo >/dev/null || die "cargo not found"
+rustup target list --installed 2>/dev/null | grep -qx "$WIN" || die "missing Rust target: rustup target add $WIN"
+command -v x86_64-w64-mingw32-gcc >/dev/null || die "missing mingw-w64 linker (apt-get install mingw-w64)"
+
+VERSION="$(sed -n '/^\[workspace.package\]/,/^\[/{s/^version *= *"\([^"]*\)".*/\1/p}' Cargo.toml | head -1)"
+[ -n "$VERSION" ] || die "no [workspace.package] version in Cargo.toml"
+COMMIT="$(git rev-parse --short=12 HEAD)"
+DIRTY=""
+if [ -n "$(git status --porcelain --untracked-files=no)" ]; then
+  [ "$ALLOW_DIRTY" = 1 ] || [ "$CHECK" = 1 ] || die "uncommitted changes; commit first or pass --allow-dirty"
+  DIRTY="-dirty"
+fi
+
+echo "== ReVIved $VERSION ($COMMIT$DIRTY): tests"
+cargo test --workspace --quiet
+echo "== Linux release build"
+cargo build --release --workspace --quiet
+echo "== Windows release build ($WIN)"
+cargo build --release --workspace --target "$WIN" --quiet
+# The PC has no MinGW runtime: refuse a build that would need libgcc/winpthread/libstdc++ beside it.
+for f in revived.dll revived-server.exe revived-bot.exe; do
+  if x86_64-w64-mingw32-objdump -p "target/$WIN/release/$f" | grep -iE 'DLL Name: *lib(gcc|winpthread|stdc)'; then
+    die "$f imports a MinGW runtime DLL (above); it wouldn't load on the PC"
+  fi
+done
+[ "$CHECK" = 1 ] && { echo "check ok: ReVIved $VERSION"; exit 0; }
+
+command -v zip >/dev/null || die "zip not found"
+NAME="ReVIved-$VERSION${TAG:+-$TAG}$DIRTY"
+OUT="target/dropin"
+ZIP="$OUT/$NAME.zip"
+TGZ="$OUT/$NAME-server-linux-x86_64.tar.gz"
+mkdir -p "$OUT"
+[ -e "$ZIP" ] && die "$ZIP already exists; bump the version in Cargo.toml or pass --tag"
+[ -e "$TGZ" ] && die "$TGZ already exists"
+
+STAGE="$(mktemp -d)"; trap 'rm -rf "$STAGE"' EXIT
+W="target/$WIN/release"
+install -D -m644 "$W/revived.dll"            "$STAGE/z/mods/revived.dll"
+install -D -m644 "$W/revived-server.exe"     "$STAGE/z/server/revived-server.exe"
+install -D -m644 server/revived-server.example.toml "$STAGE/z/server/revived-server.example.toml"
+install -D -m644 "$W/revived-bot.exe"        "$STAGE/z/bot/revived-bot.exe"
+for p in bot/paths/*.txt; do install -D -m644 "$p" "$STAGE/z/bot/paths/$(basename "$p")"; done
+cat > "$STAGE/z/mods/revived.toml.example" <<'EOF'
+# Copy to revived.toml (next to revived.dll) to turn ReVIved on. Without a server it stays off.
+# Full list of keys: client/src/core/config.rs. REVIVED_* environment variables win over this file.
+server = "127.0.0.1:7777"   # host:port of revived-server
+name = "player"             # shown to the others (1..24 chars)
+password = ""               # the server's password, if it has one
+enabled = true
+tick_hz = 60
+overlay = true
+puppets = false             # test only: writes game memory
+EOF
+
+( cd "$STAGE/z" && find . -type f ! -name SHA256SUMS.txt | sed 's|^\./||' | LC_ALL=C sort \
+    | xargs sha256sum > SHA256SUMS.txt )
+{
+  echo "ReVIved $VERSION$DIRTY  (commit $COMMIT, $(git log -1 --format=%cI))"
+  echo
+  echo "Unzip next to larp.exe. Only mods\\revived.dll is needed to play; it stays off until"
+  echo "mods\\revived.toml names a server (see revived.toml.example). server\\ and bot\\ are for"
+  echo "hosting and loopback tests (bot\\paths holds recorded walk paths)."
+  echo
+  echo "SHA-256:"
+  sed 's/^/  /' "$STAGE/z/SHA256SUMS.txt"
+} > "$STAGE/z/README.txt"
+
+# Same bytes in, same zip out: fixed timestamps (the commit's time) and sorted entries.
+EPOCH="$(git log -1 --format=%ct)"
+find "$STAGE/z" -exec touch -h -d "@$EPOCH" {} +
+( cd "$STAGE/z" && find . -type f | sed 's|^\./||' | LC_ALL=C sort | TZ=UTC zip -X -q -9 "$STAGE/out.zip" -@ )
+mv "$STAGE/out.zip" "$ZIP"
+
+install -D -m755 target/release/revived-server "$STAGE/t/revived-server/revived-server"
+install -D -m644 server/revived-server.example.toml "$STAGE/t/revived-server/revived-server.example.toml"
+find "$STAGE/t" -exec touch -h -d "@$EPOCH" {} +
+tar --sort=name --owner=0 --group=0 --numeric-owner --mtime="@$EPOCH" -C "$STAGE/t" -cf - revived-server \
+  | gzip -n -9 > "$TGZ"
+
+echo
+echo "built:"
+( cd "$OUT" && sha256sum "$(basename "$ZIP")" "$(basename "$TGZ")" )
+echo "contents:"
+sed 's/^/  /' "$STAGE/z/SHA256SUMS.txt"

@@ -1,0 +1,343 @@
+{
+ "id": "a93-06-viewer-cpt3",
+ "about": "A93/A94/A91 combined viewer job on the Chapter 3 save (tester: use cpt3, not the boat save; F gets Lucia out of her car). DLL revived-0.0.49-a93view4 (11ec3107...4d94). F at 8 s, then we stand in the lot where the bots are (no teleport). driver: stands by the save's parked car 45737bdd, sits in it from path t=70, drives 15 m from t=90, gets out at t=105 (world car: expect cars_adopted=1, no duplicate). gunner (pistol stand-in 7f0243fe): nav task, then the aim task from probe 125 s. rifle (weapon 1b06d571) watched from 150 s: is a different gun shown than the gunner's? Screenshot every 8 s.",
+ "console": "series-s",
+ "max_seconds": 500,
+ "world_seconds": 205,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.49-a93view4.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52806",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_GREY": "aim",
+  "REVIVED_GREY_AIM_AT": "125",
+  "REVIVED_TEST_WATCH": "driver@4-105,gunner@105-150,rifle@150-600"
+ },
+ "bot": {
+  "bin": "revived-0.0.49-a90",
+  "port": 52806,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "A76664D3A0378799F2EAF412188AA858E582D7498C8BB80F183D084F25655192",
+   "revived-bot.exe": "15D819590B79DC484D1F27709BF031EA59FB346D083CA4054B89E0FD47E54510"
+  },
+  "bots": [
+   {
+    "name": "driver",
+    "path": "paths/adopt-car-cpt3-70.txt",
+    "model": "1545b75d",
+    "outfit": "025f155a:1155669136,0a10293e:1155669136,1aa4451f:1155669136,1ffa54dc:1155669136,25789079:1155669136,32fe9e34:1155669136,38c92bd2:1155669136,404369b4:1155669136,4763f298:1155669136,55a08b23:1155669136,5d08bce5:1155669136,6f26d753:1155669136,76978833:1155669136,7d49e472:866041274,879757f2:1155669136,90355d25:1155669136,97cea2b6:1155669136,9b355f82:1155669136,9bb292b4:1155669136,af03009b:1155669136,af85056d:1155669136,b0d52151:1155669136,b2024167:1155669136,b543c553:1155669136,b9bab173:1155669136,bb795106:1155669136,bdbfef4d:1155669136,bf43d9dd:1155669136,c8c73da0:1155669136,ca00e972:1155669136,8595c4c1:1155669136,6bfbdc1a:1155669136,e2e1e38b:1155669136,5f119040:506398772,683e9b0a:1155669136,afec22c6:1155669136,f454bfe1:1832015068"
+   },
+   {
+    "name": "gunner",
+    "circle": "-957.0,-1846.0,2.2",
+    "weapon": "7f0243fe"
+   },
+   {
+    "name": "rifle",
+    "circle": "-950.0,-1838.0,2.2",
+    "weapon": "1b06d571"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 8,
+   "key": "f",
+   "hold": 0.12
+  },
+  {
+   "at": 15,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 20,
+   "shot": "s020"
+  },
+  {
+   "at": 20,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 25,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 28,
+   "shot": "s028"
+  },
+  {
+   "at": 30,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 35,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 36,
+   "shot": "s036"
+  },
+  {
+   "at": 40,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 44,
+   "shot": "s044"
+  },
+  {
+   "at": 45,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 50,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 52,
+   "shot": "s052"
+  },
+  {
+   "at": 55,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 60,
+   "shot": "s060"
+  },
+  {
+   "at": 60,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 65,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 68,
+   "shot": "s068"
+  },
+  {
+   "at": 70,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 75,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 76,
+   "shot": "s076"
+  },
+  {
+   "at": 80,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 84,
+   "shot": "s084"
+  },
+  {
+   "at": 85,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 90,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 92,
+   "shot": "s092"
+  },
+  {
+   "at": 95,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 100,
+   "shot": "s100"
+  },
+  {
+   "at": 100,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 105,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 108,
+   "shot": "s108"
+  },
+  {
+   "at": 110,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 115,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 116,
+   "shot": "s116"
+  },
+  {
+   "at": 120,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 124,
+   "shot": "s124"
+  },
+  {
+   "at": 125,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 130,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 132,
+   "shot": "s132"
+  },
+  {
+   "at": 135,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 140,
+   "shot": "s140"
+  },
+  {
+   "at": 140,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 145,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 148,
+   "shot": "s148"
+  },
+  {
+   "at": 150,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 155,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 156,
+   "shot": "s156"
+  },
+  {
+   "at": 160,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 164,
+   "shot": "s164"
+  },
+  {
+   "at": 165,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 170,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 172,
+   "shot": "s172"
+  },
+  {
+   "at": 175,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 180,
+   "shot": "s180"
+  },
+  {
+   "at": 180,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 185,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 188,
+   "shot": "s188"
+  },
+  {
+   "at": 190,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 195,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 196,
+   "shot": "s196"
+  },
+  {
+   "at": 200,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 204,
+   "shot": "s204"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.61-c968.dll"
+ ],
+ "id": "c93-45-live",
+ "max_seconds": 2400,
+ "world_seconds": 2000,
+ "screenshot_every": 0,
+ "about": "c968 (0.0.61): vehicle part states. The host opens door 1 of its own car at the start (game 2 reads the host's car copy), then at the road opens door 0 and breaks door 1 of the nearest empty vehicle (game 2 reads its copy). vstat on both games after each. Shots from game 2 at t=150 (NPC flee, as c93-44). Health: the host damages the nearest empty vehicle at t=200 and repairs it at t=240. Parked: up to 48 per player, copies dropped after 9 s unseen, own standing cars cleared 3 per half second.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52855",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.61-c968",
+  "port": 52855,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "9245A5281DCFC0F412148AB425AB6457D05E9F8F164A02D9D5C27671E7912A34",
+   "revived-bot.exe": "AA5DB2003D733A7787FBA738EDB0A504A13E46D9C94B5FC6F9B2BC8E2E64A2CA"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

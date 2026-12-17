@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.64-c975.dll"
+ ],
+ "id": "c93-52-live",
+ "max_seconds": 2400,
+ "world_seconds": 2000,
+ "screenshot_every": 0,
+ "about": "c975 (0.0.64): what a wanted follower's own game does, and NPC shots. t=30 game 2 (follower) gets wanted level 3, the host none: law lines on game 2 list police its own game made (not copies) and its copies of the host's; the host's lines show what it heard and whom it sent. t=125 the host gets wanted level 2, takes a pistol at t=150 and fires at t=200, 205 and 210 once officers are there: shots_seen on the host, shots_played and health on game 2.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52862",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.64-c975",
+  "port": 52862,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "600B464DF33FB05A1FF39B4772AFD23C36DCB5362AA9055FEDAA70AA46E2B53B",
+   "revived-bot.exe": "1579CBE6D1C361B3D743606098E55C97D36A8CC36D9046BD8EAF2A53DF2B9F2D"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

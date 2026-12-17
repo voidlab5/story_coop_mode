@@ -1,0 +1,71 @@
+{
+  "id": "a66-03-boat-long-walks",
+  "about": "A66 velocity: long walks after the boat save's 21 s cutscene (ends ~27 s after in_world in a66-02)",
+  "console": "series-s",
+  "max_seconds": 1500,
+  "world_seconds": 130,
+  "screenshot_every": 30,
+  "actions": [
+    {
+      "at": 32,
+      "shot": "start"
+    },
+    {
+      "at": 35,
+      "key": "W",
+      "hold": 6
+    },
+    {
+      "at": 44,
+      "mouse_dx": 600,
+      "mouse_dy": 0
+    },
+    {
+      "at": 48,
+      "key": "W",
+      "hold": 6
+    },
+    {
+      "at": 57,
+      "key": "D",
+      "hold": 4
+    },
+    {
+      "at": 64,
+      "mouse_dx": -1200,
+      "mouse_dy": 0
+    },
+    {
+      "at": 68,
+      "key": "W",
+      "hold": 8
+    },
+    {
+      "at": 80,
+      "key": "S",
+      "hold": 4
+    },
+    {
+      "at": 88,
+      "key": "A",
+      "hold": 4
+    },
+    {
+      "at": 96,
+      "shot": "mid"
+    },
+    {
+      "at": 100,
+      "key": "W",
+      "hold": 10
+    },
+    {
+      "at": 115,
+      "shot": "end"
+    }
+  ],
+  "saves_from": "C:\\Users\\<user>\\Downloads\\0009000000000001.zip",
+  "mods": [
+    "revived-probe-0.0.3.dll"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "b92-02-client-status",
+  "about": "B92 first M1 loop: revived.dll 0.0.3 (status file fixed, origin guard) joins revived-server on loopback beside a bot circling the boat-save spawn; the client logs the bot as a ghost (interpolated, projected with the game camera). Read-only, no title hooks.",
+  "console": "series-s",
+  "max_seconds": 1500,
+  "world_seconds": 90,
+  "screenshot_every": 30,
+  "saves_from": "C:\\Users\\<user>\\Downloads\\0009000000000001.zip",
+  "mods": [
+    "revived-probe-0.0.3.dll",
+    "revived-0.0.3.dll"
+  ],
+  "env": {
+    "REVIVED_SERVER": "127.0.0.1:7777",
+    "REVIVED_NAME": "choccy"
+  },
+  "bot": {
+    "bin": "revived-0.0.1",
+    "port": 7777,
+    "bots_at": "start",
+    "sha256": {
+      "revived-server.exe": "48DFB31EC96D72B9D73BC9D1D517FE4EAB6728C39CF4677F8E09A7C9821BB506",
+      "revived-bot.exe": "E3D2CC1FD011E78A09651E54058D1C3F99CA04C33B63634414F4E7B4EAC3A347"
+    },
+    "bots": [
+      { "name": "bot1", "circle": "-2350,-5528,7" }
+    ]
+  },
+  "actions": [
+    { "at": 20, "shot": "ghost-check-1" },
+    { "at": 30, "mouse_dx": 600, "mouse_dy": 0 },
+    { "at": 35, "shot": "ghost-check-2" },
+    { "at": 50, "mouse_dx": 600, "mouse_dy": 0 },
+    { "at": 55, "shot": "ghost-check-3" }
+  ]
+}

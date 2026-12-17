@@ -1,0 +1,43 @@
+{
+ "id": "a92-03-paint",
+ "about": "A92 grey area 'vehicle paint': REVIVED_GREY=paint logs _GET_VEHICLE_CUSTOMIZATION_VALUE_BY_KEY (0x5F92584040AFFA8B) for keys 0..119 on the three nearest cars (spawned test car + parked ones).",
+ "console": "series-s",
+ "max_seconds": 275,
+ "world_seconds": 35,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.49-a92grey.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52773",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_GREY": "paint",
+  "REVIVED_TEST_SPAWN_CAR": "bc7992d1,-967.3,-1835.9,2.3,2.72,6"
+ },
+ "bot": {
+  "bin": "revived-0.0.49-a90",
+  "port": 52773,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "A76664D3A0378799F2EAF412188AA858E582D7498C8BB80F183D084F25655192",
+   "revived-bot.exe": "15D819590B79DC484D1F27709BF031EA59FB346D083CA4054B89E0FD47E54510"
+  },
+  "bots": [
+   {
+    "name": "jason",
+    "circle": "-948.0,-1840.0,2.2"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 20,
+   "shot": "s020"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "a86-02-paint-sdk-add",
+ "about": "A86: probe mode 2 on the nearest parked car (not ours), install one slot-2 item with the SDK's ADD_VEHICLE_RECIPE 0xF8D9 and set tint 255,32,32; read back installed/allowed",
+ "console": "series-s",
+ "max_seconds": 300,
+ "world_seconds": 60,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.48-a79hits.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52737",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_GAME_THREAD": "0",
+  "REVIVED_PAINT_PROBE": "2",
+  "REVIVED_PAINT_ADD": "sdk",
+  "REVIVED_PAINT_TARGET": "parked",
+  "REVIVED_PAINT_SLOT": "2"
+ },
+ "bot": {
+  "bin": "revived-0.0.41-rel",
+  "port": 52737,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "7212EA7CA87BA37AFFB07C31FC867E621ECA59D03D8AAEFE9BCCD84DA56D5733",
+   "revived-bot.exe": "F4D96476A950F859CCA63B67B0B7D2C3901893D1B323F0F94BE87E9F8759884D"
+  },
+  "bots": [
+   {
+    "name": "jason",
+    "circle": "-948.0,-1840.0,2.2"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 20,
+   "shot": "s20"
+  },
+  {
+   "at": 45,
+   "shot": "s45"
+  }
+ ]
+}

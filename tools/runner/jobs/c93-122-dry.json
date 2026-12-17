@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.89-c1027.dll"
+ ],
+ "id": "c93-122-dry",
+ "max_seconds": 640,
+ "world_seconds": 170,
+ "screenshot_every": 0,
+ "about": "0.0.89 store rerun: own peds near game 2 hidden at once (ownpeds hidden=true, own_hidden counter), screenshots s1/s3/s4 show one clerk; threats: threats_in / applied / no_body / already on game 1; confront off.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52937",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1",
+  "REVIVED_OBJ_BONES": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.89-c1027",
+  "port": 52937,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "834CD8D350C70E269A124447C4CD06B915D9BC0958E75421A13922832E52C154",
+   "revived-bot.exe": "F62F719B48F00AE5AA2DB0CBF772A7958C8653FEED7BD18A8B3CF07E215478FD"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

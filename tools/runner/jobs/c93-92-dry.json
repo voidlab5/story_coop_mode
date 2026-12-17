@@ -1,0 +1,48 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.69-c1004.dll"
+ ],
+ "id": "c93-92-dry",
+ "max_seconds": 420,
+ "world_seconds": 120,
+ "screenshot_every": 0,
+ "about": "A123 object sync, late arrival (client c1003): game 1 breaks and empties cases in the jewellery store while game 2 is still at the car park 800 m away (the reports wait there as pending); then game 2 is put into the store: its cases must turn broken / looted when they load. c93-90-dry: 16 s after its teleport game 2 had loaded 17 objects and none of the store's cases; this run waits 80 s.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52903",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999",
+   "REVIVED_TEST_WATCH_OFF": "1"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.69-c997",
+  "port": 52903,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "4B8B49725E82CF4F4CB26E00D282055524BDD7A80D2FD06353ABD22448C4CF80",
+   "revived-bot.exe": "2995AF2598E98FE6982DE4EEBF8D7021C53F7C74A2AFB342C4E01BDCA9EA6DF2"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

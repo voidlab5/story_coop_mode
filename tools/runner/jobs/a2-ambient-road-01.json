@@ -1,0 +1,134 @@
+{
+  "id": "a2-ambient-road-01",
+  "about": "Agent A-2: baseline, road population disabled with true,true, then re-enabled. No clearing and no bots.",
+  "console": "series-s",
+  "max_seconds": 300,
+  "world_seconds": 160,
+  "screenshot_every": 15,
+  "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+  "mods": [
+    "revived-probe-0.0.3.dll",
+    "revived-0.0.49-a2-ambient-road.dll"
+  ],
+  "env": {
+    "REVIVED_SERVER": "127.0.0.1:52760",
+    "REVIVED_NAME": "choccy",
+    "REVIVED_PUPPETS": "1",
+    "REVIVED_OVERLAY": "0",
+    "REVIVED_DEDICATED": "1",
+    "REVIVED_TEST_AMBIENT_ROAD": "1",
+    "REVIVED_AMBIENT_CLEAR": "0"
+  },
+  "bot": {
+    "bin": "revived-0.0.49-a90",
+    "port": 52760,
+    "bots_at": "world",
+    "sha256": {
+      "revived-server.exe": "A76664D3A0378799F2EAF412188AA858E582D7498C8BB80F183D084F25655192",
+      "revived-bot.exe": "15D819590B79DC484D1F27709BF031EA59FB346D083CA4054B89E0FD47E54510"
+    },
+    "bots": []
+  },
+  "actions": [
+    {
+      "at": 4,
+      "hold": 0.22,
+      "key": "W"
+    },
+    {
+      "at": 6,
+      "mouse_dx": 40,
+      "mouse_dy": 0
+    },
+    {
+      "at": 12,
+      "mouse_dx": -40,
+      "mouse_dy": 0
+    },
+    {
+      "at": 16,
+      "hold": 0.22,
+      "key": "W"
+    },
+    {
+      "at": 18,
+      "mouse_dx": 40,
+      "mouse_dy": 0
+    },
+    {
+      "at": 24,
+      "mouse_dx": -40,
+      "mouse_dy": 0
+    },
+    {
+      "at": 28,
+      "hold": 0.22,
+      "key": "W"
+    },
+    {
+      "at": 30,
+      "mouse_dx": 40,
+      "mouse_dy": 0
+    },
+    {
+      "at": 36,
+      "mouse_dx": -40,
+      "mouse_dy": 0
+    },
+    {
+      "at": 42,
+      "mouse_dx": 40,
+      "mouse_dy": 0
+    },
+    {
+      "at": 48,
+      "mouse_dx": -40,
+      "mouse_dy": 0
+    },
+    {
+      "at": 54,
+      "mouse_dx": 40,
+      "mouse_dy": 0
+    },
+    {
+      "at": 60,
+      "mouse_dx": -40,
+      "mouse_dy": 0
+    },
+    {
+      "at": 66,
+      "mouse_dx": 40,
+      "mouse_dy": 0
+    },
+    {
+      "at": 72,
+      "mouse_dx": -40,
+      "mouse_dy": 0
+    },
+    {
+      "at": 78,
+      "mouse_dx": 40,
+      "mouse_dy": 0
+    },
+    {
+      "at": 84,
+      "mouse_dx": -40,
+      "mouse_dy": 0
+    },
+    {
+      "at": 90,
+      "mouse_dx": 40,
+      "mouse_dy": 0
+    },
+    {
+      "at": 96,
+      "mouse_dx": -40,
+      "mouse_dy": 0
+    },
+    {
+      "at": 102,
+      "mouse_dx": 40,
+      "mouse_dy": 0
+    }
+  ]
+}

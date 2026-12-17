@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.49-c941.dll"
+ ],
+ "id": "c93-17-live",
+ "max_seconds": 1900,
+ "world_seconds": 1500,
+ "screenshot_every": 0,
+ "about": "Live two-game session for A103: body error while the host player walks, velocity-driven following off then on (track lines every 0.5 s).",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52827",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999",
+   "REVIVED_AIM_TASK": "1"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.49-a90",
+  "port": 52827,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "A76664D3A0378799F2EAF412188AA858E582D7498C8BB80F183D084F25655192",
+   "revived-bot.exe": "15D819590B79DC484D1F27709BF031EA59FB346D083CA4054B89E0FD47E54510"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

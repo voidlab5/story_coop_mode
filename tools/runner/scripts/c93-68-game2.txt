@@ -1,0 +1,4 @@
+ready choccy
+wait 3
+record on
+report a0

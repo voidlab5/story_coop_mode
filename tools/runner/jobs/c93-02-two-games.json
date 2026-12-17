@@ -1,0 +1,131 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.49-c931.dll"
+ ],
+ "id": "c93-02-two-games",
+ "max_seconds": 640,
+ "world_seconds": 75,
+ "screenshot_every": 0,
+ "about": "A93 first TWO-GAME run (runner 0.4.0, DLL revived-0.0.49-c931 285bee76...ae37), Chapter 3 save. Game 1 'choccy' does the actions with real input; game 2 'viewer' joins the same local server and its watch step keeps it 4.5 m from choccy's body, facing it. Every screenshot is taken of both windows (left = what the player does, right = what the other player sees). Clock starts when game 2 is in the world: F out of the car (both), walk, Tab-wheel pistol, aim + 2 shots, Tab-wheel binoculars, F into the car, drive, F out.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52812",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-9999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.49-a90",
+  "port": 52812,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "A76664D3A0378799F2EAF412188AA858E582D7498C8BB80F183D084F25655192",
+   "revived-bot.exe": "15D819590B79DC484D1F27709BF031EA59FB346D083CA4054B89E0FD47E54510"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 2,
+   "key": "f",
+   "hold": 0.12
+  },
+  {
+   "at": 4,
+   "key": "f",
+   "hold": 0.12,
+   "to": "second"
+  },
+  {
+   "at": 10,
+   "shot": "01-on-foot"
+  },
+  {
+   "at": 12,
+   "key": "w",
+   "hold": 2.0
+  },
+  {
+   "at": 16,
+   "shot": "02-walked"
+  },
+  {
+   "at": 18,
+   "key": "0x09",
+   "hold": 1.6,
+   "mouse_dx": 0,
+   "mouse_dy": -300
+  },
+  {
+   "at": 23,
+   "shot": "03-pistol"
+  },
+  {
+   "at": 25,
+   "aim": 5.0,
+   "shots": 2,
+   "shot": "04-aiming"
+  },
+  {
+   "at": 32,
+   "shot": "05-after-shots"
+  },
+  {
+   "at": 34,
+   "key": "0x09",
+   "hold": 1.6,
+   "mouse_dx": 300,
+   "mouse_dy": 300
+  },
+  {
+   "at": 39,
+   "shot": "06-binoculars"
+  },
+  {
+   "at": 41,
+   "key": "f",
+   "hold": 0.12
+  },
+  {
+   "at": 48,
+   "shot": "07-in-car"
+  },
+  {
+   "at": 50,
+   "key": "w",
+   "hold": 3.0
+  },
+  {
+   "at": 55,
+   "shot": "08-drove"
+  },
+  {
+   "at": 57,
+   "key": "f",
+   "hold": 0.12
+  },
+  {
+   "at": 64,
+   "shot": "09-out"
+  },
+  {
+   "at": 70,
+   "shot": "10-end"
+  }
+ ]
+}

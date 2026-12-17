@@ -1,0 +1,4 @@
+on respawned shot road
+on r10 shot road2
+on r20 shot road3
+on r30 shot road4

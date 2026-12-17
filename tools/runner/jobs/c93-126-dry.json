@@ -1,0 +1,46 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.90-c1031.dll"
+ ],
+ "id": "c93-126-dry",
+ "max_seconds": 640,
+ "world_seconds": 170,
+ "screenshot_every": 0,
+ "about": "0.0.90d: no own script ped deleted (c93-125 crash of the follower); gun drawn again before each aim -> rob_asked>=1, takeover, both games survive.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52937",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.90-c1028",
+  "port": 52937,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "69FCD6AB4C86CBD8DFD986385D0C691A3152979BA21ECCCEA179EA95E4F16A5B",
+   "revived-bot.exe": "0DFD24EB57934C08578622C0361B4B69E6DA3F8189444B57C27B8D86105B92FB"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

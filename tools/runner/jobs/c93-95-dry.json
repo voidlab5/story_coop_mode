@@ -1,0 +1,48 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.69-c1006.dll"
+ ],
+ "id": "c93-95-dry",
+ "max_seconds": 420,
+ "world_seconds": 120,
+ "screenshot_every": 0,
+ "about": "A123 dead NPCs on the follower, fourth look (client c1006: the deadly bullet comes from a different side each try). Game 1: killnpc 1 four times half a second apart (bullets until one lands, then health 0), three rounds. Game 2: rec: copy host_dead=1 -> death_state>=5? copy_death_shots?",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52906",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999",
+   "REVIVED_TEST_WATCH_OFF": "1"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.69-c997",
+  "port": 52906,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "4B8B49725E82CF4F4CB26E00D282055524BDD7A80D2FD06353ABD22448C4CF80",
+   "revived-bot.exe": "2995AF2598E98FE6982DE4EEBF8D7021C53F7C74A2AFB342C4E01BDCA9EA6DF2"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

@@ -1,0 +1,188 @@
+{
+ "id": "a70-04-lot-loop",
+ "about": "A70 (A-1) 0.0.35: driver on an open-lot loop (no building), sender velocity, 20 m warp threshold, game exit task, car stays parked",
+ "console": "series-s",
+ "max_seconds": 290,
+ "world_seconds": 120,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.35-a1-drive.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52728",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_GAME_THREAD": "0",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1"
+ },
+ "bot": {
+  "bin": "revived-0.0.33-a1-outfit",
+  "port": 52728,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "26F66BEED99B0F5F1AF81FFFCE8D9E6E3ED98B177F40CB22021B7C3D40DB66E6",
+   "revived-bot.exe": "8AE56F2B2777BA9A826F7E080C871987F6E569F9C0790918CAA229B837DBEE63"
+  },
+  "bots": [
+   {
+    "name": "jason",
+    "circle": "-948.0,-1840.0,2.2",
+    "model": "1545b75d",
+    "outfit": "025f155a:1155669136,0a10293e:1155669136,1aa4451f:1155669136,1ffa54dc:1155669136,25789079:1155669136,32fe9e34:1155669136,38c92bd2:1155669136,404369b4:1155669136,4763f298:1155669136,55a08b23:1155669136,5d08bce5:1155669136,6f26d753:1155669136,76978833:1155669136,7d49e472:866041274,879757f2:1155669136,90355d25:1155669136,97cea2b6:1155669136,9b355f82:1155669136,9bb292b4:1155669136,af03009b:1155669136,af85056d:1155669136,b0d52151:1155669136,b2024167:1155669136,b543c553:1155669136,b9bab173:1155669136,bb795106:1155669136,bdbfef4d:1155669136,bf43d9dd:1155669136,c8c73da0:1155669136,ca00e972:1155669136,8595c4c1:1155669136,6bfbdc1a:1155669136,e2e1e38b:1155669136,5f119040:506398772,683e9b0a:1155669136,afec22c6:1155669136,f454bfe1:1832015068"
+   },
+   {
+    "name": "driver",
+    "path": "paths\\lot-drive-loop.txt"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 40,
+   "shot": "s40"
+  },
+  {
+   "at": 43,
+   "shot": "s43"
+  },
+  {
+   "at": 46,
+   "shot": "s46"
+  },
+  {
+   "at": 47.5,
+   "mouse_dx": 450,
+   "mouse_dy": 0
+  },
+  {
+   "at": 49,
+   "shot": "s49"
+  },
+  {
+   "at": 52,
+   "shot": "s52"
+  },
+  {
+   "at": 55,
+   "shot": "s55"
+  },
+  {
+   "at": 56.5,
+   "mouse_dx": 450,
+   "mouse_dy": 0
+  },
+  {
+   "at": 58,
+   "shot": "s58"
+  },
+  {
+   "at": 61,
+   "shot": "s61"
+  },
+  {
+   "at": 64,
+   "shot": "s64"
+  },
+  {
+   "at": 65.5,
+   "mouse_dx": 450,
+   "mouse_dy": 0
+  },
+  {
+   "at": 67,
+   "shot": "s67"
+  },
+  {
+   "at": 70,
+   "shot": "s70"
+  },
+  {
+   "at": 73,
+   "shot": "s73"
+  },
+  {
+   "at": 74.5,
+   "mouse_dx": 450,
+   "mouse_dy": 0
+  },
+  {
+   "at": 76,
+   "shot": "s76"
+  },
+  {
+   "at": 79,
+   "shot": "s79"
+  },
+  {
+   "at": 82,
+   "shot": "s82"
+  },
+  {
+   "at": 83.5,
+   "mouse_dx": 450,
+   "mouse_dy": 0
+  },
+  {
+   "at": 85,
+   "shot": "s85"
+  },
+  {
+   "at": 88,
+   "shot": "s88"
+  },
+  {
+   "at": 91,
+   "shot": "s91"
+  },
+  {
+   "at": 92.5,
+   "mouse_dx": 450,
+   "mouse_dy": 0
+  },
+  {
+   "at": 94,
+   "shot": "s94"
+  },
+  {
+   "at": 97,
+   "shot": "s97"
+  },
+  {
+   "at": 100,
+   "shot": "s100"
+  },
+  {
+   "at": 101.5,
+   "mouse_dx": 450,
+   "mouse_dy": 0
+  },
+  {
+   "at": 103,
+   "shot": "s103"
+  },
+  {
+   "at": 106,
+   "shot": "s106"
+  },
+  {
+   "at": 109,
+   "shot": "s109"
+  },
+  {
+   "at": 110.5,
+   "mouse_dx": 450,
+   "mouse_dy": 0
+  },
+  {
+   "at": 112,
+   "shot": "s112"
+  },
+  {
+   "at": 115,
+   "shot": "s115"
+  }
+ ]
+}

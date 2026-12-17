@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.68-c991.dll"
+ ],
+ "id": "c93-73-dry",
+ "max_seconds": 420,
+ "world_seconds": 120,
+ "screenshot_every": 0,
+ "about": "Dry run of the new `goto X Y Z` test command (client c991): game 1 is put at (-893.9,-994.4,2.3), where the tester left his car for the jewellery store in c93-71-play; game 2 follows by the watch step. No one plays.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52884",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.68-c989",
+  "port": 52884,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "7A65762747EBE0788EE59288077529511CC9C1E43C074905B524265EC2AA8817",
+   "revived-bot.exe": "CE8987A70A034CDF623F1E6DEFCEC78B7BBF6AC3BE47A4C81680B68FE009422A"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

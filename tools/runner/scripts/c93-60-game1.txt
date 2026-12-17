@@ -1,0 +1,34 @@
+ready viewer
+wait 3
+align 20
+report a0
+world a0
+until 12
+leave_car
+until 25
+cloth a1
+world a1
+until 38
+world b0
+until 42
+world s1
+until 44
+world s2
+until 47
+world s3
+until 52
+world s4
+until 60
+world s5
+npcs s5
+vlook s5
+cloth s5 copies
+report s5
+until 75
+world p1
+report p1
+until 100
+world p2
+npcs p2
+cloth p2 copies
+report end

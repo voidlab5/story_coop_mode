@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.65-c985.dll"
+ ],
+ "id": "c93-62-live",
+ "max_seconds": 2400,
+ "world_seconds": 2000,
+ "screenshot_every": 0,
+ "about": "c985 (0.0.65): hand-back with pairing. c93-61: 47 of about 60 of the old host's pedestrians are in the title's simplified form (no task component) and cannot be driven as copies. c985 pairs each with the new host's ped (same model within 8 m), keeps it until the copy made for it is dressed, then puts the copy on its spot and removes it in the same tick. Game 1's area lines after the swap: claimed_peds, swap[pairs_now/swapped/lost], peds_on_foot_100m should stay near 60 instead of 62 -> 99 -> 60.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52872",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.65-c983",
+  "port": 52872,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "86BBA648C95BF4DCA378CDA94F59C6D15C3F385ED397E068E58933300BD9EDDE",
+   "revived-bot.exe": "E5F17953244AEE268B181314EB1938B552D8FDF9F4181B0DC72FF5626EC9AAE5"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

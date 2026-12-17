@@ -1,0 +1,104 @@
+{
+ "id": "a74-13-tags-stack",
+ "about": "A74 (A-1) 0.0.24: tags lower over heads, overlapping tags stacked",
+ "console": "series-s",
+ "max_seconds": 200,
+ "world_seconds": 62,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\0009000000000001.zip",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.24-a1-tags.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52714",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_GAME_THREAD": "0",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1"
+ },
+ "bot": {
+  "bin": "revived-0.0.21-a1-badlink",
+  "port": 52714,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "59B0CD868C9F48A01B49E8F0B0E8F417560A395595048D03FCE15FF6978AEADE",
+   "revived-bot.exe": "E932F022931903388AB27F220C51C8ADD573BB1FC059818F6B9C450C432D4444"
+  },
+  "bots": [
+   {
+    "name": "bot1",
+    "path": "paths\\boat-walk-1.txt"
+   },
+   {
+    "name": "near",
+    "path": "paths\\boat-walk-1.txt",
+    "offset": "0.8,0.4,0"
+   },
+   {
+    "name": "buddy",
+    "path": "paths\\boat-walk-1.txt",
+    "offset": "-0.6,0.5,0"
+   },
+   {
+    "name": "faraway",
+    "path": "paths\\boat-walk-1.txt",
+    "offset": "60,10,0"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 12,
+   "shot": "front-12"
+  },
+  {
+   "at": 18,
+   "shot": "front-18"
+  },
+  {
+   "at": 24,
+   "shot": "front-24"
+  },
+  {
+   "at": 28,
+   "mouse_dx": 700,
+   "mouse_dy": 0
+  },
+  {
+   "at": 30,
+   "shot": "edge-30"
+  },
+  {
+   "at": 33,
+   "shot": "edge-33"
+  },
+  {
+   "at": 36,
+   "mouse_dx": 900,
+   "mouse_dy": 0
+  },
+  {
+   "at": 38,
+   "shot": "behind-38"
+  },
+  {
+   "at": 41,
+   "shot": "behind-41"
+  },
+  {
+   "at": 44,
+   "mouse_dx": -1600,
+   "mouse_dy": 0
+  },
+  {
+   "at": 46,
+   "shot": "back-46"
+  },
+  {
+   "at": 52,
+   "shot": "back-52"
+  }
+ ]
+}

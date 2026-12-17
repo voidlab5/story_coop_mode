@@ -1,0 +1,80 @@
+{
+  "id": "a85-05-blips-control",
+  "about": "Agent A-2 matched A85 pin comparison on the same 0.0.45 DLL, route, save and camera inputs.",
+  "console": "series-s",
+  "max_seconds": 240,
+  "world_seconds": 62,
+  "screenshot_every": 0,
+  "saves_from": "C:\\Users\\<user>\\Downloads\\0009000000000001.zip",
+  "mods": [
+    "revived-probe-0.0.3.dll",
+    "revived-0.0.45-a1.dll"
+  ],
+  "env": {
+    "REVIVED_SERVER": "127.0.0.1:52748",
+    "REVIVED_NAME": "choccy",
+    "REVIVED_PUPPETS": "1",
+    "REVIVED_OVERLAY": "0",
+    "REVIVED_DEDICATED": "1",
+    "REVIVED_GAME_THREAD": "0",
+    "REVIVED_BLIP_TYPE": "BLIP_STYLE_LOCATION",
+    "REVIVED_BLIPS": "0"
+  },
+  "bot": {
+    "bin": "revived-0.0.41-rel",
+    "port": 52748,
+    "bots_at": "world",
+    "sha256": {
+      "revived-server.exe": "7212EA7CA87BA37AFFB07C31FC867E621ECA59D03D8AAEFE9BCCD84DA56D5733",
+      "revived-bot.exe": "F4D96476A950F859CCA63B67B0B7D2C3901893D1B323F0F94BE87E9F8759884D"
+    },
+    "bots": [
+      {
+        "name": "synthiiil",
+        "circle": "-2349.0,-5516.0,6.0"
+      },
+      {
+        "name": "TomixhdXx",
+        "circle": "-2315.0,-5495.0,6.0"
+      },
+      {
+        "name": "Zigzag",
+        "circle": "-2200.0,-5420.0,6.0"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "at": 30,
+      "shot": "s30"
+    },
+    {
+      "at": 40,
+      "key": "0x1B",
+      "hold": 0.1
+    },
+    {
+      "at": 44,
+      "key": "0x0D",
+      "hold": 0.1
+    },
+    {
+      "at": 49,
+      "shot": "s49-map"
+    },
+    {
+      "at": 52,
+      "shot": "s52-map"
+    },
+    {
+      "at": 55,
+      "key": "0x1B",
+      "hold": 0.1
+    },
+    {
+      "at": 57,
+      "key": "0x1B",
+      "hold": 0.1
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "a83-01-frame-on",
+ "about": "A83 (for B92): REVIVED_TICK_ON_FRAME=1, boat save, 1 bot, 2 min",
+ "console": "series-s",
+ "max_seconds": 290,
+ "world_seconds": 120,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\0009000000000001.zip",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.38-a1.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52732",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_TICK_ON_FRAME": "1"
+ },
+ "bot": {
+  "bin": "revived-0.0.37-rel",
+  "port": 52732,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "3D50F4F84C7450A49CFDC281EA98BA4BCD4FCDCDE393879746BE422FB62E3DD9",
+   "revived-bot.exe": "342B49FADAADFA7FE59DB54E9F0DED3F8EE299693EE6413537402E4BE003F776"
+  },
+  "bots": [
+   {
+    "name": "bot1",
+    "path": "paths\\boat-walk-1.txt"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 115,
+   "shot": "end"
+  }
+ ]
+}

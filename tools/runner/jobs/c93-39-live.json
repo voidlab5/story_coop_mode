@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.55-c962.dll"
+ ],
+ "id": "c93-39-live",
+ "max_seconds": 2400,
+ "world_seconds": 2000,
+ "screenshot_every": 0,
+ "about": "c962 (0.0.55), release candidate: same scripts as c93-38 (which ran its 330 s on both games). New: the title's downed state (death state 4) is the down flag both ways, a downed NPC is killed with the title's forced death (killcopy at t=160 and t=240 hits knocked-out copies), a copy leaves its car when the original walks, walkers without a task component get a pace from their speed.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52849",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.55-c962",
+  "port": 52849,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "0F20A6FC6DEF3796C79E935017A10E1015F6E24F74E8AC2AEF5C4E2F0FB15B08",
+   "revived-bot.exe": "95DA136970479CA131923627ABDB0C4C887CE49C7B11A7D726822F83A2C35E3E"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

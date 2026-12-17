@@ -1,0 +1,47 @@
+ready choccy
+wait 3
+align 20
+report a0
+world a0
+until 12.5
+leave_car
+until 20
+watch off
+until 28
+vlook a1
+npcs a1
+until 61
+law w1 copies
+combat w1
+until 81
+law w2 copies
+combat w2
+until 91
+law w3 copies
+combat w3
+report w3
+until 100
+wanted 2
+until 101
+law w4 copies
+combat w4
+until 111
+law w5 copies
+combat w5
+world w5
+report w5
+until 121
+law w6 copies
+combat w6
+report w6
+until 131
+law w7 copies
+combat w7
+report w7
+until 146
+law w8
+combat w8
+npcs end
+world end
+vlook end
+report end

@@ -1,0 +1,22 @@
+{
+  "id": "a66-01-walk-turn",
+  "about": "A66: snapshots while idle, walking forward, turning the camera, strafing (probe 0.0.2 snapshots.bin)",
+  "console": "series-s",
+  "max_seconds": 1200,
+  "world_seconds": 75,
+  "screenshot_every": 30,
+  "actions": [
+    { "at": 8,  "shot": "idle" },
+    { "at": 12, "key": "W", "hold": 4 },
+    { "at": 18, "shot": "after-walk" },
+    { "at": 22, "mouse_dx": 800, "mouse_dy": 0 },
+    { "at": 26, "shot": "after-turn-right" },
+    { "at": 30, "key": "W", "hold": 3 },
+    { "at": 36, "mouse_dx": 0, "mouse_dy": 300 },
+    { "at": 40, "shot": "after-look-down" },
+    { "at": 44, "key": "D", "hold": 2 },
+    { "at": 50, "mouse_dx": -800, "mouse_dy": -300 },
+    { "at": 55, "key": "S", "hold": 2 },
+    { "at": 62, "shot": "end" }
+  ]
+}

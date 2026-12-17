@@ -1,0 +1,32 @@
+{
+  "id": "a69-01-bot-boat",
+  "about": "A69 bot step: revived-server + 1 bot circling the boat-save spawn on loopback while larp runs (no client DLL yet)",
+  "console": "series-s",
+  "max_seconds": 1500,
+  "world_seconds": 60,
+  "screenshot_every": 30,
+  "saves_from": "C:\\Users\\<user>\\Downloads\\0009000000000001.zip",
+  "mods": [
+    "revived-probe-0.0.3.dll"
+  ],
+  "bot": {
+    "bin": "revived-0.0.1",
+    "port": 7777,
+    "sha256": {
+      "revived-server.exe": "48DFB31EC96D72B9D73BC9D1D517FE4EAB6728C39CF4677F8E09A7C9821BB506",
+      "revived-bot.exe": "E3D2CC1FD011E78A09651E54058D1C3F99CA04C33B63634414F4E7B4EAC3A347"
+    },
+    "bots": [
+      {
+        "name": "bot1",
+        "circle": "-2350,-5528,7"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "at": 40,
+      "shot": "bot-running"
+    }
+  ]
+}

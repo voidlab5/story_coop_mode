@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.73-c1015.dll"
+ ],
+ "id": "c93-107-dry",
+ "max_seconds": 600,
+ "world_seconds": 170,
+ "screenshot_every": 0,
+ "about": "Check of the 0.0.73 code (client c1015) before the tester's multi-player test: (1) game 1 gives its three nearest NPCs the intimidated task (react intim); their copies on game 2 must run task 366 (or 130 after two misses), the clerk at his counter included (c93-106: his copy was given its scenario again over every try); (2) counter case ed86c391: fragment damage over every fragment (0..96) on game 1, the same through the report on game 2: fragment health on both; a necklace stand set looted; (3) the stash bag on a body by default (mode 2, forced with inject): shot bag.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52934",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.72-c1011",
+  "port": 52934,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "D34168E249FB5307D4D4E03F0B2079EFD39B4774954EA3E5C2383859EA9477B1",
+   "revived-bot.exe": "8F58AC8B12B07F3FE4675100137CBE78B57880C332EB9B89F7D40E83E652C2D5"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

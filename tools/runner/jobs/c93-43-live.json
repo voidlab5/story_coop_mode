@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.59-c966.dll"
+ ],
+ "id": "c93-43-live",
+ "max_seconds": 2400,
+ "world_seconds": 2000,
+ "screenshot_every": 0,
+ "about": "c966 (0.0.59): c93-42 (40 copies held, 0.6-0.9 m mean) still had player 2 sliding 8-11 m in some 10 s spans with no jolt counted. NPC copies within 3 m no longer collide with the local player; a per-tick count says what was nearest whenever the standing player moves. Same scripts.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52853",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.59-c966",
+  "port": 52853,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "501877F3DFEDA3F54D3650829E4F37D30A476D4EF8F5700E0CF8F598669C1680",
+   "revived-bot.exe": "D271C9A51110FC4FB715DA9F588B3AED57C4B2A0A1433B717922654704B61A59"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

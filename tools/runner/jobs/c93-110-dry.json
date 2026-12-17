@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.77-c1017.dll"
+ ],
+ "id": "c93-110-dry",
+ "max_seconds": 600,
+ "world_seconds": 220,
+ "screenshot_every": 0,
+ "about": "A125 (client c1017, 0.0.77): game 2 leaves its car and gets into game 1's car as front passenger (enter_car body); game 1 drives at 6, 15 and 25 m/s. Pass: on game 1 passengers_shared=1 and no car made for game 2 after it got in (cars_made unchanged), game 2's body in game 1's own car at every speed; on game 2 the player stays in its copy of game 1's car. Also A126 (outfit capture guard): no exception on either game, npcs e on game 2.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52937",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.77-c1017",
+  "port": 52937,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "F930E1749E56AD57E7204D74421851C06FE9967DB8758A901B083B0863F40DF5",
+   "revived-bot.exe": "33C8D1E851B8CCB70125CB158ECF004A172D5532301BEA06D0DD983EB7C69342"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

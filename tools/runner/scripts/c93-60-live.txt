@@ -1,0 +1,5 @@
+on a0 shot start
+on s5 shot swapped
+on p1 shot later
+on end shot end
+end

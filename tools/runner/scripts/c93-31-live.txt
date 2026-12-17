@@ -1,0 +1,4 @@
+on aimp shot aimp
+on aim2 shot aim2
+on firego fire f1 3
+on respawned shot road

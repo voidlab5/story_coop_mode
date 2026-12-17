@@ -1,0 +1,2 @@
+on shotp shot shotp
+on respawned shot road

@@ -1,0 +1,86 @@
+ready choccy
+wait 3
+align 20
+report a0
+world a0
+until 12.5
+leave_car
+until 20
+watch off
+until 27
+cloth a1 copies
+npcs a1
+world a1
+until 47
+cloth b1 copies
+npcs b1
+world b1
+until 68.5
+copyfire 3
+until 71
+law p1 copies
+combat p1
+world p1
+until 78.5
+copyfire 3
+until 81
+law p2 copies
+combat p2
+world p2
+until 88.5
+copyfire 3
+until 91
+law p3 copies
+combat p3
+world p3
+until 98.5
+copyfire 3
+until 101
+law p4 copies
+combat p4
+world p4
+cloth p4 copies
+npcs p4
+until 108.5
+copyfire 3
+until 111
+law p5 copies
+combat p5
+world p5
+until 118.5
+copyfire 3
+until 121
+law p6 copies
+combat p6
+world p6
+until 128.5
+copyfire 3
+until 131
+law p7 copies
+combat p7
+world p7
+until 138.5
+copyfire 3
+until 141
+law p8 copies
+combat p8
+world p8
+cloth p8 copies
+npcs p8
+until 148.5
+copyfire 3
+until 151
+law p9 copies
+combat p9
+world p9
+until 158.5
+copyfire 3
+until 161
+law p10 copies
+combat p10
+world p10
+until 166
+cloth end copies
+npcs end
+vlook end
+world end

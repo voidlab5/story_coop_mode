@@ -1,0 +1,8 @@
+on a0 shot start
+on p2 fire f1 6
+on p3 shot cops
+on p5 fire f2 6
+on p6 shot cops2
+on p8 shot cops3
+on end shot end
+end

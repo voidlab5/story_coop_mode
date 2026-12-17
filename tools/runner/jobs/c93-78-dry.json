@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.69-c994.dll"
+ ],
+ "id": "c93-78-dry",
+ "max_seconds": 420,
+ "world_seconds": 120,
+ "screenshot_every": 0,
+ "about": "A123 experiment (client c994): game 1 is put inside the jewellery store (goto -920.2 -1044.5 7.6) and tries, on display cases 9614e598 / ed86c391, what makes an object broken or looted: BREAK_ENTITY_GLASS, _DAMAGE_OBJECT_FRAGMENT_BY_INDEX, a bullet, _SET_ENTITY_FULLY_LOOTED (`objtest`). The recorder logs the changes on both games.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52889",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.68-c989",
+  "port": 52889,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "7A65762747EBE0788EE59288077529511CC9C1E43C074905B524265EC2AA8817",
+   "revived-bot.exe": "CE8987A70A034CDF623F1E6DEFCEC78B7BBF6AC3BE47A4C81680B68FE009422A"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

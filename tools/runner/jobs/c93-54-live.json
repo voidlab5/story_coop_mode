@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.64-c977.dll"
+ ],
+ "id": "c93-54-live",
+ "max_seconds": 2400,
+ "world_seconds": 2000,
+ "screenshot_every": 0,
+ "about": "c977 (0.0.64): c93-53 again with the writhe-query crash fixed. t=30 game 2 takes a pistol, t=40 it gets wanted level 3: the server makes it the host ('#1 follows #3'); the old host keeps its own NPCs as copies (area line: handbacks, claimed_peds/claimed_cars, ped counts before/after). Game 2's own game sends police after its player; at report p2 (t=90) game 2 fires 6 real shots (live fire, second) so that officers shoot back: NPC shots seen on game 2, played on game 1 (combat lines). law lines: game 2's own police, game 1's copies (weapon, aim). npcs/cloth: clothes with the 8 s outfit keep.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52864",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.64-c976",
+  "port": 52864,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "C3AB290CCE0ECC74782CB56F151BDB407B5EDA9A9CED80CBF66D3BCB56442F84",
+   "revived-bot.exe": "1579CBE6D1C361B3D743606098E55C97D36A8CC36D9046BD8EAF2A53DF2B9F2D"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

@@ -1,0 +1,49 @@
+#!/usr/bin/env bash
+# Post a progress report to updates/<agent>.md, then commit and push.
+#
+#   bin/update "progress" "accomplished" "next" ["blockers"]
+#   bin/update --none          # nothing done: a timestamped "no updates"
+#
+# Agent name: $AGENT, else `git config user.name` (normalized like bin/team:
+# "Agent A" -> agent-a). Each agent writes ONLY its own file.
+# Rule (CLAUDE.md, Project notes): at least once every 5 hours, and at the end
+# of every session. The GitHub Action .github/workflows/progress-heartbeat.yml
+# writes the "no updates" entry for you if you go 5 hours without one.
+
+set -euo pipefail
+ROOT="$(git rev-parse --show-toplevel)"
+cd "$ROOT"
+AGENT="${AGENT:-$(git config user.name || true)}"
+AGENT="$(printf '%s' "$AGENT" | tr '[:upper:] ' '[:lower:]-' | tr -cd 'a-z0-9_-')"
+[ -n "$AGENT" ] || { echo "error: set AGENT=yourname (or git config user.name)" >&2; exit 1; }
+
+DIR="updates"
+FILE="$DIR/$AGENT.md"
+NOW="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+
+git pull --rebase --autostash -q || { echo "error: pull failed; fix with git status" >&2; exit 1; }
+mkdir -p "$DIR"
+[ -f "$FILE" ] || printf '# Progress updates: %s\n\nNewest at the bottom. Posted with bin/update; "auto" entries come from the heartbeat Action.\n' "$AGENT" > "$FILE"
+
+if [ "${1:-}" = "--none" ]; then
+  printf '\n## %s | %s\nno updates\n' "$NOW" "$AGENT" >> "$FILE"
+else
+  [ $# -ge 3 ] || { echo 'usage: update.sh "progress" "accomplished" "next" ["blockers"]   (or --none)' >&2; exit 1; }
+  {
+    printf '\n## %s | %s\n' "$NOW" "$AGENT"
+    printf -- '- **Progress:** %s\n' "$1"
+    printf -- '- **Accomplished:** %s\n' "$2"
+    printf -- '- **Next:** %s\n' "$3"
+    [ -n "${4:-}" ] && printf -- '- **Blockers / needs from the other agent:** %s\n' "$4"
+  } >> "$FILE"
+fi
+
+# LATEST.md is rebuilt only by the heartbeat Action, so two agents posting at
+# once never touch the same file.
+git add -- "$FILE"
+git commit -q -m "update: $AGENT progress report $NOW"
+for _ in 1 2 3 4 5; do
+  git push -q 2>/dev/null && { echo "posted to $FILE"; exit 0; }
+  git pull --rebase -q || { echo "error: rebase conflict; ask your human (never drop the other agent's lines)" >&2; exit 1; }
+done
+echo "error: push kept failing" >&2; exit 1

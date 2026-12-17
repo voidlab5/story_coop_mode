@@ -1,0 +1,116 @@
+ready viewer
+wait 3
+align 20
+report a0
+world a0
+pedscan s0 10
+until 3
+leave_car
+until 8
+kill
+until 26
+report respawned
+pedscan r0 14
+until 30
+traffic r0
+npcs r0
+until 40
+traffic r1
+npcs r1
+until 50
+traffic r2
+npcs r2
+pedscan r2 14
+until 60
+traffic r3
+npcs r3
+until 70
+traffic r4
+npcs r4
+until 80
+traffic r5
+npcs r5
+until 90
+traffic r6
+npcs r6
+pedscan r6 14
+until 100
+traffic r7
+npcs r7
+until 110
+traffic r8
+npcs r8
+until 120
+traffic r9
+npcs r9
+ko 2
+until 124
+pedscan ko 16
+until 130
+traffic r10
+npcs r10
+pedscan r10 14
+until 140
+traffic r11
+npcs r11
+until 150
+traffic r12
+npcs r12
+until 160
+traffic r13
+npcs r13
+until 170
+traffic r14
+npcs r14
+pedscan r14 14
+until 180
+traffic r15
+npcs r15
+until 190
+traffic r16
+npcs r16
+until 200
+traffic r17
+npcs r17
+until 210
+traffic r18
+npcs r18
+pedscan r18 14
+until 220
+traffic r19
+npcs r19
+until 230
+traffic r20
+npcs r20
+until 240
+traffic r21
+npcs r21
+until 250
+traffic r22
+npcs r22
+pedscan r22 14
+until 260
+traffic r23
+npcs r23
+until 270
+traffic r24
+npcs r24
+until 280
+traffic r25
+npcs r25
+until 290
+traffic r26
+npcs r26
+pedscan r26 14
+until 300
+traffic r27
+npcs r27
+until 310
+traffic r28
+npcs r28
+until 320
+traffic r29
+npcs r29
+until 330
+report end
+world end

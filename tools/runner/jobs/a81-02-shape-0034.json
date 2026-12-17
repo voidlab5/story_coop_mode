@@ -1,0 +1,50 @@
+{
+ "id": "a81-02-shape-0034",
+ "about": "A81 ASK 2 control: same as a81-01 but the old all-zero vehicle velocity (client before 0.0.35)",
+ "console": "series-s",
+ "max_seconds": 300,
+ "world_seconds": 110,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.48-a81.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52741",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1"
+ },
+ "bot": {
+  "bin": "revived-0.0.48-rel",
+  "port": 52741,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "5C8FC61E7A49B6BD30304F064ED09D27052ABA0B930F2840170BDFFE66A983DF",
+   "revived-bot.exe": "D4F454F79031AFCB5BC5E32DDA497B5F4EA90AFE4DD34988248EBE78D1D8151D"
+  },
+  "bots": [
+   {
+    "name": "driver",
+    "circle": "-935.0,-1835.0,2.2",
+    "speed": 14,
+    "vehicle": "0",
+    "drive_from": 40,
+    "drive_to": 100,
+    "vehicle_shape": "client-0.0.34"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 60,
+   "shot": "s60"
+  },
+  {
+   "at": 90,
+   "shot": "s90"
+  }
+ ]
+}

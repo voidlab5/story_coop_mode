@@ -1,0 +1,42 @@
+{
+ "id": "a70-07-lot-cars",
+ "about": "A70: log the vehicles parked near the player on the Chapter 3 lot (for the adopt-car test)",
+ "console": "series-s",
+ "max_seconds": 230,
+ "world_seconds": 60,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.38-a1.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52731",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_GAME_THREAD": "0"
+ },
+ "bot": {
+  "bin": "revived-0.0.37-rel",
+  "port": 52731,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "3D50F4F84C7450A49CFDC281EA98BA4BCD4FCDCDE393879746BE422FB62E3DD9",
+   "revived-bot.exe": "342B49FADAADFA7FE59DB54E9F0DED3F8EE299693EE6413537402E4BE003F776"
+  },
+  "bots": [
+   {
+    "name": "bot1",
+    "circle": "-948.0,-1840.0,2.2"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 55,
+   "shot": "end"
+  }
+ ]
+}

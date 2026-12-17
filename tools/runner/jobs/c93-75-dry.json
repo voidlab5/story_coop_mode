@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.69-c992.dll"
+ ],
+ "id": "c93-75-dry",
+ "max_seconds": 420,
+ "world_seconds": 120,
+ "screenshot_every": 0,
+ "about": "A123 fix check, client c992 (0.0.69): a remote player's body is dressed again when that player's outfit list changes (until now only a new body got it: 11-143 s late, stripped first). Game 1 puts the mask's 4 items on with the new `wear` test command, takes them off, puts the body armor item on; game 2 records its body of game 1 (rec: body#1 outfit ...).",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52886",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.68-c989",
+  "port": 52886,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "7A65762747EBE0788EE59288077529511CC9C1E43C074905B524265EC2AA8817",
+   "revived-bot.exe": "CE8987A70A034CDF623F1E6DEFCEC78B7BBF6AC3BE47A4C81680B68FE009422A"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

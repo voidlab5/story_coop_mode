@@ -1,0 +1,73 @@
+{
+ "id": "a74-19-cpt3-save",
+ "about": "A74 (A-1): host's Chapter 3 save reaches free roam with the 0.0.30 release DLL and a bot",
+ "console": "series-s",
+ "max_seconds": 240,
+ "world_seconds": 60,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.30-lan.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52720",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_GAME_THREAD": "0",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1"
+ },
+ "bot": {
+  "bin": "revived-0.0.26-a1-slowmo",
+  "port": 52720,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "313D5EBA5360CFD10A3B86D2682EA802A846D4B397A02A7593034E6342D4C3B6",
+   "revived-bot.exe": "BCE465C38B6C98DD73B859465BC54EA9B327178E9DB085CB59A7B631140B970B"
+  },
+  "bots": [
+   {
+    "name": "buddy",
+    "circle": "-800.81,1746.14,5.9"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 10,
+   "shot": "spawn"
+  },
+  {
+   "at": 15,
+   "hold": 0.3,
+   "key": "0x77"
+  },
+  {
+   "at": 17,
+   "hold": 0.3,
+   "key": "0x7a"
+  },
+  {
+   "at": 18,
+   "shot": "menu"
+  },
+  {
+   "at": 26,
+   "shot": "t26"
+  },
+  {
+   "at": 30,
+   "hold": 0.3,
+   "key": "0x77"
+  },
+  {
+   "at": 35,
+   "shot": "t35"
+  },
+  {
+   "at": 50,
+   "shot": "t50"
+  }
+ ]
+}

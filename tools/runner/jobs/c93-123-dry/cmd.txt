@@ -1,0 +1,26 @@
+ready viewer
+align 40
+leave_car
+wait 4
+leave_car
+goto -920.2 -1044.5 7.6
+until 28
+ownpeds 30 h0
+until 40
+report s1
+until 52
+report f1
+until 58
+npcs h1
+report f1b
+until 64
+report s3
+until 70
+report f2
+until 76
+report s4
+ownpeds 30 h1b
+until 86
+report s5
+ownpeds 30 h2
+report end

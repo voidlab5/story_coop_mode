@@ -1,0 +1,273 @@
+{
+ "id": "c93-01-viewer-guns",
+ "about": "A93 chat-session viewer job on the Chapter 3 save (DLL revived-0.0.49-c931, 285bee76...ae37; runner 0.3.13). Probe time now runs from the first interactive frame without resetting. F at 8 s. gunner (pistol 7f0243fe) watched for probe 4-75 s: nav task, then the aim task from 40 s (A91 pose). rifle (weapon 241c85a2 'Wortham W-10') watched 75-125 s: a different gun on screen? REVIVED_TEST_GIVE puts 13a8dc79, 1cdd313e and 7f0243fe into our own inventory at 12/32/52 s and draws them (local_weapon in the report should follow). World 150/162 s: Tab held while the mouse drags up, then down-right (the tester's weapon wheel: pistol, binoculars).",
+ "console": "series-s",
+ "max_seconds": 480,
+ "world_seconds": 182,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.49-c931.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52811",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_GREY": "aim",
+  "REVIVED_GREY_AIM_AT": "40",
+  "REVIVED_TEST_WATCH": "gunner@4-75,rifle@75-125",
+  "REVIVED_TEST_GIVE": "13a8dc79@12,1cdd313e@32,7f0243fe@52"
+ },
+ "bot": {
+  "bin": "revived-0.0.49-a90",
+  "port": 52811,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "A76664D3A0378799F2EAF412188AA858E582D7498C8BB80F183D084F25655192",
+   "revived-bot.exe": "15D819590B79DC484D1F27709BF031EA59FB346D083CA4054B89E0FD47E54510"
+  },
+  "bots": [
+   {
+    "name": "gunner",
+    "circle": "-957.0,-1846.0,2.2",
+    "weapon": "7f0243fe"
+   },
+   {
+    "name": "rifle",
+    "circle": "-950.0,-1838.0,2.2",
+    "weapon": "241c85a2"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 8,
+   "key": "f",
+   "hold": 0.12
+  },
+  {
+   "at": 15,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 20,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 25,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 30,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 35,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 36,
+   "shot": "s036"
+  },
+  {
+   "at": 40,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 44,
+   "shot": "s044"
+  },
+  {
+   "at": 45,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 50,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 52,
+   "shot": "s052"
+  },
+  {
+   "at": 55,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 60,
+   "shot": "s060"
+  },
+  {
+   "at": 60,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 65,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 68,
+   "shot": "s068"
+  },
+  {
+   "at": 70,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 75,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 76,
+   "shot": "s076"
+  },
+  {
+   "at": 80,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 84,
+   "shot": "s084"
+  },
+  {
+   "at": 85,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 90,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 92,
+   "shot": "s092"
+  },
+  {
+   "at": 95,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 100,
+   "shot": "s100"
+  },
+  {
+   "at": 100,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 105,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 108,
+   "shot": "s108"
+  },
+  {
+   "at": 110,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 115,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 116,
+   "shot": "s116"
+  },
+  {
+   "at": 120,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 124,
+   "shot": "s124"
+  },
+  {
+   "at": 125,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 130,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 132,
+   "shot": "s132"
+  },
+  {
+   "at": 135,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 140,
+   "shot": "s140"
+  },
+  {
+   "at": 140,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 145,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 148,
+   "shot": "s148"
+  },
+  {
+   "at": 150,
+   "key": "0x09",
+   "hold": 1.6,
+   "mouse_dx": 0,
+   "mouse_dy": -300
+  },
+  {
+   "at": 156,
+   "shot": "s156-wheel-up"
+  },
+  {
+   "at": 162,
+   "key": "0x09",
+   "hold": 1.6,
+   "mouse_dx": 300,
+   "mouse_dy": 300
+  },
+  {
+   "at": 168,
+   "shot": "s168-wheel-downright"
+  },
+  {
+   "at": 176,
+   "shot": "s176"
+  }
+ ]
+}

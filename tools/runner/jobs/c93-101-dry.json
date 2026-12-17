@@ -1,0 +1,48 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.71-c1010.dll"
+ ],
+ "id": "c93-101-dry",
+ "max_seconds": 420,
+ "world_seconds": 120,
+ "screenshot_every": 0,
+ "about": "0.0.71 (c1010): object states are read from the object (no script handle per object: c93-99/100-play, game 1 stopped in the title's trap at image+0xD3BBEF with its handle pool full). Check that broken / looted still sync: game 1 breaks and empties 2 cases, kills 2 NPCs; game 2 records.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52912",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999",
+   "REVIVED_TEST_WATCH_OFF": "1"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.71-c1010",
+  "port": 52912,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "73A4718190FEC00681B3EC9737EF81EC448AF4042E5B2C12AA2C7ABB16D6FBF6",
+   "revived-bot.exe": "D5374378B6B662D5991E3E7F778402345375C01E0C99BB72C549AA33F4780EBF"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

@@ -1,0 +1,129 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.49-c931.dll"
+ ],
+ "id": "c93-04-two-games",
+ "max_seconds": 720,
+ "world_seconds": 62,
+ "screenshot_every": 0,
+ "about": "A93 third TWO-GAME run (runner 0.4.2, DLL revived-0.0.49-c931). Changes: each game gets its F 8 s after it reaches the world (that timing worked in single-game runs; in c93-03 game 2 got F only after the 45 s settle and stayed in the car), and the windows are tiled on the monitor the game is on (bigger tiles, so the weapon wheel drag and aim should land). Sequence on the job clock: back into the car, drive, out, walk, Tab-wheel pistol, aim + 2 shots, Tab-wheel binoculars; every screenshot is a pair (game 1 does it, game 2 'viewer' faces choccy's body).",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52814",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-9999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.49-a90",
+  "port": 52814,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "A76664D3A0378799F2EAF412188AA858E582D7498C8BB80F183D084F25655192",
+   "revived-bot.exe": "15D819590B79DC484D1F27709BF031EA59FB346D083CA4054B89E0FD47E54510"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 8,
+   "clock": "first",
+   "key": "f",
+   "hold": 0.12
+  },
+  {
+   "at": 8,
+   "clock": "second",
+   "key": "f",
+   "hold": 0.12,
+   "to": "second"
+  },
+  {
+   "at": 4,
+   "shot": "01-on-foot"
+  },
+  {
+   "at": 6,
+   "key": "f",
+   "hold": 0.12
+  },
+  {
+   "at": 13,
+   "shot": "02-in-car"
+  },
+  {
+   "at": 15,
+   "key": "w",
+   "hold": 2.5
+  },
+  {
+   "at": 19,
+   "shot": "03-drove"
+  },
+  {
+   "at": 21,
+   "key": "f",
+   "hold": 0.12
+  },
+  {
+   "at": 27,
+   "shot": "04-out"
+  },
+  {
+   "at": 29,
+   "key": "w",
+   "hold": 1.5
+  },
+  {
+   "at": 32,
+   "key": "0x09",
+   "hold": 1.6,
+   "mouse_dx": 0,
+   "mouse_dy": -300
+  },
+  {
+   "at": 37,
+   "shot": "05-pistol"
+  },
+  {
+   "at": 39,
+   "aim": 5.0,
+   "shots": 2,
+   "shot": "06-aiming"
+  },
+  {
+   "at": 46,
+   "shot": "07-after-shots"
+  },
+  {
+   "at": 48,
+   "key": "0x09",
+   "hold": 1.6,
+   "mouse_dx": 300,
+   "mouse_dy": 300
+  },
+  {
+   "at": 53,
+   "shot": "08-binoculars"
+  },
+  {
+   "at": 58,
+   "shot": "09-end"
+  }
+ ]
+}

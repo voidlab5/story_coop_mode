@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.84-c1022.dll"
+ ],
+ "id": "c93-117-dry",
+ "max_seconds": 640,
+ "world_seconds": 200,
+ "screenshot_every": 0,
+ "about": "0.0.84: (1) the tester's crash again: game 2 stays in its car, game 1 gets in as passenger (trainer intocar). Pass: game 2 alive, passenger_last 'sent N -> seat 0'. (2) bodies never ragdoll: shots at the other player's body, bodydmg ragdoll=false. (3) bodies' PvP group is not their own (a448ef1c).",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52937",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.84-c1022",
+  "port": 52937,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "8E7F36707B5641C781E6B1C7BEA3DE891332972DE8BF7A129D80CE0F75CB8B4B",
+   "revived-bot.exe": "280CD0FE2B58E38285C878A8A9207124B1D76062D52BD8FA6D94AF0A97986820"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

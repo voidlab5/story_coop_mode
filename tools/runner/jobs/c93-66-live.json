@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.66-c988.dll"
+ ],
+ "id": "c93-66-live",
+ "max_seconds": 2400,
+ "world_seconds": 2000,
+ "screenshot_every": 0,
+ "about": "c988 (0.0.66): A119 with real bullets. Game 2 fires a real bullet of its own into its nearest copy six times (hurtcopy real): its hits line must show them found (sent, by_damage_record), game 1's the same number in, with health dropping (health_checked_landed) or the ped gaining health data (last=).",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52876",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.66-c986",
+  "port": 52876,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "1453C523FF689BE667909330915AA716096AA54A0356CCFCE2B761301C4DD339",
+   "revived-bot.exe": "C197977716ADC08B2972CEBD2398263688AF581BD2A549C2CE2156D0326CA089"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

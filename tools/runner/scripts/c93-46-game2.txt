@@ -1,0 +1,45 @@
+ready choccy
+wait 3
+align 20
+report a0
+world a0
+npcs a0
+vstat a0
+until 12.5
+leave_car
+until 20
+watch off
+until 30
+world b0
+npcs b0
+pedscan b0 12 copies
+vstat b0
+until 38
+world b1
+until 46
+world h0
+until 52
+world h0b
+until 60
+world h1
+pedscan h1 14
+until 80
+world h2
+pedscan h2 14
+traffic h2
+until 100
+world h3
+until 125
+world k1
+until 150
+world k2
+pedscan k2 14
+until 180
+world k3
+kill
+until 200
+report respawned
+world m0
+until 240
+world m2
+report end

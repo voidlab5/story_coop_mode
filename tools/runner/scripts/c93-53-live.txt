@@ -1,0 +1,4 @@
+on a0 shot start
+on s5 shot swapped
+on p4 shot police
+on end shot end

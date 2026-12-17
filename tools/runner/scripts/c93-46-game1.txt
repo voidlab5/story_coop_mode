@@ -1,0 +1,46 @@
+ready viewer
+wait 3
+align 20
+report a0
+world a0
+vstat a0
+until 12
+leave_car
+until 30
+world a1
+until 40
+kill
+until 58
+report respawned
+world r0
+until 80
+world r1
+until 100
+world r2
+watch on
+until 112
+watch off
+report back
+world k0
+until 125
+world k1
+npcs k1
+traffic k1
+vstat k1
+until 150
+world k2
+npcs k2
+pedscan k2 12 copies
+until 175
+world k3
+npcs k3
+until 200
+world m0
+until 215
+world m1
+pedscan m1 12
+until 240
+world m2
+npcs m2
+vstat end
+report end

@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.63-c970.dll"
+ ],
+ "id": "c93-47-live",
+ "max_seconds": 2400,
+ "world_seconds": 2000,
+ "screenshot_every": 0,
+ "about": "c970 (0.0.63): vehicle look and NPC guns. Both games stay together at the start spot (game 2 follows host 1). vlook on both: each copy's preset hash against the host's vehicle with the same key. t=40 the host gets wanted level 2: police should come; combat lines show the host's armed peds (weapon, target, flags, shots) and the relationship groups nearby, game 2's show what its copies hold, aim tasks and shots played. t=130 the host's level is cleared and game 2 gets wanted level 2: the host should hear it and send its police after game 2's body.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52857",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.63-c970",
+  "port": 52857,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "BA3FC8EEF4433703DAAD7DE818E084D14420FA4C8DEB0E82CEB5B16383A8134A",
+   "revived-bot.exe": "9ADED7977321BED84123E733F09B280957063CE517A0A996F19E4ABB8FDEEFDF"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

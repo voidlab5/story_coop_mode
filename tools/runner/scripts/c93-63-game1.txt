@@ -1,0 +1,25 @@
+ready viewer
+wait 3
+align 20
+report a0
+world a0
+until 12
+leave_car
+until 44
+hits h1
+report h1
+until 54
+hits h2
+report h2
+until 64
+hits h3
+report h3
+until 74
+hits h4
+report h4
+until 95
+hits f1
+until 110
+hits end
+world end
+report end

@@ -1,0 +1,392 @@
+{
+ "id": "a93-05-viewer",
+ "about": "A93/A94/A91 combined viewer job at the parking lot, third try (DLL revived-0.0.49-a93view4, 11ec3107...4d94). W/S taps at 24/28 s free Jason from the railing (tester's tip) and short W/S taps every 10 s keep him from leaning again (a93-04 lost its second half to a lean cinematic). The watch waits 8 s for ground, then warps anyway. driver: world van 1eeeab2f (path world-car-boat-2: seated from path t=70, drives 8 m from t=95, out at t=126); gunner with the pistol: nav task, then the aim task from probe 130 s.",
+ "console": "series-s",
+ "max_seconds": 500,
+ "world_seconds": 205,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\0009000000000001.zip",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.49-a93view4.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52805",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_GREY": "aim",
+  "REVIVED_GREY_AIM_AT": "130",
+  "REVIVED_TEST_WATCH": "driver@4-115,gunner@115-600"
+ },
+ "bot": {
+  "bin": "revived-0.0.49-a90",
+  "port": 52805,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "A76664D3A0378799F2EAF412188AA858E582D7498C8BB80F183D084F25655192",
+   "revived-bot.exe": "15D819590B79DC484D1F27709BF031EA59FB346D083CA4054B89E0FD47E54510"
+  },
+  "bots": [
+   {
+    "name": "driver",
+    "path": "paths/world-car-boat-2.txt",
+    "model": "1545b75d",
+    "outfit": "025f155a:1155669136,0a10293e:1155669136,1aa4451f:1155669136,1ffa54dc:1155669136,25789079:1155669136,32fe9e34:1155669136,38c92bd2:1155669136,404369b4:1155669136,4763f298:1155669136,55a08b23:1155669136,5d08bce5:1155669136,6f26d753:1155669136,76978833:1155669136,7d49e472:866041274,879757f2:1155669136,90355d25:1155669136,97cea2b6:1155669136,9b355f82:1155669136,9bb292b4:1155669136,af03009b:1155669136,af85056d:1155669136,b0d52151:1155669136,b2024167:1155669136,b543c553:1155669136,b9bab173:1155669136,bb795106:1155669136,bdbfef4d:1155669136,bf43d9dd:1155669136,c8c73da0:1155669136,ca00e972:1155669136,8595c4c1:1155669136,6bfbdc1a:1155669136,e2e1e38b:1155669136,5f119040:506398772,683e9b0a:1155669136,afec22c6:1155669136,f454bfe1:1832015068"
+   },
+   {
+    "name": "gunner",
+    "circle": "-957.0,-1846.0,2.2",
+    "weapon": "7f0243fe"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 24,
+   "key": "w",
+   "hold": 0.5
+  },
+  {
+   "at": 28,
+   "key": "s",
+   "hold": 0.5
+  },
+  {
+   "at": 37,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 40,
+   "key": "w",
+   "hold": 0.15
+  },
+  {
+   "at": 42,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 47,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 50,
+   "key": "s",
+   "hold": 0.15
+  },
+  {
+   "at": 52,
+   "shot": "s052"
+  },
+  {
+   "at": 52,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 57,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 60,
+   "shot": "s060"
+  },
+  {
+   "at": 60,
+   "key": "w",
+   "hold": 0.15
+  },
+  {
+   "at": 62,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 67,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 68,
+   "shot": "s068"
+  },
+  {
+   "at": 70,
+   "key": "s",
+   "hold": 0.15
+  },
+  {
+   "at": 72,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 76,
+   "shot": "s076"
+  },
+  {
+   "at": 77,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 80,
+   "key": "w",
+   "hold": 0.15
+  },
+  {
+   "at": 82,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 84,
+   "shot": "s084"
+  },
+  {
+   "at": 87,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 90,
+   "key": "s",
+   "hold": 0.15
+  },
+  {
+   "at": 92,
+   "shot": "s092"
+  },
+  {
+   "at": 92,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 97,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 100,
+   "shot": "s100"
+  },
+  {
+   "at": 100,
+   "key": "w",
+   "hold": 0.15
+  },
+  {
+   "at": 102,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 107,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 108,
+   "shot": "s108"
+  },
+  {
+   "at": 110,
+   "key": "s",
+   "hold": 0.15
+  },
+  {
+   "at": 112,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 116,
+   "shot": "s116"
+  },
+  {
+   "at": 117,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 120,
+   "key": "w",
+   "hold": 0.15
+  },
+  {
+   "at": 122,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 124,
+   "shot": "s124"
+  },
+  {
+   "at": 127,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 130,
+   "key": "s",
+   "hold": 0.15
+  },
+  {
+   "at": 132,
+   "shot": "s132"
+  },
+  {
+   "at": 132,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 137,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 140,
+   "shot": "s140"
+  },
+  {
+   "at": 140,
+   "key": "w",
+   "hold": 0.15
+  },
+  {
+   "at": 142,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 147,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 148,
+   "shot": "s148"
+  },
+  {
+   "at": 150,
+   "key": "s",
+   "hold": 0.15
+  },
+  {
+   "at": 152,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 156,
+   "shot": "s156"
+  },
+  {
+   "at": 157,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 160,
+   "key": "w",
+   "hold": 0.15
+  },
+  {
+   "at": 162,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 164,
+   "shot": "s164"
+  },
+  {
+   "at": 167,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 170,
+   "key": "s",
+   "hold": 0.15
+  },
+  {
+   "at": 172,
+   "shot": "s172"
+  },
+  {
+   "at": 172,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 177,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 180,
+   "shot": "s180"
+  },
+  {
+   "at": 180,
+   "key": "w",
+   "hold": 0.15
+  },
+  {
+   "at": 182,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 187,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 188,
+   "shot": "s188"
+  },
+  {
+   "at": 190,
+   "key": "s",
+   "hold": 0.15
+  },
+  {
+   "at": 192,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 196,
+   "shot": "s196"
+  },
+  {
+   "at": 197,
+   "mouse_dx": -6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 200,
+   "key": "w",
+   "hold": 0.15
+  },
+  {
+   "at": 202,
+   "mouse_dx": 6,
+   "mouse_dy": 0
+  },
+  {
+   "at": 204,
+   "shot": "s204"
+  }
+ ]
+}

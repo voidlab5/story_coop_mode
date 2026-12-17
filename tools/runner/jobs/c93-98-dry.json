@@ -1,0 +1,48 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.70-c1009.dll"
+ ],
+ "id": "c93-98-dry",
+ "max_seconds": 420,
+ "world_seconds": 120,
+ "screenshot_every": 0,
+ "about": "0.0.70 release build (client, server, bot c1009), all of tonight's fixes in one run, both games in the jewellery store: mask on/off (wear), pistol drawn and put away, 2 cases broken and emptied, 2 NPCs killed. Game 2 records its body of game 1, its objects and its copies.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52909",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999",
+   "REVIVED_TEST_WATCH_OFF": "1"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.70-c1009",
+  "port": 52909,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "EC1E76B1F241CEADFE01E33B019787967F1D68E70249FF0718BA83DA2A23A6D7",
+   "revived-bot.exe": "951FE5CDAD628A35CB56CF8302DD2F63AA396E961A21362D877C6E60759D1A23"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

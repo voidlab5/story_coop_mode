@@ -1,0 +1,97 @@
+{
+ "id": "a85-01-ui-blips",
+ "about": "A85 (A-3) 0.0.43-a85: icon-pack tags, top session bar, game minimap/pause-map blips for 3 bots (near, 40 m, 170 m). Look at: tag style, session bar, minimap blips, pause menu/map; report 'blips:' line.",
+ "console": "series-s",
+ "max_seconds": 260,
+ "world_seconds": 75,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\0009000000000001.zip",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.43-a85.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52745",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_GAME_THREAD": "0"
+ },
+ "bot": {
+  "bin": "revived-0.0.41-rel",
+  "port": 52745,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "7212EA7CA87BA37AFFB07C31FC867E621ECA59D03D8AAEFE9BCCD84DA56D5733",
+   "revived-bot.exe": "F4D96476A950F859CCA63B67B0B7D2C3901893D1B323F0F94BE87E9F8759884D"
+  },
+  "bots": [
+   {
+    "name": "synthiiil",
+    "path": "paths\\boat-walk-1.txt",
+    "offset": "1.5,1.0,0"
+   },
+   {
+    "name": "TomixhdXx",
+    "path": "paths\\boat-walk-1.txt",
+    "offset": "40,10,0"
+   },
+   {
+    "name": "Zigzag",
+    "path": "paths\\boat-walk-1.txt",
+    "offset": "-150,90,0"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 25,
+   "shot": "s25-tags-bar"
+  },
+  {
+   "at": 30,
+   "shot": "s30-tags-bar"
+  },
+  {
+   "at": 32,
+   "mouse_dx": 900,
+   "mouse_dy": 0
+  },
+  {
+   "at": 36,
+   "shot": "s36-edge"
+  },
+  {
+   "at": 38,
+   "mouse_dx": 900,
+   "mouse_dy": 0
+  },
+  {
+   "at": 42,
+   "shot": "s42-back"
+  },
+  {
+   "at": 48,
+   "key": "0x1B",
+   "hold": 0.2
+  },
+  {
+   "at": 52,
+   "shot": "s52-pause"
+  },
+  {
+   "at": 57,
+   "shot": "s57-pause"
+  },
+  {
+   "at": 60,
+   "key": "0x1B",
+   "hold": 0.2
+  },
+  {
+   "at": 65,
+   "shot": "s65-after"
+  }
+ ]
+}

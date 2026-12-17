@@ -1,0 +1,44 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.49-c935.dll"
+ ],
+ "id": "c93-11-live",
+ "max_seconds": 1900,
+ "world_seconds": 1500,
+ "screenshot_every": 0,
+ "about": "A99 live two-game check (DLL revived-0.0.49-c935 7a2ee01b...cd7c): on-foot body correction (snap when off for too long, TASK_STAND_STILL for a standing player, aim heading only when near). Reports carry err = distance between the body and its player, and snaps/holds counters.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52821",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.49-a90",
+  "port": 52821,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "A76664D3A0378799F2EAF412188AA858E582D7498C8BB80F183D084F25655192",
+   "revived-bot.exe": "15D819590B79DC484D1F27709BF031EA59FB346D083CA4054B89E0FD47E54510"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ]
+ },
+ "actions": []
+}

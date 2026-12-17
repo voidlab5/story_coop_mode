@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.65-c983.dll"
+ ],
+ "id": "c93-60-live",
+ "max_seconds": 2400,
+ "world_seconds": 2000,
+ "screenshot_every": 0,
+ "about": "c983 (0.0.65): hand-back when the area changes hands, and the area part of the top bar. t=40 game 2 (follower) gets wanted level 3 and becomes the host; game 1 keeps its own pedestrians as copies where they match (now within 8 m, same model). Game 1's area lines s1..s5: claimed_peds against copies_peds, claim_miss[no_ped_of_model / too_far / mean_far_m / unfit] say why the others did not match; ped counts before and after. Screenshots start, swapped (t=60) and back show the top bar: 'Your area' (green disc) on the host, '<name>'s area' (blue ring) on the follower.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52870",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.65-c983",
+  "port": 52870,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "86BBA648C95BF4DCA378CDA94F59C6D15C3F385ED397E068E58933300BD9EDDE",
+   "revived-bot.exe": "E5F17953244AEE268B181314EB1938B552D8FDF9F4181B0DC72FF5626EC9AAE5"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

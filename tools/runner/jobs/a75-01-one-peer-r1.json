@@ -1,0 +1,58 @@
+{
+ "id": "a75-01-one-peer-r1",
+ "about": "A75 row 6 baseline: one clean rendered bot (frame time, snapshot age)",
+ "console": "series-s",
+ "max_seconds": 220,
+ "world_seconds": 74,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\0009000000000001.zip",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.21-a2-menu.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52710",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_GAME_THREAD": "0",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1"
+ },
+ "bot": {
+  "bin": "revived-0.0.21-a1-badlink",
+  "port": 52710,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "59B0CD868C9F48A01B49E8F0B0E8F417560A395595048D03FCE15FF6978AEADE",
+   "revived-bot.exe": "E932F022931903388AB27F220C51C8ADD573BB1FC059818F6B9C450C432D4444"
+  },
+  "bots": [
+   {
+    "name": "bot1",
+    "path": "paths\\boat-walk-1.txt"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 15,
+   "shot": "peers-15"
+  },
+  {
+   "at": 30,
+   "shot": "peers-30"
+  },
+  {
+   "at": 45,
+   "shot": "peers-45"
+  },
+  {
+   "at": 60,
+   "shot": "peers-60"
+  },
+  {
+   "at": 70,
+   "shot": "peers-70"
+  }
+ ]
+}

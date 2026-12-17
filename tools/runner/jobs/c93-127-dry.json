@@ -1,0 +1,46 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.91-c1032.dll"
+ ],
+ "id": "c93-127-dry",
+ "max_seconds": 640,
+ "world_seconds": 120,
+ "screenshot_every": 0,
+ "about": "A143 new F8 menu: main, Self, armor, run speed slider, Settings theme -> Slate, Vehicles search 'pan', spawn; screenshots m1..m7 of game 1.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52937",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.91-c1032",
+  "port": 52937,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "D847698F5C65DF1BE7E1F59964303CC086CB91CEE9B3AC4AE3D0EB164FDBDAE2",
+   "revived-bot.exe": "1D38F43BCD4AFE65948DFE11EFBAC2D24030925D536E0BB675139B45EA29BF78"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

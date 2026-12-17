@@ -1,0 +1,29 @@
+ready choccy
+trainer god on
+align 40
+leave_car
+wait 4
+leave_car
+until 30
+goto -919.0 -1046.0 7.6
+until 34
+ownpeds 30 g1
+until 40
+ownpeds 30 g2
+until 46
+weapon 7f0243fe
+until 50
+facenpc
+until 57
+npcs n1
+facenpc
+until 62
+ownpeds 30 g2b
+until 68
+facenpc
+until 74
+ownpeds 30 g3
+npcs n2
+until 84
+ownpeds 30 g4
+report end2

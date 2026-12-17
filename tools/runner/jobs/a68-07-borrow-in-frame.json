@@ -1,0 +1,104 @@
+{
+  "id": "a68-07-borrow-in-frame",
+  "about": "A68 borrow test 5: revived.dll 0.0.11, REVIVED_PUPPETS=1 + REVIVED_GAME_THREAD=1: the puppet writes (ped rows + traced copies) are applied from the look_pull hook inside the game's frame; the tick only publishes the target and counts put-backs. Copies switch off if one apply takes > 2 ms.",
+  "console": "series-s",
+  "max_seconds": 1500,
+  "world_seconds": 100,
+  "screenshot_every": 0,
+  "saves_from": "C:\\Users\\<user>\\Downloads\\0009000000000001.zip",
+  "mods": [
+    "revived-probe-0.0.3.dll",
+    "revived-0.0.11.dll"
+  ],
+  "env": {
+    "REVIVED_SERVER": "127.0.0.1:7777",
+    "REVIVED_NAME": "choccy",
+    "REVIVED_PUPPETS": "1",
+    "REVIVED_GAME_THREAD": "1"
+  },
+  "bot": {
+    "bin": "revived-0.0.1",
+    "port": 7777,
+    "bots_at": "start",
+    "sha256": {
+      "revived-server.exe": "48DFB31EC96D72B9D73BC9D1D517FE4EAB6728C39CF4677F8E09A7C9821BB506",
+      "revived-bot.exe": "E3D2CC1FD011E78A09651E54058D1C3F99CA04C33B63634414F4E7B4EAC3A347"
+    },
+    "bots": [
+      {
+        "name": "bot1",
+        "path": "paths\\boat-walk-1.txt"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "at": 15,
+      "shot": "copies-15"
+    },
+    {
+      "at": 20,
+      "shot": "copies-20"
+    },
+    {
+      "at": 25,
+      "shot": "copies-25"
+    },
+    {
+      "at": 30,
+      "shot": "copies-30"
+    },
+    {
+      "at": 35,
+      "shot": "copies-35"
+    },
+    {
+      "at": 40,
+      "shot": "copies-40"
+    },
+    {
+      "at": 45,
+      "shot": "copies-45"
+    },
+    {
+      "at": 50,
+      "shot": "copies-50"
+    },
+    {
+      "at": 55,
+      "shot": "copies-55"
+    },
+    {
+      "at": 60,
+      "shot": "copies-60"
+    },
+    {
+      "at": 65,
+      "shot": "copies-65"
+    },
+    {
+      "at": 70,
+      "shot": "copies-70"
+    },
+    {
+      "at": 75,
+      "shot": "copies-75"
+    },
+    {
+      "at": 80,
+      "shot": "copies-80"
+    },
+    {
+      "at": 85,
+      "shot": "copies-85"
+    },
+    {
+      "at": 90,
+      "shot": "copies-90"
+    },
+    {
+      "at": 95,
+      "shot": "copies-95"
+    }
+  ]
+}

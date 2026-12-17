@@ -1,0 +1,204 @@
+{
+ "id": "a77-04-jason-and-driver",
+ "about": "A77+A70 (A-1) 0.0.33: Jason (model + real outfit) beside Lucia; a dressed driver in a car 10-45 s",
+ "console": "series-s",
+ "max_seconds": 280,
+ "world_seconds": 115,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.33-a1-outfit.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52725",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_GAME_THREAD": "0",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1"
+ },
+ "bot": {
+  "bin": "revived-0.0.33-a1-outfit",
+  "port": 52725,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "26F66BEED99B0F5F1AF81FFFCE8D9E6E3ED98B177F40CB22021B7C3D40DB66E6",
+   "revived-bot.exe": "8AE56F2B2777BA9A826F7E080C871987F6E569F9C0790918CAA229B837DBEE63"
+  },
+  "bots": [
+   {
+    "name": "jason",
+    "circle": "-948.0,-1840.0,2.2",
+    "model": "1545b75d",
+    "outfit": "025f155a:1155669136,0a10293e:1155669136,1aa4451f:1155669136,1ffa54dc:1155669136,25789079:1155669136,32fe9e34:1155669136,38c92bd2:1155669136,404369b4:1155669136,4763f298:1155669136,55a08b23:1155669136,5d08bce5:1155669136,6f26d753:1155669136,76978833:1155669136,7d49e472:866041274,879757f2:1155669136,90355d25:1155669136,97cea2b6:1155669136,9b355f82:1155669136,9bb292b4:1155669136,af03009b:1155669136,af85056d:1155669136,b0d52151:1155669136,b2024167:1155669136,b543c553:1155669136,b9bab173:1155669136,bb795106:1155669136,bdbfef4d:1155669136,bf43d9dd:1155669136,c8c73da0:1155669136,ca00e972:1155669136,8595c4c1:1155669136,6bfbdc1a:1155669136,e2e1e38b:1155669136,5f119040:506398772,683e9b0a:1155669136,afec22c6:1155669136,f454bfe1:1832015068"
+   },
+   {
+    "name": "driver",
+    "circle": "-935.0,-1835.0,2.2",
+    "speed": 8,
+    "vehicle": "0",
+    "drive_from": 45,
+    "drive_to": 95
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 45,
+   "shot": "s45"
+  },
+  {
+   "at": 47,
+   "mouse_dx": 500,
+   "mouse_dy": 0
+  },
+  {
+   "at": 48.5,
+   "shot": "s45b"
+  },
+  {
+   "at": 51,
+   "shot": "s51"
+  },
+  {
+   "at": 53,
+   "mouse_dx": 500,
+   "mouse_dy": 0
+  },
+  {
+   "at": 54.5,
+   "shot": "s51b"
+  },
+  {
+   "at": 57,
+   "shot": "s57"
+  },
+  {
+   "at": 59,
+   "mouse_dx": 500,
+   "mouse_dy": 0
+  },
+  {
+   "at": 60.5,
+   "shot": "s57b"
+  },
+  {
+   "at": 63,
+   "shot": "s63"
+  },
+  {
+   "at": 65,
+   "mouse_dx": 500,
+   "mouse_dy": 0
+  },
+  {
+   "at": 66.5,
+   "shot": "s63b"
+  },
+  {
+   "at": 69,
+   "shot": "s69"
+  },
+  {
+   "at": 71,
+   "mouse_dx": 500,
+   "mouse_dy": 0
+  },
+  {
+   "at": 72.5,
+   "shot": "s69b"
+  },
+  {
+   "at": 75,
+   "shot": "s75"
+  },
+  {
+   "at": 77,
+   "mouse_dx": 500,
+   "mouse_dy": 0
+  },
+  {
+   "at": 78.5,
+   "shot": "s75b"
+  },
+  {
+   "at": 81,
+   "shot": "s81"
+  },
+  {
+   "at": 83,
+   "mouse_dx": 500,
+   "mouse_dy": 0
+  },
+  {
+   "at": 84.5,
+   "shot": "s81b"
+  },
+  {
+   "at": 87,
+   "shot": "s87"
+  },
+  {
+   "at": 89,
+   "mouse_dx": 500,
+   "mouse_dy": 0
+  },
+  {
+   "at": 90.5,
+   "shot": "s87b"
+  },
+  {
+   "at": 93,
+   "shot": "s93"
+  },
+  {
+   "at": 95,
+   "mouse_dx": 500,
+   "mouse_dy": 0
+  },
+  {
+   "at": 96.5,
+   "shot": "s93b"
+  },
+  {
+   "at": 99,
+   "shot": "s99"
+  },
+  {
+   "at": 101,
+   "mouse_dx": 500,
+   "mouse_dy": 0
+  },
+  {
+   "at": 102.5,
+   "shot": "s99b"
+  },
+  {
+   "at": 105,
+   "shot": "s105"
+  },
+  {
+   "at": 107,
+   "mouse_dx": 500,
+   "mouse_dy": 0
+  },
+  {
+   "at": 108.5,
+   "shot": "s105b"
+  },
+  {
+   "at": 111,
+   "shot": "s111"
+  },
+  {
+   "at": 113,
+   "mouse_dx": 500,
+   "mouse_dy": 0
+  },
+  {
+   "at": 114.5,
+   "shot": "s111b"
+  }
+ ]
+}

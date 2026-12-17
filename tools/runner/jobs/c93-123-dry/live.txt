@@ -1,0 +1,7 @@
+on s1 shot s1
+on f1 fire f1 0 second
+on f1b fire f1b 0 second
+on s3 shot s3
+on f2 fire f2 0 second
+on s4 shot s4
+on s5 shot s5

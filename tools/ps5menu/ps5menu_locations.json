@@ -1,0 +1,6674 @@
+[
+ {
+  "name": "City Of Vice Fire Rescue Station No09",
+  "x": -800.81,
+  "y": 1746.14,
+  "z": 5.9
+ },
+ {
+  "name": "Farmacia Tusalud",
+  "x": -1201.71,
+  "y": -38.81,
+  "z": 1.4
+ },
+ {
+  "name": "Hamlet Policedept",
+  "x": -2644.8,
+  "y": -3518.2,
+  "z": 11.0
+ },
+ {
+  "name": "Jcanglin Courthouse",
+  "x": -709.02,
+  "y": 800.56,
+  "z": 101.88
+ },
+ {
+  "name": "Stateprison #1",
+  "x": -4967.7,
+  "y": 1738.08,
+  "z": 27.0
+ },
+ {
+  "name": "Stateprison #2",
+  "x": -5140.35,
+  "y": 1632.01,
+  "z": 26.06
+ },
+ {
+  "name": "Stateprison #3",
+  "x": -5247.17,
+  "y": 1445.87,
+  "z": 24.45
+ },
+ {
+  "name": "Stateprison #4",
+  "x": -5345.57,
+  "y": 1645.78,
+  "z": 24.45
+ },
+ {
+  "name": "Stateprison #5",
+  "x": -5157.48,
+  "y": 1865.57,
+  "z": 28.99
+ },
+ {
+  "name": "Stvitusmedical Intensivecare",
+  "x": 947.04,
+  "y": 2166.8,
+  "z": 2.8
+ },
+ {
+  "name": "Stvitusmedicalcenter",
+  "x": 1026.84,
+  "y": 2078.56,
+  "z": 3.2
+ },
+ {
+  "name": "Vice City Police Department",
+  "x": -1276.3,
+  "y": -1414.8,
+  "z": 4.0
+ },
+ {
+  "name": "Vice Dale County Fire Rescue Station No35",
+  "x": 551.39,
+  "y": -578.12,
+  "z": 5.9
+ },
+ {
+  "name": "Vicecity Hospital",
+  "x": -1100.25,
+  "y": 947.03,
+  "z": 6.6
+ },
+ {
+  "name": "Vicedale Policedepartment",
+  "x": -793.5,
+  "y": 804.2,
+  "z": 5.6
+ },
+ {
+  "name": "Ambrosia Farms",
+  "x": -3757.01,
+  "y": 4214.06,
+  "z": 48.8
+ },
+ {
+  "name": "Ammunation Chuckstackle",
+  "x": -2137.83,
+  "y": -5534.79,
+  "z": 5.2
+ },
+ {
+  "name": "Barrage Gun Supply",
+  "x": -6421.26,
+  "y": -6345.65,
+  "z": 3.36
+ },
+ {
+  "name": "Biffs Gunsupply",
+  "x": -3298.3,
+  "y": 4247.4,
+  "z": 31.5
+ },
+ {
+  "name": "Bigshots",
+  "x": -2315.11,
+  "y": -3403.28,
+  "z": 9.4
+ },
+ {
+  "name": "Gellhornoutfitters",
+  "x": -6746.5,
+  "y": 4040.6,
+  "z": 3.8
+ },
+ {
+  "name": "Griffin Shootingrange",
+  "x": -2320.36,
+  "y": 1240.46,
+  "z": 6.4
+ },
+ {
+  "name": "Gunsaplenty",
+  "x": -4833.82,
+  "y": -3371.86,
+  "z": 5.97
+ },
+ {
+  "name": "Jackson Firearms",
+  "x": -1711.7,
+  "y": 419.7,
+  "z": 4.1
+ },
+ {
+  "name": "Land Of Plenty Farms",
+  "x": -2432.9,
+  "y": 6480.75,
+  "z": 176.33
+ },
+ {
+  "name": "Ltd Gunstore",
+  "x": -2573.24,
+  "y": -3047.23,
+  "z": 11.66
+ },
+ {
+  "name": "Pawn Gun #1",
+  "x": -6341.62,
+  "y": 3364.73,
+  "z": 5.8
+ },
+ {
+  "name": "Pawn Gun #2",
+  "x": -755.3,
+  "y": 655.45,
+  "z": 3.9
+ },
+ {
+  "name": "Phils Ammunation",
+  "x": -1789.61,
+  "y": -2474.04,
+  "z": 5.1
+ },
+ {
+  "name": "Prestigefirearms",
+  "x": 1672.66,
+  "y": 1381.26,
+  "z": 5.33
+ },
+ {
+  "name": "Richardson Huntingsupplies",
+  "x": -5563.37,
+  "y": -1441.73,
+  "z": 41.64
+ },
+ {
+  "name": "Rodgersranch Shootingrange",
+  "x": -5960.0,
+  "y": 4543.96,
+  "z": 10.6
+ },
+ {
+  "name": "Rustywillis Hunting",
+  "x": -3157.9,
+  "y": 6956.8,
+  "z": 139.9
+ },
+ {
+  "name": "Sweet Taylor Farms",
+  "x": -3598.62,
+  "y": 3632.04,
+  "z": 31.66
+ },
+ {
+  "name": "Tacticaloutletguns",
+  "x": -2015.2,
+  "y": 2811.0,
+  "z": 23.4
+ },
+ {
+  "name": "Tequestagunsammo",
+  "x": -1175.89,
+  "y": -1200.23,
+  "z": 3.2
+ },
+ {
+  "name": "Vicecity Firearms",
+  "x": -1358.87,
+  "y": -598.45,
+  "z": 3.7
+ },
+ {
+  "name": "Vicecity Gunpawn",
+  "x": -1252.1,
+  "y": 647.8,
+  "z": 3.2
+ },
+ {
+  "name": "Bawsaq",
+  "x": -744.02,
+  "y": -1013.81,
+  "z": 186.04
+ },
+ {
+  "name": "Cashflow Loans",
+  "x": -6402.7,
+  "y": 3912.9,
+  "z": 17.8
+ },
+ {
+  "name": "Corked Winebank",
+  "x": 1733.0,
+  "y": 1013.0,
+  "z": 4.9
+ },
+ {
+  "name": "Donovanbanks Jewelry",
+  "x": -1215.54,
+  "y": -1715.02,
+  "z": 4.1
+ },
+ {
+  "name": "Druthers State Bank",
+  "x": -1393.4,
+  "y": 2803.2,
+  "z": 10.8
+ },
+ {
+  "name": "Fastcash",
+  "x": -1193.25,
+  "y": 226.17,
+  "z": 1.5
+ },
+ {
+  "name": "Fircroft Capital",
+  "x": -1103.9,
+  "y": -1206.1,
+  "z": 5.1
+ },
+ {
+  "name": "Fleecabank #1",
+  "x": -941.9,
+  "y": -1102.5,
+  "z": 2.6
+ },
+ {
+  "name": "Fleecabank #2",
+  "x": 1796.36,
+  "y": 506.68,
+  "z": 3.8
+ },
+ {
+  "name": "Fleecabank #3",
+  "x": 1679.38,
+  "y": 56.89,
+  "z": 3.3
+ },
+ {
+  "name": "Fleecabank #4",
+  "x": 1500.06,
+  "y": 1811.45,
+  "z": 6.1
+ },
+ {
+  "name": "Fleecabank #5",
+  "x": -722.34,
+  "y": -176.6,
+  "z": 5.07
+ },
+ {
+  "name": "Fleecabank #6",
+  "x": -1263.99,
+  "y": -1696.23,
+  "z": 4.1
+ },
+ {
+  "name": "Fleecabank #7",
+  "x": -1726.9,
+  "y": -487.6,
+  "z": 4.7
+ },
+ {
+  "name": "Fleecabank #8",
+  "x": -2687.87,
+  "y": -6150.73,
+  "z": 5.0
+ },
+ {
+  "name": "Gibsonbrothers Coopbanking",
+  "x": -6933.6,
+  "y": 269.8,
+  "z": 15.0
+ },
+ {
+  "name": "Lakeside Bank Shed",
+  "x": -1486.32,
+  "y": 7308.07,
+  "z": 35.77
+ },
+ {
+  "name": "Lom Bank #1",
+  "x": -1135.62,
+  "y": -1449.48,
+  "z": 118.39
+ },
+ {
+  "name": "Lom Bank #2",
+  "x": -585.52,
+  "y": -309.92,
+  "z": 3.4
+ },
+ {
+  "name": "Lom Bank #3",
+  "x": -1318.9,
+  "y": -1800.26,
+  "z": 4.1
+ },
+ {
+  "name": "Lom Bank #4",
+  "x": 1654.69,
+  "y": 32.32,
+  "z": 3.3
+ },
+ {
+  "name": "Lom Bank #5",
+  "x": 1744.46,
+  "y": 1316.76,
+  "z": 4.0
+ },
+ {
+  "name": "Lom Bank #6",
+  "x": 1409.88,
+  "y": 354.33,
+  "z": 3.8
+ },
+ {
+  "name": "Lom Bank #7",
+  "x": -347.07,
+  "y": 1616.09,
+  "z": 3.1
+ },
+ {
+  "name": "Paydayloan #1",
+  "x": -2234.56,
+  "y": -3260.85,
+  "z": 10.5
+ },
+ {
+  "name": "Paydayloan #2",
+  "x": -1150.84,
+  "y": 1010.07,
+  "z": 7.0
+ },
+ {
+  "name": "Paydayloan #3",
+  "x": -1298.28,
+  "y": 442.52,
+  "z": 14.51
+ },
+ {
+  "name": "Paydayloan #4",
+  "x": -1653.44,
+  "y": -2046.54,
+  "z": 5.2
+ },
+ {
+  "name": "Quick Buck",
+  "x": -629.11,
+  "y": 1644.72,
+  "z": 5.76
+ },
+ {
+  "name": "Quickbuck Paydayloans",
+  "x": -2552.02,
+  "y": -3641.9,
+  "z": 9.3
+ },
+ {
+  "name": "Shorefront #2",
+  "x": -5055.16,
+  "y": -3273.2,
+  "z": 5.0
+ },
+ {
+  "name": "Shorefront #5",
+  "x": -2763.1,
+  "y": 4374.9,
+  "z": 23.3
+ },
+ {
+  "name": "Sinfronteranationalbank",
+  "x": -940.0,
+  "y": -1250.22,
+  "z": 8.0
+ },
+ {
+  "name": "All That Glitters",
+  "x": -304.29,
+  "y": 93.21,
+  "z": 4.31
+ },
+ {
+  "name": "Ayoka Jewelers",
+  "x": 1658.74,
+  "y": 1340.81,
+  "z": 3.2
+ },
+ {
+  "name": "Brilliant Cuts",
+  "x": -1222.4,
+  "y": 2896.3,
+  "z": 11.4
+ },
+ {
+  "name": "Bucks Pawn",
+  "x": -6421.3,
+  "y": 3061.4,
+  "z": 5.8
+ },
+ {
+  "name": "Caliber Jewelry",
+  "x": 1536.52,
+  "y": 2091.48,
+  "z": 6.5
+ },
+ {
+  "name": "Florence Co",
+  "x": -2790.8,
+  "y": 4568.6,
+  "z": 25.0
+ },
+ {
+  "name": "Geminitower",
+  "x": -344.5,
+  "y": 945.0,
+  "z": 3.0
+ },
+ {
+  "name": "Icegem",
+  "x": -622.13,
+  "y": -182.73,
+  "z": 4.77
+ },
+ {
+  "name": "Joyeria",
+  "x": -1761.57,
+  "y": -2210.5,
+  "z": 5.5
+ },
+ {
+  "name": "Kowalski",
+  "x": -202.12,
+  "y": 4058.26,
+  "z": 6.8
+ },
+ {
+  "name": "Legendary Custom Jewelry",
+  "x": 1566.75,
+  "y": 228.88,
+  "z": 9.1
+ },
+ {
+  "name": "Richardson Jewelry",
+  "x": -680.4,
+  "y": -100.3,
+  "z": 4.82
+ },
+ {
+  "name": "Rovaljewelry",
+  "x": -333.51,
+  "y": 2254.95,
+  "z": 3.2
+ },
+ {
+  "name": "Skala",
+  "x": -132.51,
+  "y": 3963.23,
+  "z": 6.8
+ },
+ {
+  "name": "Timelesspeculiars",
+  "x": -4880.7,
+  "y": -3426.8,
+  "z": 3.0
+ },
+ {
+  "name": "Victoria Lee Jeweler",
+  "x": -6860.0,
+  "y": 228.89,
+  "z": 14.0
+ },
+ {
+  "name": "Avery Pawn",
+  "x": -6367.5,
+  "y": 3847.2,
+  "z": 17.9
+ },
+ {
+  "name": "Casa De Empeno",
+  "x": 1769.96,
+  "y": 1020.05,
+  "z": 4.8
+ },
+ {
+  "name": "Dorado Pawn",
+  "x": -1194.62,
+  "y": 706.58,
+  "z": 4.4
+ },
+ {
+  "name": "Downtown Pawn",
+  "x": -769.58,
+  "y": 901.47,
+  "z": 12.0
+ },
+ {
+  "name": "Ernestos Pawnshop",
+  "x": -1661.81,
+  "y": -2082.88,
+  "z": 5.2
+ },
+ {
+  "name": "Hamlet Pawn",
+  "x": -2549.67,
+  "y": -3622.09,
+  "z": 9.3
+ },
+ {
+  "name": "Pawn Stash",
+  "x": -629.28,
+  "y": 1657.01,
+  "z": 5.57
+ },
+ {
+  "name": "Pawncity",
+  "x": -1451.98,
+  "y": -599.19,
+  "z": 3.4
+ },
+ {
+  "name": "Vicecity Pawn",
+  "x": -673.68,
+  "y": 1166.43,
+  "z": 4.39
+ },
+ {
+  "name": "White Sand Pawn",
+  "x": -1160.83,
+  "y": 1109.36,
+  "z": 5.5
+ },
+ {
+  "name": "Zenons Pawn",
+  "x": -1125.14,
+  "y": 1315.32,
+  "z": 5.7
+ },
+ {
+  "name": "24/7 #10",
+  "x": -4042.25,
+  "y": 7178.81,
+  "z": 65.9
+ },
+ {
+  "name": "24/7 #4",
+  "x": -4484.3,
+  "y": 231.0,
+  "z": 10.5
+ },
+ {
+  "name": "24/7 #8",
+  "x": -1798.17,
+  "y": 2701.85,
+  "z": 18.9
+ },
+ {
+  "name": "24/7 #9",
+  "x": -305.35,
+  "y": 4236.73,
+  "z": 5.4
+ },
+ {
+  "name": "24/7 Gasstation #1",
+  "x": -3371.22,
+  "y": 2815.17,
+  "z": 12.8
+ },
+ {
+  "name": "24/7 Gasstation #2",
+  "x": -1426.26,
+  "y": 6359.42,
+  "z": 41.4
+ },
+ {
+  "name": "Alphagasstation #1",
+  "x": -5281.33,
+  "y": 3579.35,
+  "z": 65.3
+ },
+ {
+  "name": "Alphagasstation #2",
+  "x": -793.71,
+  "y": 2937.94,
+  "z": 8.5
+ },
+ {
+  "name": "Arrowgasoline",
+  "x": -8463.45,
+  "y": 1992.28,
+  "z": 2.7
+ },
+ {
+  "name": "Gasoline General Store",
+  "x": -2939.06,
+  "y": -4127.22,
+  "z": 2.7
+ },
+ {
+  "name": "Globaloil Hucks Pumpngo",
+  "x": -5759.8,
+  "y": 6615.9,
+  "z": 14.9
+ },
+ {
+  "name": "Globeoil #1",
+  "x": -762.6,
+  "y": 663.0,
+  "z": 2.0
+ },
+ {
+  "name": "Globeoil #2",
+  "x": -2817.2,
+  "y": -3421.6,
+  "z": 4.0
+ },
+ {
+  "name": "Globeoil #3",
+  "x": -4450.22,
+  "y": -3748.61,
+  "z": 10.93
+ },
+ {
+  "name": "Globeoil Randysbiggas",
+  "x": -4846.22,
+  "y": -3381.46,
+  "z": 5.97
+ },
+ {
+  "name": "Leonida Truckstop",
+  "x": -3275.1,
+  "y": -2962.3,
+  "z": 8.9
+ },
+ {
+  "name": "Ltd Gasstation #1",
+  "x": -2584.2,
+  "y": -3047.6,
+  "z": 11.0
+ },
+ {
+  "name": "Ltd Gasstation #2",
+  "x": -6850.2,
+  "y": 543.0,
+  "z": 3.0
+ },
+ {
+  "name": "Ltd Gasstation #3",
+  "x": 1608.34,
+  "y": 125.04,
+  "z": 3.7
+ },
+ {
+  "name": "Pegassi Residences #1",
+  "x": 46.5,
+  "y": -1057.82,
+  "z": 13.7
+ },
+ {
+  "name": "Pegassi Residences #2",
+  "x": -11.55,
+  "y": -913.89,
+  "z": 185.37
+ },
+ {
+  "name": "Redshaws General Store",
+  "x": -3153.32,
+  "y": 6972.54,
+  "z": 139.9
+ },
+ {
+  "name": "Rongasstation #1",
+  "x": -74.6,
+  "y": 1937.4,
+  "z": 4.0
+ },
+ {
+  "name": "Rongasstation #2",
+  "x": -1979.54,
+  "y": 176.87,
+  "z": 3.7
+ },
+ {
+  "name": "Rongasstation #3",
+  "x": -1709.2,
+  "y": -1772.56,
+  "z": 6.0
+ },
+ {
+  "name": "Rongasstation #4",
+  "x": -2750.0,
+  "y": 918.0,
+  "z": 4.0
+ },
+ {
+  "name": "Rongasstation #5",
+  "x": -2067.71,
+  "y": 1145.2,
+  "z": 7.0
+ },
+ {
+  "name": "Rongasstation #6",
+  "x": 1643.8,
+  "y": 1732.6,
+  "z": 4.0
+ },
+ {
+  "name": "Rongasstation #7",
+  "x": -1053.4,
+  "y": 212.0,
+  "z": 3.0
+ },
+ {
+  "name": "Vargosgastation Hugosquickmart",
+  "x": -883.7,
+  "y": 890.5,
+  "z": 3.6
+ },
+ {
+  "name": "Xero Draper Refinery",
+  "x": -7501.51,
+  "y": 5389.54,
+  "z": 6.33
+ },
+ {
+  "name": "Xerogas24/7",
+  "x": 936.4,
+  "y": 2907.6,
+  "z": 6.0
+ },
+ {
+  "name": "Xerogastation #1",
+  "x": -5308.76,
+  "y": 1098.07,
+  "z": 57.7
+ },
+ {
+  "name": "Xerogastation #10",
+  "x": -6533.4,
+  "y": -188.4,
+  "z": 9.75
+ },
+ {
+  "name": "Xerogastation #11",
+  "x": -1670.8,
+  "y": -2185.2,
+  "z": 5.0
+ },
+ {
+  "name": "Xerogastation #12",
+  "x": -3559.93,
+  "y": 830.93,
+  "z": 21.92
+ },
+ {
+  "name": "Xerogastation #13",
+  "x": -1275.95,
+  "y": 6350.77,
+  "z": 40.4
+ },
+ {
+  "name": "Xerogastation #14",
+  "x": -1423.8,
+  "y": 2517.08,
+  "z": 14.9
+ },
+ {
+  "name": "Xerogastation #15",
+  "x": 160.48,
+  "y": 4033.89,
+  "z": 4.7
+ },
+ {
+  "name": "Xerogastation #16",
+  "x": -6383.65,
+  "y": -6400.38,
+  "z": 4.64
+ },
+ {
+  "name": "Xerogastation #17",
+  "x": -8378.66,
+  "y": 2287.33,
+  "z": 2.7
+ },
+ {
+  "name": "Xerogastation #2",
+  "x": -4096.8,
+  "y": -2372.6,
+  "z": 25.0
+ },
+ {
+  "name": "Xerogastation #3",
+  "x": -708.5,
+  "y": 1150.11,
+  "z": 3.2
+ },
+ {
+  "name": "Xerogastation #4",
+  "x": -625.77,
+  "y": 1913.64,
+  "z": 3.3
+ },
+ {
+  "name": "Xerogastation #5",
+  "x": -1296.0,
+  "y": 1004.2,
+  "z": 4.0
+ },
+ {
+  "name": "Xerogastation #6",
+  "x": -1108.0,
+  "y": -886.6,
+  "z": 5.4
+ },
+ {
+  "name": "Xerogastation #7",
+  "x": -6227.78,
+  "y": -776.74,
+  "z": 7.8
+ },
+ {
+  "name": "Xerogastation #8",
+  "x": -1572.0,
+  "y": -87.0,
+  "z": 4.0
+ },
+ {
+  "name": "Xerogastation #9",
+  "x": -2661.8,
+  "y": 4155.5,
+  "z": 23.7
+ },
+ {
+  "name": "24/7 #2",
+  "x": -6357.0,
+  "y": 3531.6,
+  "z": 7.1
+ },
+ {
+  "name": "24/7 #3",
+  "x": -2232.46,
+  "y": -3188.05,
+  "z": 10.1
+ },
+ {
+  "name": "Bunch Farms",
+  "x": -4003.5,
+  "y": 5715.3,
+  "z": 90.6
+ },
+ {
+  "name": "Cane Grocery",
+  "x": -2796.6,
+  "y": 4371.7,
+  "z": 23.2
+ },
+ {
+  "name": "Dales Shopwell",
+  "x": -6325.78,
+  "y": 3304.9,
+  "z": 5.4
+ },
+ {
+  "name": "Eagerbeaver #1",
+  "x": -6333.08,
+  "y": 2749.33,
+  "z": 12.5
+ },
+ {
+  "name": "Jims Minimart",
+  "x": -5138.67,
+  "y": -3184.75,
+  "z": 3.4
+ },
+ {
+  "name": "Poppers Conveniencestore",
+  "x": -4925.5,
+  "y": -3425.41,
+  "z": 3.1
+ },
+ {
+  "name": "Ramons Groceries",
+  "x": -2583.75,
+  "y": -3293.66,
+  "z": 9.8
+ },
+ {
+  "name": "Rightio Cashandcarry",
+  "x": -2758.4,
+  "y": -3347.83,
+  "z": 11.68
+ },
+ {
+  "name": "Trotmans Supermarket",
+  "x": -1124.59,
+  "y": 6470.72,
+  "z": 31.7
+ },
+ {
+  "name": "Tuckers Citrusfarms",
+  "x": -3756.32,
+  "y": 2947.17,
+  "z": 30.2
+ },
+ {
+  "name": "24/7 #1",
+  "x": 1807.16,
+  "y": 313.49,
+  "z": 4.0
+ },
+ {
+  "name": "24/7 #5",
+  "x": -896.76,
+  "y": 104.73,
+  "z": 12.9
+ },
+ {
+  "name": "24/7 #6",
+  "x": -2005.4,
+  "y": -5353.8,
+  "z": 8.0
+ },
+ {
+  "name": "24/7 #7",
+  "x": -431.26,
+  "y": 1629.84,
+  "z": 3.9
+ },
+ {
+  "name": "Al Surf Mart",
+  "x": 1942.29,
+  "y": 1310.78,
+  "z": 4.77
+ },
+ {
+  "name": "Antiqui Tease",
+  "x": -4902.23,
+  "y": -3402.31,
+  "z": 3.2
+ },
+ {
+  "name": "Beta Audio Electronics",
+  "x": 1789.3,
+  "y": 1317.78,
+  "z": 4.0
+ },
+ {
+  "name": "Bienvenidos Minimarket",
+  "x": -1058.91,
+  "y": 160.76,
+  "z": 3.2
+ },
+ {
+  "name": "Billes Keylentogift",
+  "x": -2388.49,
+  "y": -5858.47,
+  "z": 4.0
+ },
+ {
+  "name": "Brocks Antiques",
+  "x": -375.77,
+  "y": 2255.26,
+  "z": 3.3
+ },
+ {
+  "name": "Camp Moonflower",
+  "x": -4205.09,
+  "y": 1920.31,
+  "z": 12.5
+ },
+ {
+  "name": "Cappo Appliances",
+  "x": -648.57,
+  "y": 1311.23,
+  "z": 2.8
+ },
+ {
+  "name": "Cell Phone Zone",
+  "x": -736.99,
+  "y": 889.32,
+  "z": 4.43
+ },
+ {
+  "name": "Coastalsouvenirs",
+  "x": 1806.67,
+  "y": 505.36,
+  "z": 3.8
+ },
+ {
+  "name": "Dock Coal Co",
+  "x": -3499.4,
+  "y": 7599.4,
+  "z": 73.2
+ },
+ {
+  "name": "Easyelectronics",
+  "x": 1841.76,
+  "y": 1200.94,
+  "z": 4.8
+ },
+ {
+  "name": "Edin99 Dollarstore",
+  "x": -1189.24,
+  "y": 683.06,
+  "z": 4.31
+ },
+ {
+  "name": "Electronick",
+  "x": -771.06,
+  "y": -281.81,
+  "z": 4.83
+ },
+ {
+  "name": "Empowered Electronics",
+  "x": -1311.5,
+  "y": 2896.2,
+  "z": 11.4
+ },
+ {
+  "name": "Game Horde",
+  "x": -6362.7,
+  "y": 3878.6,
+  "z": 17.8
+ },
+ {
+  "name": "Gifts A Gogo",
+  "x": 1688.57,
+  "y": 1243.06,
+  "z": 4.2
+ },
+ {
+  "name": "Hamlet Pharmacy",
+  "x": -2566.71,
+  "y": -3395.36,
+  "z": 9.7
+ },
+ {
+  "name": "Haymarket Ocean Beach",
+  "x": 1262.0,
+  "y": 594.4,
+  "z": 3.8
+ },
+ {
+  "name": "Killtelligence Provisions",
+  "x": -2785.9,
+  "y": 7376.0,
+  "z": 70.4
+ },
+ {
+  "name": "Kingfishergang Drugstorageshack #1",
+  "x": -4509.9,
+  "y": -4430.2,
+  "z": 4.3
+ },
+ {
+  "name": "Krystal Electronics",
+  "x": -1719.22,
+  "y": -1824.59,
+  "z": 6.2
+ },
+ {
+  "name": "Leonida Keylento Minimart",
+  "x": -2798.01,
+  "y": -6294.26,
+  "z": 5.0
+ },
+ {
+  "name": "Littlecubasouvenir",
+  "x": -1212.04,
+  "y": 16.72,
+  "z": 1.2
+ },
+ {
+  "name": "Martez",
+  "x": -1211.85,
+  "y": 130.73,
+  "z": 4.38
+ },
+ {
+  "name": "Mclanes",
+  "x": -2349.7,
+  "y": -3426.3,
+  "z": 9.1
+ },
+ {
+  "name": "Oldestogies",
+  "x": 1510.97,
+  "y": 2052.95,
+  "z": 5.7
+ },
+ {
+  "name": "Palmer Fisheries",
+  "x": -5401.89,
+  "y": -3121.74,
+  "z": 4.2
+ },
+ {
+  "name": "Pet Pep Veterinary",
+  "x": -6873.4,
+  "y": -9.0,
+  "z": 10.0
+ },
+ {
+  "name": "Prince Minimarket",
+  "x": -1001.43,
+  "y": 1358.93,
+  "z": 5.27
+ },
+ {
+  "name": "Quickpicks Minimart",
+  "x": -798.33,
+  "y": -277.84,
+  "z": 5.3
+ },
+ {
+  "name": "Rickies Tires Co",
+  "x": -2722.1,
+  "y": 4376.5,
+  "z": 24.0
+ },
+ {
+  "name": "Ricos Conveniencestore",
+  "x": -1288.65,
+  "y": 807.6,
+  "z": 6.7
+ },
+ {
+  "name": "Ruthandtamars Market",
+  "x": -845.47,
+  "y": 1730.78,
+  "z": 6.9
+ },
+ {
+  "name": "Simplysound",
+  "x": -857.62,
+  "y": 100.27,
+  "z": 4.82
+ },
+ {
+  "name": "Sound4sound",
+  "x": -408.82,
+  "y": 1914.94,
+  "z": 3.6
+ },
+ {
+  "name": "Tisha Fleamarket",
+  "x": -2786.82,
+  "y": 737.78,
+  "z": 13.76
+ },
+ {
+  "name": "Vetiverminimarket",
+  "x": -1014.91,
+  "y": 1537.21,
+  "z": 4.7
+ },
+ {
+  "name": "Vice Noveltease",
+  "x": -201.73,
+  "y": 2040.76,
+  "z": 3.2
+ },
+ {
+  "name": "Washedsouvenirs",
+  "x": -213.62,
+  "y": -68.58,
+  "z": 4.21
+ },
+ {
+  "name": "Wehaveshoes #1",
+  "x": -6362.7,
+  "y": 3890.2,
+  "z": 17.8
+ },
+ {
+  "name": "Xyzmarket",
+  "x": -777.02,
+  "y": 993.5,
+  "z": 3.0
+ },
+ {
+  "name": "Zekes Gadgets",
+  "x": -2592.2,
+  "y": -3170.31,
+  "z": 10.21
+ },
+ {
+  "name": "Ambrosialiquor",
+  "x": -3224.29,
+  "y": 4261.88,
+  "z": 29.87
+ },
+ {
+  "name": "Discount Liquors",
+  "x": -1984.31,
+  "y": -2158.29,
+  "z": 5.1
+ },
+ {
+  "name": "Hillside Winery",
+  "x": -3866.96,
+  "y": 5318.86,
+  "z": 56.51
+ },
+ {
+  "name": "Liquorstore",
+  "x": -1297.76,
+  "y": -400.77,
+  "z": 3.5
+ },
+ {
+  "name": "Oceanbeach Liquor",
+  "x": 1686.15,
+  "y": 389.9,
+  "z": 3.4
+ },
+ {
+  "name": "Onestopliquor #1",
+  "x": -3093.7,
+  "y": -6522.71,
+  "z": 4.5
+ },
+ {
+  "name": "Onestopliquor #2",
+  "x": 1775.57,
+  "y": 1396.19,
+  "z": 4.1
+ },
+ {
+  "name": "Pamisliquor",
+  "x": -1071.11,
+  "y": 1271.57,
+  "z": 5.1
+ },
+ {
+  "name": "Paradise Wines #1",
+  "x": -3732.8,
+  "y": 5583.1,
+  "z": 76.08
+ },
+ {
+  "name": "Paradise Wines #2",
+  "x": -3465.13,
+  "y": 5357.24,
+  "z": 48.34
+ },
+ {
+  "name": "Threesheetsliquor",
+  "x": -2479.59,
+  "y": -5967.65,
+  "z": 4.4
+ },
+ {
+  "name": "Unclejacksliquor #1",
+  "x": -398.86,
+  "y": 1254.78,
+  "z": 3.83
+ },
+ {
+  "name": "Unclejacksliquor #2",
+  "x": -6362.7,
+  "y": 3860.7,
+  "z": 17.9
+ },
+ {
+  "name": "Unclejacksliquor #3",
+  "x": -821.01,
+  "y": -971.5,
+  "z": 2.6
+ },
+ {
+  "name": "Zaksliquor",
+  "x": -760.02,
+  "y": 1785.4,
+  "z": 3.49
+ },
+ {
+  "name": "Alines Thrift",
+  "x": -1017.07,
+  "y": 1430.01,
+  "z": 4.7
+ },
+ {
+  "name": "Bargainworld",
+  "x": -6355.86,
+  "y": 2776.86,
+  "z": 12.3
+ },
+ {
+  "name": "Deluge Swimwear",
+  "x": 1876.91,
+  "y": 854.51,
+  "z": 4.6
+ },
+ {
+  "name": "Hamlet Thrift",
+  "x": -2604.76,
+  "y": -3593.12,
+  "z": 9.4
+ },
+ {
+  "name": "Lostmines Souvenirstore",
+  "x": -6250.51,
+  "y": -690.46,
+  "z": 8.0
+ },
+ {
+  "name": "Moonstone Boutique",
+  "x": -2947.48,
+  "y": -6376.89,
+  "z": 3.3
+ },
+ {
+  "name": "Niftythreads",
+  "x": -2674.77,
+  "y": -6116.51,
+  "z": 4.9
+ },
+ {
+  "name": "Plush",
+  "x": -916.8,
+  "y": -1037.7,
+  "z": 7.7
+ },
+ {
+  "name": "Sarenasstore",
+  "x": -6538.57,
+  "y": 3602.26,
+  "z": 5.1
+ },
+ {
+  "name": "Suburban",
+  "x": -548.36,
+  "y": -45.03,
+  "z": 5.8
+ },
+ {
+  "name": "Wehaveshoes #2",
+  "x": -318.2,
+  "y": 243.9,
+  "z": 8.3
+ },
+ {
+  "name": "Wehaveshoes #3",
+  "x": -563.85,
+  "y": -63.83,
+  "z": 4.31
+ },
+ {
+  "name": "Wehaveshoes #4",
+  "x": 1572.84,
+  "y": 1224.87,
+  "z": 3.7
+ },
+ {
+  "name": "Wehaveshoes #5",
+  "x": -1184.32,
+  "y": 57.55,
+  "z": 1.41
+ },
+ {
+  "name": "A Better You",
+  "x": -1235.9,
+  "y": 2896.3,
+  "z": 11.4
+ },
+ {
+  "name": "Carolinestarling Barber",
+  "x": -2776.0,
+  "y": 4334.4,
+  "z": 23.2
+ },
+ {
+  "name": "Clipfade",
+  "x": -299.77,
+  "y": 1807.67,
+  "z": 3.5
+ },
+ {
+  "name": "Crosstown Cutz",
+  "x": -628.16,
+  "y": 1191.08,
+  "z": 4.39
+ },
+ {
+  "name": "Fabiolas Salon",
+  "x": -1214.55,
+  "y": 1133.11,
+  "z": 12.0
+ },
+ {
+  "name": "Hairbyclair",
+  "x": -6934.02,
+  "y": 181.97,
+  "z": 14.3
+ },
+ {
+  "name": "Kurts Barber",
+  "x": -2577.35,
+  "y": -3552.3,
+  "z": 9.3
+ },
+ {
+  "name": "Loriscott Hairbeauty",
+  "x": -4953.07,
+  "y": -3356.42,
+  "z": 3.6
+ },
+ {
+  "name": "Onyxsalon",
+  "x": -165.21,
+  "y": 2184.42,
+  "z": 3.3
+ },
+ {
+  "name": "Pearlhousesalon",
+  "x": -6324.44,
+  "y": 3282.99,
+  "z": 5.4
+ },
+ {
+  "name": "Salonbelle",
+  "x": -1304.36,
+  "y": 815.98,
+  "z": 6.7
+ },
+ {
+  "name": "Salonparez",
+  "x": -1059.23,
+  "y": 150.03,
+  "z": 3.79
+ },
+ {
+  "name": "Saras Unisexsalon",
+  "x": -2566.78,
+  "y": -3402.35,
+  "z": 9.7
+ },
+ {
+  "name": "Blackspot Tattoo",
+  "x": 1797.73,
+  "y": 968.15,
+  "z": 4.1
+ },
+ {
+  "name": "Bloodsugartattoo",
+  "x": -2744.2,
+  "y": 4363.8,
+  "z": 23.5
+ },
+ {
+  "name": "Dominionink",
+  "x": -799.8,
+  "y": -297.78,
+  "z": 5.61
+ },
+ {
+  "name": "Freedomtattoo",
+  "x": -6396.3,
+  "y": 3627.1,
+  "z": 8.1
+ },
+ {
+  "name": "Hyperink Tattoo",
+  "x": -1372.16,
+  "y": 404.93,
+  "z": 2.6
+ },
+ {
+  "name": "Inked Mermaid",
+  "x": -2115.64,
+  "y": -5481.21,
+  "z": 5.2
+ },
+ {
+  "name": "Inkomplete",
+  "x": -1183.62,
+  "y": 1130.25,
+  "z": 5.5
+ },
+ {
+  "name": "Layinink",
+  "x": -2556.22,
+  "y": -3449.23,
+  "z": 9.6
+ },
+ {
+  "name": "Leaf Links Country Club Guard Station",
+  "x": 1164.9,
+  "y": 2414.1,
+  "z": 5.9
+ },
+ {
+  "name": "Abandoned Garage",
+  "x": -2947.11,
+  "y": -1695.55,
+  "z": 3.1
+ },
+ {
+  "name": "Autograph Aviation #1",
+  "x": -2707.44,
+  "y": -56.4,
+  "z": 4.1
+ },
+ {
+  "name": "Autograph Aviation #2",
+  "x": -2494.9,
+  "y": -108.14,
+  "z": 4.3
+ },
+ {
+  "name": "Buddys Auto Scrap",
+  "x": -2502.01,
+  "y": 606.79,
+  "z": 4.04
+ },
+ {
+  "name": "Capri Americanmusclegarage",
+  "x": -6637.52,
+  "y": -148.55,
+  "z": 11.07
+ },
+ {
+  "name": "Dirt Merchants",
+  "x": -6403.2,
+  "y": 2788.0,
+  "z": 11.0
+ },
+ {
+  "name": "Doloscarrental",
+  "x": -766.87,
+  "y": 882.15,
+  "z": 3.6
+ },
+ {
+  "name": "Emilios Auto",
+  "x": -1095.4,
+  "y": 733.0,
+  "z": 4.7
+ },
+ {
+  "name": "Euroform Auto",
+  "x": -1166.26,
+  "y": -135.32,
+  "z": 2.0
+ },
+ {
+  "name": "Flying Whale Seaplane Adventures",
+  "x": -6557.1,
+  "y": -438.96,
+  "z": 2.4
+ },
+ {
+  "name": "Fupoautoparts",
+  "x": -1374.3,
+  "y": -1230.77,
+  "z": 3.7
+ },
+ {
+  "name": "Garage",
+  "x": -4978.75,
+  "y": 2401.98,
+  "z": 27.55
+ },
+ {
+  "name": "Goingspare Autoshop",
+  "x": -632.87,
+  "y": 1478.23,
+  "z": 3.1
+ },
+ {
+  "name": "Janjaks Garage",
+  "x": -1250.48,
+  "y": 1201.71,
+  "z": 5.1
+ },
+ {
+  "name": "Ledford Atv",
+  "x": -5518.35,
+  "y": 6948.12,
+  "z": 9.45
+ },
+ {
+  "name": "Leonida Autoworld",
+  "x": -2642.02,
+  "y": 826.13,
+  "z": 3.5
+ },
+ {
+  "name": "Lo Int103 Grg 1",
+  "x": -4978.21,
+  "y": 2108.14,
+  "z": 26.86
+ },
+ {
+  "name": "Lo Int103 Tun 1",
+  "x": -4978.21,
+  "y": 2108.14,
+  "z": 26.86
+ },
+ {
+  "name": "Lo Int103 Tun 1 Gfb",
+  "x": -4978.21,
+  "y": 2108.14,
+  "z": 26.86
+ },
+ {
+  "name": "Lo Int103 Tun 1 Gfc",
+  "x": -4978.21,
+  "y": 2108.14,
+  "z": 26.86
+ },
+ {
+  "name": "Lowballers Customs",
+  "x": -2234.19,
+  "y": 298.21,
+  "z": 3.94
+ },
+ {
+  "name": "Marlin Motors",
+  "x": -1646.22,
+  "y": -1745.43,
+  "z": 5.5
+ },
+ {
+  "name": "New Wave Customs Repairs",
+  "x": -2100.06,
+  "y": -5686.68,
+  "z": 5.2
+ },
+ {
+  "name": "One Eyed Willie Auto Paint Shop",
+  "x": -1850.15,
+  "y": 5649.42,
+  "z": 28.67
+ },
+ {
+  "name": "Rideoutcustoms",
+  "x": -863.61,
+  "y": 964.4,
+  "z": 4.31
+ },
+ {
+  "name": "Sky Garage",
+  "x": -18.31,
+  "y": -900.08,
+  "z": 164.92
+ },
+ {
+  "name": "Slatortowing",
+  "x": -1435.51,
+  "y": -1347.37,
+  "z": 4.1
+ },
+ {
+  "name": "Statusautoimports",
+  "x": -587.61,
+  "y": 1457.0,
+  "z": 5.0
+ },
+ {
+  "name": "Sunrise Premium Autos",
+  "x": -1638.53,
+  "y": -1787.65,
+  "z": 5.58
+ },
+ {
+  "name": "Superiorautoparts",
+  "x": -1132.7,
+  "y": 730.6,
+  "z": 4.7
+ },
+ {
+  "name": "Victorsautocare",
+  "x": -1051.08,
+  "y": 1201.31,
+  "z": 5.3
+ },
+ {
+  "name": "Wastelandoffroad",
+  "x": -6306.0,
+  "y": 4216.0,
+  "z": 23.7
+ },
+ {
+  "name": "Whislermotorsport",
+  "x": -6416.98,
+  "y": 2585.71,
+  "z": 17.9
+ },
+ {
+  "name": "Ziggys Autobodyshop",
+  "x": -1010.4,
+  "y": 1259.95,
+  "z": 3.78
+ },
+ {
+  "name": "Brians Boatworks",
+  "x": -2519.24,
+  "y": -5888.08,
+  "z": 3.7
+ },
+ {
+  "name": "Caruso Quay",
+  "x": -6680.67,
+  "y": 600.26,
+  "z": 2.47
+ },
+ {
+  "name": "Compassmarine",
+  "x": -1164.96,
+  "y": -596.93,
+  "z": 3.6
+ },
+ {
+  "name": "Dive Supplies",
+  "x": -1125.64,
+  "y": -671.66,
+  "z": 4.1
+ },
+ {
+  "name": "Dock Of The Bay Condominiums",
+  "x": -615.43,
+  "y": -1359.91,
+  "z": 3.5
+ },
+ {
+  "name": "Dock Security Office",
+  "x": -868.43,
+  "y": 6826.22,
+  "z": 6.68
+ },
+ {
+  "name": "Forbesmarine Unit4",
+  "x": 386.11,
+  "y": 3145.01,
+  "z": 2.4
+ },
+ {
+  "name": "Grancalidad Boatdetailing",
+  "x": -1312.35,
+  "y": -615.45,
+  "z": 3.6
+ },
+ {
+  "name": "Hargrove Boatyardoffice",
+  "x": -6635.5,
+  "y": 3013.7,
+  "z": 4.1
+ },
+ {
+  "name": "Harrison Harbor",
+  "x": 1338.39,
+  "y": 278.58,
+  "z": 4.2
+ },
+ {
+  "name": "Islanddreams Boatcharter",
+  "x": -2012.6,
+  "y": -5711.2,
+  "z": 2.3
+ },
+ {
+  "name": "Keylento Canoes",
+  "x": -2312.93,
+  "y": -5731.97,
+  "z": 4.2
+ },
+ {
+  "name": "Marvines Marine",
+  "x": -1352.6,
+  "y": -519.26,
+  "z": 4.0
+ },
+ {
+  "name": "Newquayplaza",
+  "x": -459.74,
+  "y": -146.96,
+  "z": 7.43
+ },
+ {
+  "name": "Overkeel Boatyard Marina",
+  "x": -1166.2,
+  "y": 7614.0,
+  "z": 4.0
+ },
+ {
+  "name": "Port Vice City Office Building",
+  "x": 335.5,
+  "y": -441.9,
+  "z": 6.4
+ },
+ {
+  "name": "Port Vice City Terminal",
+  "x": 337.47,
+  "y": -402.29,
+  "z": 5.1
+ },
+ {
+  "name": "Rauls Houseboat #1",
+  "x": -785.47,
+  "y": -1984.69,
+  "z": 1.31
+ },
+ {
+  "name": "Rauls Houseboat #2",
+  "x": 1304.5,
+  "y": -59.5,
+  "z": 2.4
+ },
+ {
+  "name": "Rauls Houseboat #3",
+  "x": 592.0,
+  "y": 3698.03,
+  "z": 3.22
+ },
+ {
+  "name": "Shoreman Shipbuilding Boatyard",
+  "x": -6394.2,
+  "y": -6263.7,
+  "z": 2.8
+ },
+ {
+  "name": "Sloppy Mollys Dockyard Oysters",
+  "x": -5272.55,
+  "y": -2969.06,
+  "z": 3.6
+ },
+ {
+  "name": "Transport Security Services",
+  "x": -1858.7,
+  "y": -981.0,
+  "z": 4.9
+ },
+ {
+  "name": "Versal Marine",
+  "x": 743.9,
+  "y": -1771.0,
+  "z": 3.0
+ },
+ {
+  "name": "Vice City Boat Storage Maintenance Facility",
+  "x": -1359.42,
+  "y": -193.85,
+  "z": 4.55
+ },
+ {
+  "name": "Watsonmarinaboatrepairs",
+  "x": -5217.1,
+  "y": -2912.9,
+  "z": 2.8
+ },
+ {
+  "name": "Hsv Hangar Services Vice",
+  "x": -1928.99,
+  "y": -348.5,
+  "z": 3.4
+ },
+ {
+  "name": "Mckittrickfarm",
+  "x": -4042.1,
+  "y": 4068.9,
+  "z": 38.4
+ },
+ {
+  "name": "Vcia Alliedair Hangar",
+  "x": -2056.06,
+  "y": -482.43,
+  "z": 5.82
+ },
+ {
+  "name": "Albanyhotel",
+  "x": 1928.7,
+  "y": 1820.9,
+  "z": 7.5
+ },
+ {
+  "name": "Annabelle Hotel",
+  "x": 1772.39,
+  "y": -201.38,
+  "z": 8.7
+ },
+ {
+  "name": "Banner Hotel Spa",
+  "x": -734.61,
+  "y": -461.9,
+  "z": 3.7
+ },
+ {
+  "name": "Big Day Motel",
+  "x": -2787.2,
+  "y": 4519.99,
+  "z": 24.24
+ },
+ {
+  "name": "Boardwalk Hotel",
+  "x": 1915.8,
+  "y": 574.8,
+  "z": 3.5
+ },
+ {
+  "name": "Break Inn",
+  "x": -460.02,
+  "y": 323.37,
+  "z": 3.1
+ },
+ {
+  "name": "Charleston Hotel",
+  "x": 1951.61,
+  "y": 862.14,
+  "z": 4.97
+ },
+ {
+  "name": "Easy Inn",
+  "x": -6105.07,
+  "y": 4371.62,
+  "z": 16.98
+ },
+ {
+  "name": "Grand Majestic Aparthotel",
+  "x": -1077.1,
+  "y": -1303.7,
+  "z": 3.9
+ },
+ {
+  "name": "Grayson Motel",
+  "x": -4238.5,
+  "y": 7337.77,
+  "z": 51.92
+ },
+ {
+  "name": "High Life Hotel",
+  "x": 1963.64,
+  "y": -270.38,
+  "z": 8.1
+ },
+ {
+  "name": "High Tide Hotel",
+  "x": 1928.16,
+  "y": 1866.75,
+  "z": 7.2
+ },
+ {
+  "name": "Hotel Sapphire",
+  "x": 1673.04,
+  "y": 1812.01,
+  "z": 6.5
+ },
+ {
+  "name": "Kimberleyhotel",
+  "x": 1925.62,
+  "y": 968.92,
+  "z": 6.1
+ },
+ {
+  "name": "Kowaachobee Hotel",
+  "x": -4059.4,
+  "y": 740.8,
+  "z": 3.6
+ },
+ {
+  "name": "Lado Del Rio Aparthotel",
+  "x": -729.36,
+  "y": -1462.08,
+  "z": 2.8
+ },
+ {
+  "name": "Manatee Motel",
+  "x": -3018.1,
+  "y": -4118.74,
+  "z": 2.9
+ },
+ {
+  "name": "Ozius Hotel",
+  "x": -493.36,
+  "y": 1503.28,
+  "z": 3.2
+ },
+ {
+  "name": "Plazaisland Motel",
+  "x": -5151.67,
+  "y": -3125.22,
+  "z": 3.9
+ },
+ {
+  "name": "Rico Huxley Hotels",
+  "x": -569.27,
+  "y": -608.78,
+  "z": 3.1
+ },
+ {
+  "name": "Sky Veranda Motel",
+  "x": -4951.89,
+  "y": -3525.59,
+  "z": 4.38
+ },
+ {
+  "name": "Snoozing Manatee Motel",
+  "x": 1814.15,
+  "y": 108.84,
+  "z": 7.07
+ },
+ {
+  "name": "Starletmotel",
+  "x": -5338.86,
+  "y": 3504.67,
+  "z": 67.0
+ },
+ {
+  "name": "Sunlite Motel",
+  "x": 1914.7,
+  "y": 415.46,
+  "z": 7.72
+ },
+ {
+  "name": "Sunrisemotel",
+  "x": -947.42,
+  "y": -930.32,
+  "z": 3.2
+ },
+ {
+  "name": "Sweetbay Inn",
+  "x": -6794.68,
+  "y": 143.98,
+  "z": 15.93
+ },
+ {
+  "name": "Velvet Palm Executive Motel",
+  "x": -1139.6,
+  "y": -971.8,
+  "z": 2.4
+ },
+ {
+  "name": "Yhotel",
+  "x": 1960.39,
+  "y": 1571.35,
+  "z": 4.5
+ },
+ {
+  "name": "Abandoned Warehouse",
+  "x": -8051.93,
+  "y": -6785.79,
+  "z": 3.9
+ },
+ {
+  "name": "Adella Whittaker Condominium",
+  "x": 1485.0,
+  "y": 1184.9,
+  "z": 4.2
+ },
+ {
+  "name": "Aguilar Apartments",
+  "x": -1383.34,
+  "y": -448.3,
+  "z": 4.46
+ },
+ {
+  "name": "Allapattah Apartments",
+  "x": -1421.07,
+  "y": 799.29,
+  "z": 4.63
+ },
+ {
+  "name": "Alphatower",
+  "x": 12.24,
+  "y": 2336.53,
+  "z": 3.7
+ },
+ {
+  "name": "Aralia Court",
+  "x": -1416.98,
+  "y": -1952.56,
+  "z": 5.73
+ },
+ {
+  "name": "Arcadia Towers",
+  "x": -566.1,
+  "y": 153.8,
+  "z": 3.0
+ },
+ {
+  "name": "Archipelago Apartments",
+  "x": -454.82,
+  "y": 1177.26,
+  "z": 3.44
+ },
+ {
+  "name": "Ardler House",
+  "x": 1438.6,
+  "y": 2111.1,
+  "z": 5.0
+ },
+ {
+  "name": "Aurum Condominiums",
+  "x": -658.3,
+  "y": -822.19,
+  "z": 4.64
+ },
+ {
+  "name": "Bam1 Condominiums",
+  "x": -647.62,
+  "y": -553.8,
+  "z": 3.3
+ },
+ {
+  "name": "Bayside Lofts Condominium",
+  "x": -383.74,
+  "y": 1343.19,
+  "z": 5.45
+ },
+ {
+  "name": "Beach Rose Apartments",
+  "x": 1304.3,
+  "y": 908.4,
+  "z": 8.9
+ },
+ {
+  "name": "Bighouse Storage",
+  "x": -616.04,
+  "y": 740.72,
+  "z": 3.3
+ },
+ {
+  "name": "Blackeagle Warehouse",
+  "x": -2595.91,
+  "y": 1396.49,
+  "z": 8.7
+ },
+ {
+  "name": "Blendhouse",
+  "x": -1250.11,
+  "y": -1620.71,
+  "z": 8.15
+ },
+ {
+  "name": "Calder House",
+  "x": 1840.19,
+  "y": 347.09,
+  "z": 3.9
+ },
+ {
+  "name": "Cecilias Mansion",
+  "x": -1417.3,
+  "y": 3367.7,
+  "z": 33.7
+ },
+ {
+  "name": "Circles Of Hell House",
+  "x": -6337.2,
+  "y": 4373.2,
+  "z": 12.1
+ },
+ {
+  "name": "Crimson Palms Condominiums",
+  "x": 1576.6,
+  "y": 2481.4,
+  "z": 2.9
+ },
+ {
+  "name": "Driscoll Tower",
+  "x": -710.25,
+  "y": -178.29,
+  "z": 3.4
+ },
+ {
+  "name": "Eternity Apartments",
+  "x": -1179.22,
+  "y": -1437.95,
+  "z": 3.49
+ },
+ {
+  "name": "Fenestra Plaza",
+  "x": -623.1,
+  "y": -945.0,
+  "z": 5.1
+ },
+ {
+  "name": "Fh Shl01 Trl 1",
+  "x": -5087.61,
+  "y": 7064.71,
+  "z": 31.8
+ },
+ {
+  "name": "Fh Shl05 Trl 1",
+  "x": -4546.64,
+  "y": 7518.78,
+  "z": 4.1
+ },
+ {
+  "name": "Firewatch Tower",
+  "x": -4253.13,
+  "y": 6546.52,
+  "z": 279.87
+ },
+ {
+  "name": "Flipflophouse",
+  "x": -2426.83,
+  "y": -5885.64,
+  "z": 3.3
+ },
+ {
+  "name": "Food Court",
+  "x": -193.1,
+  "y": 3994.7,
+  "z": 6.8
+ },
+ {
+  "name": "Galina Ballet Opera House",
+  "x": -491.7,
+  "y": 700.7,
+  "z": 4.2
+ },
+ {
+  "name": "Genoacargo Warehouse",
+  "x": -1719.77,
+  "y": 765.4,
+  "z": 4.8
+ },
+ {
+  "name": "Harper Apartments",
+  "x": 1691.9,
+  "y": 976.45,
+  "z": 4.7
+ },
+ {
+  "name": "Hathaway Apartments Ocean Beach",
+  "x": 1944.2,
+  "y": 137.0,
+  "z": 3.4
+ },
+ {
+  "name": "Heathcliff Heights",
+  "x": 303.46,
+  "y": 1132.69,
+  "z": 4.48
+ },
+ {
+  "name": "Hornback Farm",
+  "x": -5108.67,
+  "y": -1790.99,
+  "z": 7.88
+ },
+ {
+  "name": "Houselockup Ptt",
+  "x": -1720.61,
+  "y": -2162.77,
+  "z": 5.5
+ },
+ {
+  "name": "Illegalcampsite",
+  "x": -6331.9,
+  "y": 4555.6,
+  "z": 10.6
+ },
+ {
+  "name": "In House",
+  "x": -231.56,
+  "y": 2025.32,
+  "z": 3.46
+ },
+ {
+  "name": "Infinity Tower",
+  "x": -378.86,
+  "y": 2217.62,
+  "z": 3.3
+ },
+ {
+  "name": "Ivy Apartment Homes",
+  "x": -581.94,
+  "y": 1105.67,
+  "z": 3.12
+ },
+ {
+  "name": "Jasons House",
+  "x": -2351.63,
+  "y": -5522.83,
+  "z": 8.42
+ },
+ {
+  "name": "Jia Luxury Condos",
+  "x": 1719.18,
+  "y": 2143.55,
+  "z": 4.9
+ },
+ {
+  "name": "Juiceloose Warehouse",
+  "x": -1999.65,
+  "y": 463.31,
+  "z": 5.7
+ },
+ {
+  "name": "Juliet Terrence Apartments",
+  "x": -1436.54,
+  "y": -1201.19,
+  "z": 5.33
+ },
+ {
+  "name": "Kensinger Tower",
+  "x": -744.38,
+  "y": 318.84,
+  "z": 3.5
+ },
+ {
+  "name": "Kingfishers Trailer",
+  "x": -3494.45,
+  "y": -4513.61,
+  "z": 3.97
+ },
+ {
+  "name": "Kolt Stash House",
+  "x": -6364.7,
+  "y": 4329.2,
+  "z": 12.9
+ },
+ {
+  "name": "La Polilla Negra Safehouse",
+  "x": -4582.7,
+  "y": -2945.79,
+  "z": 2.4
+ },
+ {
+  "name": "Leonida Pestcontrol Fumigationhouse",
+  "x": -6561.7,
+  "y": -46.8,
+  "z": 7.9
+ },
+ {
+  "name": "Limittower",
+  "x": -901.14,
+  "y": -133.73,
+  "z": 113.83
+ },
+ {
+  "name": "Luxx Apollo Heights",
+  "x": 1476.77,
+  "y": -25.11,
+  "z": 8.0
+ },
+ {
+  "name": "Luxx Artemis Heights",
+  "x": 1467.28,
+  "y": 68.95,
+  "z": 8.1
+ },
+ {
+  "name": "Maritime Court",
+  "x": 1304.89,
+  "y": 1263.91,
+  "z": 5.3
+ },
+ {
+  "name": "Meridian Apartments",
+  "x": -572.61,
+  "y": 30.48,
+  "z": 4.32
+ },
+ {
+  "name": "Montana Verde Apartments",
+  "x": -1122.82,
+  "y": -184.64,
+  "z": 3.8
+ },
+ {
+  "name": "Nauticus Condominium",
+  "x": -483.56,
+  "y": 429.25,
+  "z": 4.45
+ },
+ {
+  "name": "Neo Paloma Apartments",
+  "x": -853.78,
+  "y": -802.92,
+  "z": 4.5
+ },
+ {
+  "name": "New Avalon Apartments",
+  "x": -616.95,
+  "y": 1124.26,
+  "z": 9.68
+ },
+ {
+  "name": "New Shores Apartments",
+  "x": 1758.64,
+  "y": 277.34,
+  "z": 4.1
+ },
+ {
+  "name": "Ocala Court",
+  "x": 1891.16,
+  "y": -121.85,
+  "z": 2.9
+ },
+ {
+  "name": "Ocean Bay Apartments",
+  "x": 2037.6,
+  "y": 963.6,
+  "z": 4.3
+ },
+ {
+  "name": "Park Apartments",
+  "x": -1663.02,
+  "y": -550.0,
+  "z": 6.66
+ },
+ {
+  "name": "Parlorapartments",
+  "x": -1338.08,
+  "y": 730.75,
+  "z": 4.9
+ },
+ {
+  "name": "Peacock Bay Condominiums",
+  "x": -1127.5,
+  "y": -2036.0,
+  "z": 7.0
+ },
+ {
+  "name": "Peacock Bay Luxury Condominium",
+  "x": -1353.3,
+  "y": -2159.2,
+  "z": 9.2
+ },
+ {
+  "name": "Privateresidence",
+  "x": -773.9,
+  "y": 1138.6,
+  "z": 3.1
+ },
+ {
+  "name": "Residential House #1",
+  "x": 1563.2,
+  "y": 1191.1,
+  "z": 4.8
+ },
+ {
+  "name": "Residential House #2",
+  "x": -2612.0,
+  "y": -3218.3,
+  "z": 9.3
+ },
+ {
+  "name": "Residential House #3",
+  "x": -1356.46,
+  "y": -726.73,
+  "z": 4.48
+ },
+ {
+  "name": "Residential House #4",
+  "x": -2214.5,
+  "y": -5454.2,
+  "z": 3.6
+ },
+ {
+  "name": "Residential House #5",
+  "x": -2799.8,
+  "y": -3328.7,
+  "z": 4.6
+ },
+ {
+  "name": "Residential House #6",
+  "x": -1419.2,
+  "y": 2989.1,
+  "z": 14.8
+ },
+ {
+  "name": "Robustacoffeehouse",
+  "x": 1787.6,
+  "y": 476.5,
+  "z": 3.7
+ },
+ {
+  "name": "San4sangang Stashhouse",
+  "x": -785.29,
+  "y": 1703.52,
+  "z": 5.8
+ },
+ {
+  "name": "Seville Tower",
+  "x": 1874.7,
+  "y": 1679.1,
+  "z": 8.6
+ },
+ {
+  "name": "Shiloh Apartments",
+  "x": 1780.18,
+  "y": 214.92,
+  "z": 5.4
+ },
+ {
+  "name": "Southshoretower",
+  "x": -654.01,
+  "y": -1290.41,
+  "z": 2.8
+ },
+ {
+  "name": "Stilthouse",
+  "x": 79.04,
+  "y": -3049.01,
+  "z": 2.4
+ },
+ {
+  "name": "Tw10 05 Trl 1",
+  "x": -6438.2,
+  "y": 3691.1,
+  "z": 9.3
+ },
+ {
+  "name": "Tw3 08 Trl 1",
+  "x": -3155.62,
+  "y": 4028.9,
+  "z": 27.2
+ },
+ {
+  "name": "Unbranded Radiotoweroffice #1",
+  "x": -2054.69,
+  "y": 3311.23,
+  "z": 20.0
+ },
+ {
+  "name": "Unbranded Radiotoweroffice #2",
+  "x": -2514.43,
+  "y": -2352.74,
+  "z": 3.4
+ },
+ {
+  "name": "Ventureapartments",
+  "x": -1310.69,
+  "y": 634.87,
+  "z": 4.33
+ },
+ {
+  "name": "Vice Seven Condominiums",
+  "x": -1059.7,
+  "y": -1049.3,
+  "z": 2.7
+ },
+ {
+  "name": "Vicecity Heightsapartments",
+  "x": -465.4,
+  "y": 1229.13,
+  "z": 3.6
+ },
+ {
+  "name": "Vicecity Shoppingplazacarpark",
+  "x": -383.9,
+  "y": 1627.0,
+  "z": 3.7
+ },
+ {
+  "name": "Vicedecorwarehouse",
+  "x": -85.77,
+  "y": 2127.24,
+  "z": 3.2
+ },
+ {
+  "name": "Vista Al Mar Apartments",
+  "x": -1042.7,
+  "y": 262.24,
+  "z": 3.3
+ },
+ {
+  "name": "Warehouse #1",
+  "x": -447.5,
+  "y": 1814.58,
+  "z": 3.8
+ },
+ {
+  "name": "Warehouse #13",
+  "x": 175.06,
+  "y": -1649.29,
+  "z": 3.8
+ },
+ {
+  "name": "Warehouse #18",
+  "x": -1303.14,
+  "y": 1251.11,
+  "z": 4.86
+ },
+ {
+  "name": "Warehouse #2",
+  "x": 1282.07,
+  "y": -574.14,
+  "z": 5.4
+ },
+ {
+  "name": "Warehouse #3",
+  "x": 1422.85,
+  "y": -682.38,
+  "z": 5.3
+ },
+ {
+  "name": "Warehouse #4",
+  "x": 1653.66,
+  "y": 443.75,
+  "z": 3.1
+ },
+ {
+  "name": "Warehouse #5",
+  "x": -1415.41,
+  "y": 175.64,
+  "z": 3.52
+ },
+ {
+  "name": "Warehouse #6",
+  "x": -1165.81,
+  "y": -662.13,
+  "z": 4.17
+ },
+ {
+  "name": "Warehouse #7",
+  "x": -1408.6,
+  "y": -699.61,
+  "z": 3.3
+ },
+ {
+  "name": "Warehouse #8",
+  "x": -1542.85,
+  "y": -1072.29,
+  "z": 3.86
+ },
+ {
+  "name": "Warehouse #9",
+  "x": -1642.08,
+  "y": -1645.82,
+  "z": 7.4
+ },
+ {
+  "name": "Wornoutwarehouse",
+  "x": -1622.39,
+  "y": 441.4,
+  "z": 4.5
+ },
+ {
+  "name": "Abandoned Scatter",
+  "x": -2652.1,
+  "y": -4174.6,
+  "z": 2.6
+ },
+ {
+  "name": "Alejascafe",
+  "x": -1228.16,
+  "y": 218.24,
+  "z": 2.6
+ },
+ {
+  "name": "Asianfusion",
+  "x": -6324.93,
+  "y": 3294.23,
+  "z": 5.4
+ },
+ {
+  "name": "Auntzolas Soulfood",
+  "x": -941.18,
+  "y": 1307.3,
+  "z": 4.0
+ },
+ {
+  "name": "Bakersrack",
+  "x": -546.37,
+  "y": 52.72,
+  "z": 5.05
+ },
+ {
+  "name": "Blackbear Cafe",
+  "x": -4101.78,
+  "y": 2802.13,
+  "z": 9.6
+ },
+ {
+  "name": "Blessed Foodmarket",
+  "x": -1091.88,
+  "y": 1203.87,
+  "z": 5.5
+ },
+ {
+  "name": "Brewtiful Coffee #1",
+  "x": -6807.57,
+  "y": 197.17,
+  "z": 13.87
+ },
+ {
+  "name": "Brewtiful Coffee #2",
+  "x": -298.63,
+  "y": 155.44,
+  "z": 9.69
+ },
+ {
+  "name": "Bumpgrind Coffee",
+  "x": -1379.14,
+  "y": 798.87,
+  "z": 5.96
+ },
+ {
+  "name": "Burgershot",
+  "x": 1714.74,
+  "y": 178.32,
+  "z": 3.2
+ },
+ {
+  "name": "Burgershot Counter #1",
+  "x": 1595.23,
+  "y": 293.11,
+  "z": 3.2
+ },
+ {
+  "name": "Burgershot Counter #2",
+  "x": -281.38,
+  "y": 170.98,
+  "z": 4.34
+ },
+ {
+  "name": "Cafe Orquadea",
+  "x": 1704.99,
+  "y": 1119.63,
+  "z": 4.4
+ },
+ {
+  "name": "Chaceys Counter #1",
+  "x": 1590.8,
+  "y": 298.5,
+  "z": 3.2
+ },
+ {
+  "name": "Chaceys Counter #2",
+  "x": -282.4,
+  "y": 282.3,
+  "z": 3.3
+ },
+ {
+  "name": "Changthai Sushi",
+  "x": -6702.46,
+  "y": -120.64,
+  "z": 8.51
+ },
+ {
+  "name": "Chezlovelie Restaurant",
+  "x": -1252.12,
+  "y": 1186.35,
+  "z": 5.1
+ },
+ {
+  "name": "Crawmama",
+  "x": 1704.0,
+  "y": 1244.59,
+  "z": 4.9
+ },
+ {
+  "name": "Delightsclub",
+  "x": -6361.24,
+  "y": 3588.36,
+  "z": 7.8
+ },
+ {
+  "name": "Downtime Cafe",
+  "x": -813.23,
+  "y": -245.41,
+  "z": 3.71
+ },
+ {
+  "name": "Fatesbrew",
+  "x": 1729.69,
+  "y": -144.42,
+  "z": 4.3
+ },
+ {
+  "name": "Franks Waffles",
+  "x": -1210.55,
+  "y": -1228.13,
+  "z": 4.29
+ },
+ {
+  "name": "Grassrivers Visitorcentre #1",
+  "x": -2667.7,
+  "y": -4724.9,
+  "z": 3.0
+ },
+ {
+  "name": "Hanks Waffles",
+  "x": -6185.9,
+  "y": 4518.2,
+  "z": 14.9
+ },
+ {
+  "name": "Iaablacksite",
+  "x": -5708.4,
+  "y": -1637.0,
+  "z": 5.3
+ },
+ {
+  "name": "Lamadre Cafeteria",
+  "x": -1211.1,
+  "y": 692.92,
+  "z": 4.72
+ },
+ {
+  "name": "Licketysplit",
+  "x": 1550.82,
+  "y": 1262.71,
+  "z": 3.6
+ },
+ {
+  "name": "Lolas Cantina",
+  "x": -3198.4,
+  "y": 4273.6,
+  "z": 28.4
+ },
+ {
+  "name": "Lovemunch",
+  "x": -224.6,
+  "y": -74.13,
+  "z": 4.1
+ },
+ {
+  "name": "Marbles #4",
+  "x": -4419.68,
+  "y": 246.41,
+  "z": 11.2
+ },
+ {
+  "name": "Marbles Counter",
+  "x": -281.8,
+  "y": 93.8,
+  "z": 3.0
+ },
+ {
+  "name": "Marianascafeteria",
+  "x": -2592.63,
+  "y": -3180.63,
+  "z": 10.92
+ },
+ {
+  "name": "Marzoli Italian Cafe",
+  "x": 1673.52,
+  "y": 1322.13,
+  "z": 3.2
+ },
+ {
+  "name": "Maximogrill",
+  "x": -2565.25,
+  "y": -3367.68,
+  "z": 9.4
+ },
+ {
+  "name": "Mezzasegaespresso #1",
+  "x": -341.43,
+  "y": 2085.9,
+  "z": 4.07
+ },
+ {
+  "name": "Mezzasegaespresso #2",
+  "x": -899.6,
+  "y": -1088.1,
+  "z": 7.7
+ },
+ {
+  "name": "Mezzasegaespresso #3",
+  "x": 1591.02,
+  "y": 1313.95,
+  "z": 3.1
+ },
+ {
+  "name": "Mezzasegaespresso #4",
+  "x": -204.93,
+  "y": 3975.64,
+  "z": 6.8
+ },
+ {
+  "name": "Mezzasegaespresso #5",
+  "x": -6790.73,
+  "y": 376.91,
+  "z": 12.04
+ },
+ {
+  "name": "Milkking #1",
+  "x": 1630.63,
+  "y": 302.92,
+  "z": 3.2
+ },
+ {
+  "name": "Milkking #2",
+  "x": -206.42,
+  "y": -89.14,
+  "z": 9.07
+ },
+ {
+  "name": "Milkking #3",
+  "x": -180.67,
+  "y": 4007.23,
+  "z": 6.8
+ },
+ {
+  "name": "Milkking #4",
+  "x": 1921.95,
+  "y": -171.96,
+  "z": 2.7
+ },
+ {
+  "name": "Milkking #5",
+  "x": 1822.32,
+  "y": 1348.55,
+  "z": 4.2
+ },
+ {
+  "name": "Milkking #6",
+  "x": -1265.34,
+  "y": -1653.94,
+  "z": 9.63
+ },
+ {
+  "name": "Peewees #1",
+  "x": -1340.18,
+  "y": 540.51,
+  "z": 3.0
+ },
+ {
+  "name": "Peewees #2",
+  "x": -1388.6,
+  "y": 2871.4,
+  "z": 11.1
+ },
+ {
+  "name": "Peewees #3",
+  "x": -1662.6,
+  "y": -2362.4,
+  "z": 5.1
+ },
+ {
+  "name": "Peewees Counter",
+  "x": -160.95,
+  "y": -66.79,
+  "z": 4.43
+ },
+ {
+  "name": "Perkins Deli",
+  "x": -386.07,
+  "y": 1537.82,
+  "z": 4.44
+ },
+ {
+  "name": "Pizzapete",
+  "x": -601.13,
+  "y": 678.41,
+  "z": 4.9
+ },
+ {
+  "name": "Pollodiablo #1",
+  "x": 1640.57,
+  "y": 286.55,
+  "z": 3.2
+ },
+ {
+  "name": "Pollodiablo #2",
+  "x": -2354.2,
+  "y": -3257.0,
+  "z": 10.7
+ },
+ {
+  "name": "Pollodiablo #3",
+  "x": -1619.8,
+  "y": -482.8,
+  "z": 3.3
+ },
+ {
+  "name": "Pollodiablo #4",
+  "x": -1388.44,
+  "y": 6437.41,
+  "z": 42.95
+ },
+ {
+  "name": "Pollodiablo #5",
+  "x": -616.69,
+  "y": 4848.8,
+  "z": 24.5
+ },
+ {
+  "name": "Pollodiablo Counter",
+  "x": -216.55,
+  "y": -40.43,
+  "z": 4.38
+ },
+ {
+  "name": "Presidential Bunker",
+  "x": 132.44,
+  "y": 5294.01,
+  "z": 3.45
+ },
+ {
+  "name": "Promenade Bistro",
+  "x": 1737.79,
+  "y": 547.67,
+  "z": 4.3
+ },
+ {
+  "name": "Reggies Familysoulfood",
+  "x": -1978.49,
+  "y": -2001.98,
+  "z": 5.2
+ },
+ {
+  "name": "Robinsonsbakery",
+  "x": -300.14,
+  "y": 2297.35,
+  "z": 4.48
+ },
+ {
+  "name": "Rositacafe",
+  "x": -1291.52,
+  "y": 402.67,
+  "z": 5.08
+ },
+ {
+  "name": "Safiarestaurant",
+  "x": -1059.2,
+  "y": 143.14,
+  "z": 3.8
+ },
+ {
+  "name": "Shrimpandsave",
+  "x": -2811.68,
+  "y": -6320.47,
+  "z": 4.6
+ },
+ {
+  "name": "Sipster",
+  "x": -331.47,
+  "y": 2314.88,
+  "z": 3.2
+ },
+ {
+  "name": "Tacobomb #1",
+  "x": -5248.2,
+  "y": 3515.22,
+  "z": 65.4
+ },
+ {
+  "name": "Tacobomb #2",
+  "x": -1305.27,
+  "y": 2537.85,
+  "z": 11.91
+ },
+ {
+  "name": "Tacobomb #3",
+  "x": -4245.76,
+  "y": 7170.75,
+  "z": 65.9
+ },
+ {
+  "name": "Tacobomb #4",
+  "x": -17.76,
+  "y": 4201.49,
+  "z": 5.0
+ },
+ {
+  "name": "Tacojonudo",
+  "x": 1732.02,
+  "y": 1054.17,
+  "z": 4.9
+ },
+ {
+  "name": "Tasty Temaki #1",
+  "x": -205.13,
+  "y": 3998.69,
+  "z": 6.8
+ },
+ {
+  "name": "Tasty Temaki #2",
+  "x": -911.3,
+  "y": -1073.9,
+  "z": 2.7
+ },
+ {
+  "name": "Tasty Temaki #3",
+  "x": 1638.09,
+  "y": 301.1,
+  "z": 3.2
+ },
+ {
+  "name": "Torreribread #1",
+  "x": -337.2,
+  "y": 231.2,
+  "z": 3.3
+ },
+ {
+  "name": "Torreribread #2",
+  "x": 1414.59,
+  "y": 1272.19,
+  "z": 3.2
+ },
+ {
+  "name": "Torreribread #3",
+  "x": -896.7,
+  "y": 100.43,
+  "z": 3.08
+ },
+ {
+  "name": "Valentinascubancuisine",
+  "x": -2543.68,
+  "y": -3450.22,
+  "z": 9.6
+ },
+ {
+  "name": "Vivisvegandeli",
+  "x": -6882.4,
+  "y": 183.4,
+  "z": 14.2
+ },
+ {
+  "name": "Volcanocoffee #1",
+  "x": -6959.57,
+  "y": 469.87,
+  "z": 8.16
+ },
+ {
+  "name": "Volcanocoffee #2",
+  "x": -500.89,
+  "y": -207.26,
+  "z": 3.83
+ },
+ {
+  "name": "Yumataco",
+  "x": 1753.09,
+  "y": 748.18,
+  "z": 3.4
+ },
+ {
+  "name": "Abandoned Barn",
+  "x": -2205.97,
+  "y": 6019.68,
+  "z": 71.51
+ },
+ {
+  "name": "Barnacle Beauties",
+  "x": -3205.35,
+  "y": -6680.59,
+  "z": 3.3
+ },
+ {
+  "name": "Capri Countryclub",
+  "x": -7228.5,
+  "y": 165.6,
+  "z": 6.8
+ },
+ {
+  "name": "Jacobs Tavern",
+  "x": -1106.6,
+  "y": 6478.3,
+  "z": 30.7
+ },
+ {
+  "name": "Malibu Club",
+  "x": 1300.0,
+  "y": 1600.0,
+  "z": 300.0
+ },
+ {
+  "name": "Mount Hailes Country Club #2",
+  "x": -988.19,
+  "y": 5448.29,
+  "z": 42.51
+ },
+ {
+  "name": "Rustyanchor",
+  "x": -2246.22,
+  "y": -5274.1,
+  "z": 4.1
+ },
+ {
+  "name": "Shore Club",
+  "x": -386.07,
+  "y": 1044.62,
+  "z": 3.3
+ },
+ {
+  "name": "The Cherry Popper",
+  "x": -4076.56,
+  "y": -2520.71,
+  "z": 20.97
+ },
+ {
+  "name": "Thirtywolf",
+  "x": -2022.72,
+  "y": 3899.54,
+  "z": 26.2
+ },
+ {
+  "name": "Abismo Key State Park",
+  "x": -4804.91,
+  "y": -7302.81,
+  "z": 4.0
+ },
+ {
+  "name": "Alphasports #1",
+  "x": 1587.26,
+  "y": 240.43,
+  "z": 17.74
+ },
+ {
+  "name": "Alphasports #2",
+  "x": -666.19,
+  "y": -281.95,
+  "z": 2.8
+ },
+ {
+  "name": "Alphasports #3",
+  "x": -154.28,
+  "y": 3953.71,
+  "z": 6.8
+ },
+ {
+  "name": "Alphasports #4",
+  "x": 1718.01,
+  "y": -145.1,
+  "z": 4.0
+ },
+ {
+  "name": "Alphasports #5",
+  "x": 1726.14,
+  "y": 1181.11,
+  "z": 5.1
+ },
+ {
+  "name": "Alphasports #6",
+  "x": 1815.0,
+  "y": 1314.53,
+  "z": 4.0
+ },
+ {
+  "name": "Aqua Stadium",
+  "x": 597.19,
+  "y": -1856.59,
+  "z": 2.3
+ },
+ {
+  "name": "Dynamix Fitness",
+  "x": -367.27,
+  "y": 1510.53,
+  "z": 5.42
+ },
+ {
+  "name": "Emerald Springs Country Store",
+  "x": -3993.4,
+  "y": 2124.1,
+  "z": 6.1
+ },
+ {
+  "name": "Father Scrumpys Red Apple Orchard",
+  "x": -6134.07,
+  "y": 5277.57,
+  "z": 28.89
+ },
+ {
+  "name": "First Pointe",
+  "x": 1365.3,
+  "y": 1379.84,
+  "z": 3.34
+ },
+ {
+  "name": "Grassrivers Visitorcentre #2",
+  "x": -2531.32,
+  "y": -4598.61,
+  "z": 2.7
+ },
+ {
+  "name": "King Gator Adventure Golf",
+  "x": -3886.6,
+  "y": 698.7,
+  "z": 5.2
+ },
+ {
+  "name": "Kingpinbowling",
+  "x": -6414.76,
+  "y": 3215.65,
+  "z": 5.5
+ },
+ {
+  "name": "Leonida Point",
+  "x": -450.75,
+  "y": -238.61,
+  "z": 4.05
+ },
+ {
+  "name": "Pelican Valley Visitor Center",
+  "x": -3815.3,
+  "y": -2650.4,
+  "z": 14.0
+ },
+ {
+  "name": "Podiumsports #1",
+  "x": 1619.66,
+  "y": 212.91,
+  "z": 11.08
+ },
+ {
+  "name": "Podiumsports #2",
+  "x": -279.69,
+  "y": 3962.72,
+  "z": 6.8
+ },
+ {
+  "name": "Podiumsports #3",
+  "x": 1454.63,
+  "y": 1293.86,
+  "z": 3.3
+ },
+ {
+  "name": "Podiumsports #4",
+  "x": -1738.93,
+  "y": -2419.39,
+  "z": 12.01
+ },
+ {
+  "name": "Podiumsports #5",
+  "x": -318.0,
+  "y": 117.4,
+  "z": 8.3
+ },
+ {
+  "name": "Podiumsports #6",
+  "x": -912.5,
+  "y": -997.5,
+  "z": 2.6
+ },
+ {
+  "name": "Spire Theatre",
+  "x": -1212.81,
+  "y": 73.45,
+  "z": 1.1
+ },
+ {
+  "name": "Swampy Sals Safari Park",
+  "x": -3303.28,
+  "y": 1402.66,
+  "z": 4.7
+ },
+ {
+  "name": "Switchback Point",
+  "x": -2674.2,
+  "y": 6286.9,
+  "z": 195.6
+ },
+ {
+  "name": "Techpoint #1",
+  "x": -686.44,
+  "y": -837.15,
+  "z": 5.09
+ },
+ {
+  "name": "Techpoint #2",
+  "x": 1450.43,
+  "y": 1316.05,
+  "z": 3.1
+ },
+ {
+  "name": "Three Needles Recreational Area",
+  "x": -4760.96,
+  "y": 5469.35,
+  "z": 99.97
+ },
+ {
+  "name": "Vcia Gatorparking",
+  "x": -2181.0,
+  "y": -791.0,
+  "z": 4.48
+ },
+ {
+  "name": "Vcia Manateeparking",
+  "x": -2161.49,
+  "y": -656.65,
+  "z": 4.56
+ },
+ {
+  "name": "Venusfitness",
+  "x": 1599.93,
+  "y": 365.84,
+  "z": 4.3
+ },
+ {
+  "name": "Waste Transfer Services #1",
+  "x": -2374.6,
+  "y": 2514.8,
+  "z": 11.1
+ },
+ {
+  "name": "524 Offices",
+  "x": 1541.05,
+  "y": 1761.56,
+  "z": 5.1
+ },
+ {
+  "name": "Badger Data",
+  "x": -759.62,
+  "y": 436.64,
+  "z": 2.9
+ },
+ {
+  "name": "Badger Rd Office",
+  "x": -2647.49,
+  "y": -6033.61,
+  "z": 3.61
+ },
+ {
+  "name": "Caminos Associates",
+  "x": -2591.6,
+  "y": -3175.5,
+  "z": 10.0
+ },
+ {
+  "name": "Cellerica Empowerment Center",
+  "x": -1294.6,
+  "y": 2700.0,
+  "z": 11.15
+ },
+ {
+  "name": "Cospace",
+  "x": -759.14,
+  "y": -178.03,
+  "z": 3.1
+ },
+ {
+  "name": "Hamlet Carwash",
+  "x": -3002.6,
+  "y": -3243.7,
+  "z": 10.1
+ },
+ {
+  "name": "Harpersimmons Legal",
+  "x": -1491.28,
+  "y": 904.17,
+  "z": 3.8
+ },
+ {
+  "name": "Harrelson Building",
+  "x": -896.36,
+  "y": 326.59,
+  "z": 3.1
+ },
+ {
+  "name": "Henry J Edwards Airport",
+  "x": -5894.4,
+  "y": -2456.2,
+  "z": 2.8
+ },
+ {
+  "name": "Hogstars",
+  "x": -2762.4,
+  "y": 4070.2,
+  "z": 23.6
+ },
+ {
+  "name": "Kingfishergang Drugstorageshack #2",
+  "x": -3468.96,
+  "y": -4464.55,
+  "z": 4.95
+ },
+ {
+  "name": "Licoffice",
+  "x": -1589.71,
+  "y": -599.5,
+  "z": 3.3
+ },
+ {
+  "name": "Lpl Building #2",
+  "x": 1068.6,
+  "y": 2249.1,
+  "z": 2.8
+ },
+ {
+  "name": "Lpl Building #3",
+  "x": -1177.29,
+  "y": -316.58,
+  "z": 4.34
+ },
+ {
+  "name": "Mount Hailes Country Club #1",
+  "x": -1147.3,
+  "y": 5338.39,
+  "z": 35.48
+ },
+ {
+  "name": "Paradise Rv Park",
+  "x": -4043.69,
+  "y": -3123.84,
+  "z": 7.5
+ },
+ {
+  "name": "Sahara Network Data Center",
+  "x": -4292.37,
+  "y": -1837.79,
+  "z": 21.0
+ },
+ {
+  "name": "Shorefronthq",
+  "x": -425.02,
+  "y": -496.81,
+  "z": 192.94
+ },
+ {
+  "name": "Synthetics Lab #1",
+  "x": -1849.29,
+  "y": 518.58,
+  "z": 3.5
+ },
+ {
+  "name": "Synthetics Lab #10",
+  "x": -2679.7,
+  "y": 540.3,
+  "z": 3.7
+ },
+ {
+  "name": "Synthetics Lab #11",
+  "x": -1178.51,
+  "y": 1343.87,
+  "z": 5.5
+ },
+ {
+  "name": "Synthetics Lab #12",
+  "x": -688.86,
+  "y": 1558.03,
+  "z": 4.28
+ },
+ {
+  "name": "Synthetics Lab #13",
+  "x": -1518.93,
+  "y": -704.91,
+  "z": 4.21
+ },
+ {
+  "name": "Synthetics Lab #14",
+  "x": -1034.26,
+  "y": 95.49,
+  "z": 2.73
+ },
+ {
+  "name": "Synthetics Lab #15",
+  "x": -1104.6,
+  "y": -971.0,
+  "z": 6.0
+ },
+ {
+  "name": "Synthetics Lab #16",
+  "x": -1432.04,
+  "y": 803.09,
+  "z": 7.42
+ },
+ {
+  "name": "Synthetics Lab #17",
+  "x": -1454.3,
+  "y": -1306.39,
+  "z": 6.96
+ },
+ {
+  "name": "Synthetics Lab #18",
+  "x": -763.77,
+  "y": 1246.83,
+  "z": 6.73
+ },
+ {
+  "name": "Synthetics Lab #19",
+  "x": -1087.48,
+  "y": 796.24,
+  "z": 5.47
+ },
+ {
+  "name": "Synthetics Lab #2",
+  "x": -1684.6,
+  "y": -30.3,
+  "z": 3.8
+ },
+ {
+  "name": "Synthetics Lab #3",
+  "x": -1980.48,
+  "y": 838.8,
+  "z": 3.7
+ },
+ {
+  "name": "Synthetics Lab #4",
+  "x": -1060.7,
+  "y": 1138.7,
+  "z": 6.0
+ },
+ {
+  "name": "Synthetics Lab #5",
+  "x": -909.74,
+  "y": 912.69,
+  "z": 5.06
+ },
+ {
+  "name": "Synthetics Lab #6",
+  "x": -606.09,
+  "y": 1053.66,
+  "z": 3.76
+ },
+ {
+  "name": "Synthetics Lab #7",
+  "x": -1248.22,
+  "y": 991.11,
+  "z": 6.3
+ },
+ {
+  "name": "Synthetics Lab #8",
+  "x": -733.83,
+  "y": 946.28,
+  "z": 3.43
+ },
+ {
+  "name": "Synthetics Lab #9",
+  "x": -421.51,
+  "y": 2110.51,
+  "z": 3.51
+ },
+ {
+  "name": "Vcia Building2853",
+  "x": -1715.8,
+  "y": -1020.1,
+  "z": 2.8
+ },
+ {
+  "name": "Vcia Concoursee Building",
+  "x": -2619.71,
+  "y": -770.89,
+  "z": 113.15
+ },
+ {
+  "name": "Vcia Northterminal Building #1",
+  "x": -2260.01,
+  "y": -654.23,
+  "z": 10.1
+ },
+ {
+  "name": "Vcia Northterminal Building #2",
+  "x": -1999.3,
+  "y": -562.4,
+  "z": 5.0
+ },
+ {
+  "name": "Vcia Southterminal Building",
+  "x": -2280.14,
+  "y": -871.78,
+  "z": 10.1
+ },
+ {
+  "name": "Abandoned Hangar",
+  "x": -2749.28,
+  "y": -4258.39,
+  "z": 2.2
+ },
+ {
+  "name": "Abandoned Shed",
+  "x": -4005.6,
+  "y": 8295.1,
+  "z": 52.5
+ },
+ {
+  "name": "Alliedcrystal Sugarmill Factory",
+  "x": -2994.9,
+  "y": 3407.5,
+  "z": 15.9
+ },
+ {
+  "name": "Alliedcrystal Warehouse",
+  "x": -2892.5,
+  "y": 3722.23,
+  "z": 18.0
+ },
+ {
+  "name": "Apollo Aggregates",
+  "x": -1843.22,
+  "y": -2892.47,
+  "z": 5.0
+ },
+ {
+  "name": "Augustlamar",
+  "x": -6852.58,
+  "y": 113.64,
+  "z": 12.24
+ },
+ {
+  "name": "Boathouse",
+  "x": -6002.8,
+  "y": -2447.2,
+  "z": 2.2
+ },
+ {
+  "name": "Breakwater Boatyard",
+  "x": -5245.94,
+  "y": -3005.66,
+  "z": 3.3
+ },
+ {
+  "name": "Brooks Boatworks",
+  "x": -6541.87,
+  "y": 4324.88,
+  "z": 3.0
+ },
+ {
+  "name": "Cell Tower",
+  "x": -5244.66,
+  "y": 5571.98,
+  "z": 204.19
+ },
+ {
+  "name": "Chatfield Storage",
+  "x": 133.65,
+  "y": 332.06,
+  "z": 3.3
+ },
+ {
+  "name": "Cho Appliances",
+  "x": -2642.36,
+  "y": 4085.93,
+  "z": 23.9
+ },
+ {
+  "name": "Constructionsite",
+  "x": 53.73,
+  "y": 2090.76,
+  "z": 3.93
+ },
+ {
+  "name": "Cooperscott Shipping",
+  "x": -1509.81,
+  "y": 729.95,
+  "z": 4.4
+ },
+ {
+  "name": "Coopersons Shipping",
+  "x": -1978.13,
+  "y": 778.88,
+  "z": 3.3
+ },
+ {
+  "name": "Dam #2",
+  "x": -2898.82,
+  "y": 6896.11,
+  "z": 119.52
+ },
+ {
+  "name": "Destroyed Warehouse",
+  "x": -3521.07,
+  "y": -4502.15,
+  "z": 2.93
+ },
+ {
+  "name": "Dome Depot",
+  "x": -4873.44,
+  "y": -1683.66,
+  "z": 23.6
+ },
+ {
+  "name": "Domestic Timbers",
+  "x": -1818.0,
+  "y": 439.0,
+  "z": 3.6
+ },
+ {
+  "name": "Dthdepot #1",
+  "x": -1848.3,
+  "y": -1080.1,
+  "z": 4.5
+ },
+ {
+  "name": "Dthdepot #2",
+  "x": -7528.93,
+  "y": 4630.5,
+  "z": 6.73
+ },
+ {
+  "name": "Eagerbeaver #2",
+  "x": -2570.15,
+  "y": -3680.86,
+  "z": 8.1
+ },
+ {
+  "name": "Farmfix Farm Equipment Haulage Repair",
+  "x": -1193.43,
+  "y": 3734.87,
+  "z": 35.6
+ },
+ {
+  "name": "Franks Freight",
+  "x": -1586.48,
+  "y": 637.03,
+  "z": 4.4
+ },
+ {
+  "name": "Gellhorn Drive In Theatre",
+  "x": -6536.82,
+  "y": 3975.79,
+  "z": 9.6
+ },
+ {
+  "name": "Gellhornraceway Repairgarage",
+  "x": -6786.2,
+  "y": 2331.2,
+  "z": 18.8
+ },
+ {
+  "name": "Gray Storage",
+  "x": -4712.44,
+  "y": 1814.31,
+  "z": 9.7
+ },
+ {
+  "name": "Hamlet Industrial Storage",
+  "x": -2507.02,
+  "y": -3600.94,
+  "z": 7.8
+ },
+ {
+  "name": "Hoopla Constructionsite",
+  "x": 1933.98,
+  "y": 1709.29,
+  "z": 5.4
+ },
+ {
+  "name": "Ironsbuilding",
+  "x": -3033.53,
+  "y": 3945.25,
+  "z": 22.2
+ },
+ {
+  "name": "Jimmyfigs Seaplanebase",
+  "x": -1514.5,
+  "y": 4477.4,
+  "z": 22.0
+ },
+ {
+  "name": "June Importexport",
+  "x": -6510.2,
+  "y": 3555.0,
+  "z": 5.3
+ },
+ {
+  "name": "Keep Safe Industrial Storage",
+  "x": -2109.64,
+  "y": 346.23,
+  "z": 3.6
+ },
+ {
+  "name": "Kingfisher Dock Warehouse",
+  "x": -3474.0,
+  "y": -4553.01,
+  "z": 3.01
+ },
+ {
+  "name": "Kirkwood Distribution",
+  "x": -650.4,
+  "y": 1339.6,
+  "z": 17.0
+ },
+ {
+  "name": "Leonida Carrierwarespace",
+  "x": -2336.82,
+  "y": 689.4,
+  "z": 4.5
+ },
+ {
+  "name": "Leonida Customs And Border Protection",
+  "x": -7664.0,
+  "y": 4673.2,
+  "z": 6.2
+ },
+ {
+  "name": "Levelheaded Machining Co",
+  "x": -1751.56,
+  "y": 387.44,
+  "z": 3.5
+ },
+ {
+  "name": "Lpl Building #1",
+  "x": -6491.59,
+  "y": 3502.51,
+  "z": 7.0
+ },
+ {
+  "name": "Lpl Substation #1",
+  "x": -962.97,
+  "y": -656.36,
+  "z": 3.0
+ },
+ {
+  "name": "Lpl Substation #2",
+  "x": -2694.67,
+  "y": 971.3,
+  "z": 3.8
+ },
+ {
+  "name": "Lpl Substation #3",
+  "x": -2050.6,
+  "y": -5611.6,
+  "z": 4.4
+ },
+ {
+  "name": "Lpl Substation #4",
+  "x": -583.49,
+  "y": 1556.35,
+  "z": 3.2
+ },
+ {
+  "name": "Lpl Substation #5",
+  "x": -6483.6,
+  "y": 3477.2,
+  "z": 6.1
+ },
+ {
+  "name": "Lpl Substation #6",
+  "x": -1238.3,
+  "y": 7486.0,
+  "z": 15.1
+ },
+ {
+  "name": "Lpl Substation #7",
+  "x": -2249.0,
+  "y": -3439.4,
+  "z": 7.5
+ },
+ {
+  "name": "Marina Building",
+  "x": -4946.13,
+  "y": -3182.15,
+  "z": 3.72
+ },
+ {
+  "name": "Nb Tpk03 Whs 1",
+  "x": -1368.08,
+  "y": 7111.55,
+  "z": 32.71
+ },
+ {
+  "name": "Nova Auto Repair",
+  "x": -2485.6,
+  "y": -3375.0,
+  "z": 10.0
+ },
+ {
+  "name": "Olsen Paper Co",
+  "x": -6464.99,
+  "y": 3107.32,
+  "z": 5.06
+ },
+ {
+  "name": "Omalley Marina",
+  "x": -2390.39,
+  "y": 3957.01,
+  "z": 23.5
+ },
+ {
+  "name": "Orlov Logistics",
+  "x": -1918.87,
+  "y": 398.23,
+  "z": 3.5
+ },
+ {
+  "name": "Paperboys Warehouse",
+  "x": -1017.1,
+  "y": 2918.0,
+  "z": 11.0
+ },
+ {
+  "name": "Paul Fisher Sons Seafood",
+  "x": -5157.0,
+  "y": -3166.43,
+  "z": 5.0
+ },
+ {
+  "name": "Powells Construction Supply",
+  "x": -6249.0,
+  "y": 3475.3,
+  "z": 8.6
+ },
+ {
+  "name": "Qwickfix Autocare",
+  "x": -6745.81,
+  "y": 2511.65,
+  "z": 14.7
+ },
+ {
+  "name": "Royal Bay Marina",
+  "x": -4582.85,
+  "y": -3290.18,
+  "z": 2.7
+ },
+ {
+  "name": "Safehands",
+  "x": -4392.6,
+  "y": -253.0,
+  "z": 13.1
+ },
+ {
+  "name": "Sago Palm Construction",
+  "x": -1277.79,
+  "y": -575.37,
+  "z": 3.6
+ },
+ {
+  "name": "Schlottconstruction",
+  "x": -2031.25,
+  "y": -2040.11,
+  "z": 5.3
+ },
+ {
+  "name": "Sequoiatheater",
+  "x": -2597.26,
+  "y": -3459.87,
+  "z": 9.3
+ },
+ {
+  "name": "Southside Storage",
+  "x": -1410.8,
+  "y": -1281.1,
+  "z": 3.0
+ },
+ {
+  "name": "Stevenstrachanconstruction",
+  "x": -2505.17,
+  "y": -6001.77,
+  "z": 5.0
+ },
+ {
+  "name": "Store N Bolt",
+  "x": -2919.32,
+  "y": 4216.11,
+  "z": 24.52
+ },
+ {
+  "name": "Temnertech",
+  "x": -6621.2,
+  "y": 486.2,
+  "z": 13.0
+ },
+ {
+  "name": "Tw10 04c Lok 1",
+  "x": -6419.73,
+  "y": 3319.17,
+  "z": 4.8
+ },
+ {
+  "name": "Tw10 07b Utl 1 Gfa",
+  "x": -6385.41,
+  "y": 4224.03,
+  "z": 12.61
+ },
+ {
+  "name": "Tw10 08 Lok 1 Gf",
+  "x": -6386.14,
+  "y": 4424.76,
+  "z": 11.9
+ },
+ {
+  "name": "Tw2 01 Lok 2",
+  "x": -2945.8,
+  "y": -2660.6,
+  "z": 9.95
+ },
+ {
+  "name": "Usnationalmailservice",
+  "x": -2083.4,
+  "y": 425.24,
+  "z": 3.5
+ },
+ {
+  "name": "Vicedale Waste Water Treatment Plant #1",
+  "x": 581.8,
+  "y": -1219.91,
+  "z": 3.58
+ },
+ {
+  "name": "Vicedale Waste Water Treatment Plant #2",
+  "x": 728.01,
+  "y": -1363.05,
+  "z": 5.1
+ },
+ {
+  "name": "Vicedale Waste Water Treatment Plant #3",
+  "x": 532.96,
+  "y": -1406.32,
+  "z": 5.7
+ },
+ {
+  "name": "Vicedale Waterandsewagedept",
+  "x": -1258.9,
+  "y": -409.2,
+  "z": 4.5
+ },
+ {
+  "name": "Vicedale Waterpollutioncontrol",
+  "x": -1633.49,
+  "y": 1396.36,
+  "z": 3.7
+ },
+ {
+  "name": "Vicedalewaterandsewageplant #1",
+  "x": -1408.1,
+  "y": -2822.9,
+  "z": 4.8
+ },
+ {
+  "name": "Vicedalewaterandsewageplant #2",
+  "x": -3265.83,
+  "y": -1259.04,
+  "z": 9.7
+ },
+ {
+  "name": "Vicedalewaterandsewageplant #3",
+  "x": -1862.84,
+  "y": 3702.43,
+  "z": 23.62
+ },
+ {
+  "name": "Viceprint",
+  "x": -2014.18,
+  "y": 356.58,
+  "z": 3.5
+ },
+ {
+  "name": "Warehouse #10",
+  "x": -2767.9,
+  "y": -3531.36,
+  "z": 9.76
+ },
+ {
+  "name": "Warehouse #11",
+  "x": -5364.7,
+  "y": -3134.9,
+  "z": 5.5
+ },
+ {
+  "name": "Warehouse #12",
+  "x": -2484.63,
+  "y": -3407.43,
+  "z": 9.33
+ },
+ {
+  "name": "Warehouse #14",
+  "x": -3524.66,
+  "y": -2004.65,
+  "z": 5.34
+ },
+ {
+  "name": "Warehouse #15",
+  "x": -5449.1,
+  "y": 3593.9,
+  "z": 68.1
+ },
+ {
+  "name": "Warehouse #16",
+  "x": -6482.0,
+  "y": 3104.4,
+  "z": 4.0
+ },
+ {
+  "name": "Warehouse #17",
+  "x": -3126.53,
+  "y": -2048.13,
+  "z": 2.7
+ },
+ {
+  "name": "Wild Hog Airfield",
+  "x": -7241.46,
+  "y": 3421.12,
+  "z": 7.47
+ },
+ {
+  "name": "Wymans Auto Salvage",
+  "x": -5982.31,
+  "y": -177.12,
+  "z": 3.62
+ },
+ {
+  "name": "Nationalcoastguard #2",
+  "x": -7556.73,
+  "y": 1984.61,
+  "z": 2.9
+ },
+ {
+  "name": "Nationalcoastguard Center",
+  "x": -7542.36,
+  "y": 2010.93,
+  "z": 2.9
+ },
+ {
+  "name": "Evelinandrews Antiques",
+  "x": -6845.74,
+  "y": 189.37,
+  "z": 13.1
+ },
+ {
+  "name": "Watkinsparts",
+  "x": -6450.79,
+  "y": 3273.36,
+  "z": 4.5
+ },
+ {
+  "name": "Abandoned Radio Station",
+  "x": -7499.46,
+  "y": 3260.32,
+  "z": 37.0
+ },
+ {
+  "name": "Cougars Cave",
+  "x": -3344.58,
+  "y": 856.51,
+  "z": 7.0
+ },
+ {
+  "name": "Lisandrastore",
+  "x": -2592.89,
+  "y": -3367.94,
+  "z": 9.6
+ },
+ {
+  "name": "Mill Station Radar Base",
+  "x": -4931.64,
+  "y": -2544.3,
+  "z": 3.0
+ },
+ {
+  "name": "Nb Nrb01 Abd 1",
+  "x": -1122.14,
+  "y": 6441.56,
+  "z": 32.0
+ },
+ {
+  "name": "Wash House",
+  "x": -2052.26,
+  "y": 3802.32,
+  "z": 25.8
+ },
+ {
+  "name": "3rd Eye Psychic",
+  "x": -5609.02,
+  "y": 6784.58,
+  "z": 15.9
+ },
+ {
+  "name": "Abandoned Cabin",
+  "x": -3568.91,
+  "y": -4086.47,
+  "z": 2.87
+ },
+ {
+  "name": "Abandoned Research Facility",
+  "x": -3956.6,
+  "y": -4101.0,
+  "z": 3.5
+ },
+ {
+  "name": "Acai Dreams",
+  "x": 1968.68,
+  "y": -293.68,
+  "z": 132.94
+ },
+ {
+  "name": "Acpc",
+  "x": 1763.23,
+  "y": 905.69,
+  "z": 4.0
+ },
+ {
+  "name": "Aichi",
+  "x": 1470.88,
+  "y": 2609.42,
+  "z": 4.59
+ },
+ {
+  "name": "Ajax",
+  "x": 1407.91,
+  "y": 1776.23,
+  "z": 7.4
+ },
+ {
+  "name": "Alderneyjoes #1",
+  "x": -422.49,
+  "y": 867.79,
+  "z": 5.15
+ },
+ {
+  "name": "Alderneyjoes #2",
+  "x": -298.63,
+  "y": 162.89,
+  "z": 9.22
+ },
+ {
+  "name": "Alderneyjoes #3",
+  "x": -205.56,
+  "y": 4015.32,
+  "z": 6.8
+ },
+ {
+  "name": "Ambrosia Grain Supply",
+  "x": -3694.72,
+  "y": 4257.64,
+  "z": 48.2
+ },
+ {
+  "name": "Ambrosia Raceway",
+  "x": -2978.87,
+  "y": 4638.67,
+  "z": 25.71
+ },
+ {
+  "name": "Anderson Murphy",
+  "x": -1915.89,
+  "y": -3423.88,
+  "z": 3.5
+ },
+ {
+  "name": "Anglers Retreat",
+  "x": -1957.93,
+  "y": 7046.17,
+  "z": 45.34
+ },
+ {
+  "name": "Ap07 Str 1 Gfa",
+  "x": -2520.52,
+  "y": -516.42,
+  "z": 5.48
+ },
+ {
+  "name": "Ap11 Lok 1 Gfa",
+  "x": -2148.71,
+  "y": -993.17,
+  "z": 5.65
+ },
+ {
+  "name": "Ap11 Lok 2 Gfa",
+  "x": -2132.9,
+  "y": -1178.24,
+  "z": 5.0
+ },
+ {
+  "name": "Atlantide",
+  "x": -7880.61,
+  "y": 4633.23,
+  "z": 13.44
+ },
+ {
+  "name": "Au Courant",
+  "x": -1203.8,
+  "y": -1749.9,
+  "z": 4.1
+ },
+ {
+  "name": "Augies",
+  "x": -1051.0,
+  "y": 756.21,
+  "z": 4.9
+ },
+ {
+  "name": "Aural Expert",
+  "x": 1576.81,
+  "y": 512.48,
+  "z": 3.6
+ },
+ {
+  "name": "Avery Allen Co",
+  "x": -4353.6,
+  "y": 5629.57,
+  "z": 109.75
+ },
+ {
+  "name": "Backyard Wrestling",
+  "x": -2827.82,
+  "y": -3349.45,
+  "z": 5.5
+ },
+ {
+  "name": "Bakunawa",
+  "x": -7623.63,
+  "y": 4557.81,
+  "z": 13.57
+ },
+ {
+  "name": "Basica Living",
+  "x": 1799.67,
+  "y": 73.38,
+  "z": 4.79
+ },
+ {
+  "name": "Bayou",
+  "x": -1195.23,
+  "y": -1715.05,
+  "z": 4.61
+ },
+ {
+  "name": "Beach Please",
+  "x": 1570.1,
+  "y": 1310.1,
+  "z": 3.2
+ },
+ {
+  "name": "Benson Vacation Rentals",
+  "x": -5702.04,
+  "y": 6787.61,
+  "z": 7.89
+ },
+ {
+  "name": "Bestpriced Electrical",
+  "x": -938.26,
+  "y": 1647.01,
+  "z": 5.3
+ },
+ {
+  "name": "Bimyou",
+  "x": -773.57,
+  "y": -569.5,
+  "z": 5.24
+ },
+ {
+  "name": "Blackeagle",
+  "x": -2569.05,
+  "y": 1375.35,
+  "z": 8.7
+ },
+ {
+  "name": "Blanc Giroux",
+  "x": -287.53,
+  "y": 2235.0,
+  "z": 4.27
+ },
+ {
+  "name": "Bluehamlet",
+  "x": 1677.55,
+  "y": 1121.78,
+  "z": 6.0
+ },
+ {
+  "name": "Bluepearl",
+  "x": -4163.98,
+  "y": -4376.82,
+  "z": 2.54
+ },
+ {
+  "name": "Boone Speedway",
+  "x": -3165.05,
+  "y": -3465.43,
+  "z": 8.61
+ },
+ {
+  "name": "Borough",
+  "x": -861.0,
+  "y": -1535.81,
+  "z": 8.6
+ },
+ {
+  "name": "Bridge Control #1",
+  "x": -1405.37,
+  "y": 95.9,
+  "z": 11.5
+ },
+ {
+  "name": "Bridge Control #10",
+  "x": 227.25,
+  "y": -1516.61,
+  "z": 11.1
+ },
+ {
+  "name": "Bridge Control #11",
+  "x": 220.28,
+  "y": -2033.76,
+  "z": 13.6
+ },
+ {
+  "name": "Bridge Control #12",
+  "x": 581.79,
+  "y": 1985.76,
+  "z": 14.3
+ },
+ {
+  "name": "Bridge Control #13",
+  "x": 1175.02,
+  "y": 76.58,
+  "z": 20.23
+ },
+ {
+  "name": "Bridge Control #14",
+  "x": -432.11,
+  "y": 2371.83,
+  "z": 15.04
+ },
+ {
+  "name": "Bridge Control #15",
+  "x": -1448.38,
+  "y": 512.7,
+  "z": 6.4
+ },
+ {
+  "name": "Bridge Control #16",
+  "x": -715.19,
+  "y": -1694.59,
+  "z": 11.8
+ },
+ {
+  "name": "Bridge Control #17",
+  "x": -6488.48,
+  "y": 5337.39,
+  "z": 21.8
+ },
+ {
+  "name": "Bridge Control #18",
+  "x": 889.6,
+  "y": 3273.0,
+  "z": 9.8
+ },
+ {
+  "name": "Bridge Control #19",
+  "x": 329.88,
+  "y": 2974.63,
+  "z": 23.43
+ },
+ {
+  "name": "Bridge Control #2",
+  "x": -2501.65,
+  "y": 915.02,
+  "z": 12.2
+ },
+ {
+  "name": "Bridge Control #20",
+  "x": -1698.5,
+  "y": 678.5,
+  "z": 5.4
+ },
+ {
+  "name": "Bridge Control #21",
+  "x": -2139.73,
+  "y": 1012.1,
+  "z": 5.6
+ },
+ {
+  "name": "Bridge Control #22",
+  "x": -2658.34,
+  "y": 753.18,
+  "z": 8.84
+ },
+ {
+  "name": "Bridge Control #23",
+  "x": -6826.78,
+  "y": 700.38,
+  "z": 12.04
+ },
+ {
+  "name": "Bridge Control #24",
+  "x": -2161.2,
+  "y": -3519.05,
+  "z": 9.0
+ },
+ {
+  "name": "Bridge Control #25",
+  "x": -700.09,
+  "y": 2211.08,
+  "z": 10.5
+ },
+ {
+  "name": "Bridge Control #26",
+  "x": 323.74,
+  "y": 4067.13,
+  "z": 8.4
+ },
+ {
+  "name": "Bridge Control #27",
+  "x": 244.54,
+  "y": 4246.43,
+  "z": 8.6
+ },
+ {
+  "name": "Bridge Control #28",
+  "x": 40.71,
+  "y": 5087.51,
+  "z": 12.0
+ },
+ {
+  "name": "Bridge Control #29",
+  "x": -7139.0,
+  "y": 4347.9,
+  "z": 15.4
+ },
+ {
+  "name": "Bridge Control #3",
+  "x": -56.68,
+  "y": 2395.64,
+  "z": 11.6
+ },
+ {
+  "name": "Bridge Control #30",
+  "x": -931.4,
+  "y": 2136.2,
+  "z": 5.9
+ },
+ {
+  "name": "Bridge Control #31",
+  "x": -1952.1,
+  "y": 1124.9,
+  "z": 6.0
+ },
+ {
+  "name": "Bridge Control #32",
+  "x": -2126.9,
+  "y": -2304.1,
+  "z": 6.94
+ },
+ {
+  "name": "Bridge Control #33",
+  "x": -2359.0,
+  "y": 1041.85,
+  "z": 6.0
+ },
+ {
+  "name": "Bridge Control #34",
+  "x": 1221.72,
+  "y": 1444.58,
+  "z": 7.64
+ },
+ {
+  "name": "Bridge Control #35",
+  "x": -109.6,
+  "y": 1066.0,
+  "z": 9.2
+ },
+ {
+  "name": "Bridge Control #36",
+  "x": -788.34,
+  "y": -746.58,
+  "z": 9.1
+ },
+ {
+  "name": "Bridge Control #37",
+  "x": -528.57,
+  "y": -699.45,
+  "z": 10.65
+ },
+ {
+  "name": "Bridge Control #38",
+  "x": -1211.53,
+  "y": -262.01,
+  "z": 14.9
+ },
+ {
+  "name": "Bridge Control #4",
+  "x": -412.07,
+  "y": -2868.82,
+  "z": 10.7
+ },
+ {
+  "name": "Bridge Control #5",
+  "x": -1459.34,
+  "y": -4543.7,
+  "z": 10.7
+ },
+ {
+  "name": "Bridge Control #6",
+  "x": -1230.36,
+  "y": 1608.27,
+  "z": 8.55
+ },
+ {
+  "name": "Bridge Control #7",
+  "x": -918.12,
+  "y": 1768.44,
+  "z": 10.94
+ },
+ {
+  "name": "Bridge Control #8",
+  "x": -5055.5,
+  "y": -2963.8,
+  "z": 7.6
+ },
+ {
+  "name": "Bridge Control #9",
+  "x": -5075.83,
+  "y": -3457.86,
+  "z": 6.1
+ },
+ {
+  "name": "Brokenoak Ranch",
+  "x": -1700.0,
+  "y": 5923.49,
+  "z": 52.29
+ },
+ {
+  "name": "Calique",
+  "x": 1902.96,
+  "y": 811.09,
+  "z": 4.1
+ },
+ {
+  "name": "Callus #1",
+  "x": -234.36,
+  "y": 4036.79,
+  "z": 6.8
+ },
+ {
+  "name": "Callus #2",
+  "x": -212.8,
+  "y": 2240.12,
+  "z": 3.3
+ },
+ {
+  "name": "Callus #3",
+  "x": 1764.46,
+  "y": 635.2,
+  "z": 9.05
+ },
+ {
+  "name": "Callus #4",
+  "x": -6937.7,
+  "y": 326.7,
+  "z": 12.1
+ },
+ {
+  "name": "Callus #5",
+  "x": 1438.03,
+  "y": 1292.49,
+  "z": 3.3
+ },
+ {
+  "name": "Calypso Yacht",
+  "x": 1286.7,
+  "y": -24.8,
+  "z": 2.4
+ },
+ {
+  "name": "Calypsoave",
+  "x": -1041.9,
+  "y": 1591.87,
+  "z": 4.7
+ },
+ {
+  "name": "Car Showroom",
+  "x": -1719.9,
+  "y": 240.3,
+  "z": -78.0
+ },
+ {
+  "name": "Caribbean Cuisine",
+  "x": -1376.29,
+  "y": 439.38,
+  "z": 2.4
+ },
+ {
+  "name": "Carlaspantry",
+  "x": -4871.7,
+  "y": -3430.6,
+  "z": 7.2
+ },
+ {
+  "name": "Carter Mining Co",
+  "x": -3875.36,
+  "y": 8589.93,
+  "z": 6.2
+ },
+ {
+  "name": "Cba Independent",
+  "x": -855.89,
+  "y": -93.62,
+  "z": 4.71
+ },
+ {
+  "name": "Chaceys #1",
+  "x": -2318.54,
+  "y": 170.9,
+  "z": 3.6
+ },
+ {
+  "name": "Chaceys #2",
+  "x": -1768.4,
+  "y": -2494.6,
+  "z": 5.1
+ },
+ {
+  "name": "Chido #1",
+  "x": 1647.89,
+  "y": 1339.43,
+  "z": 3.2
+ },
+ {
+  "name": "Chido #2",
+  "x": -255.5,
+  "y": 1784.62,
+  "z": 3.5
+ },
+ {
+  "name": "Coastalscooters",
+  "x": -3092.94,
+  "y": -6608.05,
+  "z": 3.5
+ },
+ {
+  "name": "Condatis",
+  "x": 1610.46,
+  "y": -166.91,
+  "z": 4.9
+ },
+ {
+  "name": "Covgari",
+  "x": -306.76,
+  "y": 2307.91,
+  "z": 5.01
+ },
+ {
+  "name": "Creeking Pine",
+  "x": -1983.44,
+  "y": 6990.88,
+  "z": 57.61
+ },
+ {
+  "name": "Crossmyheart",
+  "x": -747.91,
+  "y": 939.2,
+  "z": 3.0
+ },
+ {
+  "name": "Dam #1",
+  "x": -3404.81,
+  "y": 5108.52,
+  "z": 25.99
+ },
+ {
+  "name": "Dankworth Sons",
+  "x": -755.75,
+  "y": -1097.09,
+  "z": 5.07
+ },
+ {
+  "name": "Delgadoandsons",
+  "x": -1828.3,
+  "y": 373.35,
+  "z": 3.5
+ },
+ {
+  "name": "Diablo Roofing",
+  "x": -1389.18,
+  "y": -384.15,
+  "z": 3.6
+ },
+ {
+  "name": "Dn19 Lok 1 Gf",
+  "x": -865.5,
+  "y": -114.18,
+  "z": 3.51
+ },
+ {
+  "name": "Dn20 Lok 1 Gf",
+  "x": -717.68,
+  "y": -135.17,
+  "z": 3.19
+ },
+ {
+  "name": "Dn32 Lok 1 Gf",
+  "x": -986.62,
+  "y": -652.91,
+  "z": 3.53
+ },
+ {
+  "name": "Doigt Dor",
+  "x": 1969.84,
+  "y": 1121.94,
+  "z": 7.2
+ },
+ {
+  "name": "Drfroogal",
+  "x": -380.68,
+  "y": 1807.99,
+  "z": 3.3
+ },
+ {
+  "name": "Dripdrops",
+  "x": -1015.15,
+  "y": 1491.41,
+  "z": 5.74
+ },
+ {
+  "name": "Ds20 Lok 1 Gfa",
+  "x": -1138.51,
+  "y": -1556.04,
+  "z": 4.3
+ },
+ {
+  "name": "Ds20 Lok 2 Gfa",
+  "x": -1187.34,
+  "y": -1644.93,
+  "z": 4.1
+ },
+ {
+  "name": "Dutchcourage",
+  "x": -652.19,
+  "y": 1213.87,
+  "z": 3.1
+ },
+ {
+  "name": "Effluvia",
+  "x": 1470.9,
+  "y": 1351.8,
+  "z": 43.3
+ },
+ {
+  "name": "El Lado Soleado",
+  "x": -1128.35,
+  "y": 236.81,
+  "z": 6.94
+ },
+ {
+  "name": "Electric Blvd",
+  "x": -376.37,
+  "y": 1560.12,
+  "z": 5.45
+ },
+ {
+  "name": "Electric Fang",
+  "x": -385.29,
+  "y": 1841.59,
+  "z": 5.16
+ },
+ {
+  "name": "Elmrow Treatmentcenter",
+  "x": -351.36,
+  "y": -2648.2,
+  "z": 3.8
+ },
+ {
+  "name": "Emerald",
+  "x": 1731.94,
+  "y": 1059.04,
+  "z": 5.0
+ },
+ {
+  "name": "Emerald Sweets",
+  "x": -4036.33,
+  "y": 2661.54,
+  "z": 9.6
+ },
+ {
+  "name": "Endzone #1",
+  "x": 1577.75,
+  "y": 217.94,
+  "z": 17.37
+ },
+ {
+  "name": "Endzone #2",
+  "x": -167.51,
+  "y": -99.74,
+  "z": 4.57
+ },
+ {
+  "name": "Endzone #3",
+  "x": 1879.5,
+  "y": 1369.7,
+  "z": 4.3
+ },
+ {
+  "name": "Endzone #4",
+  "x": 1729.59,
+  "y": 430.71,
+  "z": 3.5
+ },
+ {
+  "name": "Eris",
+  "x": -183.8,
+  "y": 405.6,
+  "z": 7.7
+ },
+ {
+  "name": "Evergreen Cabin",
+  "x": -1880.65,
+  "y": 7020.81,
+  "z": 54.84
+ },
+ {
+  "name": "Ferruccio Tucci #1",
+  "x": -180.81,
+  "y": 4047.36,
+  "z": 6.8
+ },
+ {
+  "name": "Ferruccio Tucci #2",
+  "x": -251.27,
+  "y": 2211.21,
+  "z": 3.43
+ },
+ {
+  "name": "Ferruccio Tucci #3",
+  "x": 1856.4,
+  "y": 689.04,
+  "z": 4.8
+ },
+ {
+  "name": "Ferruccio Tucci #4",
+  "x": 1585.13,
+  "y": 1311.28,
+  "z": 3.1
+ },
+ {
+  "name": "Ferruccio Tucci #5",
+  "x": -6934.8,
+  "y": 367.9,
+  "z": 10.4
+ },
+ {
+  "name": "Fitz Gerald",
+  "x": 1889.58,
+  "y": 1405.96,
+  "z": 6.0
+ },
+ {
+  "name": "Forest Fern Cabin",
+  "x": -1926.41,
+  "y": 6998.94,
+  "z": 57.12
+ },
+ {
+  "name": "Fresco",
+  "x": -339.75,
+  "y": 1730.82,
+  "z": 3.2
+ },
+ {
+  "name": "Gabriella",
+  "x": -6500.62,
+  "y": -4390.13,
+  "z": 34.47
+ },
+ {
+  "name": "Gabrielwexler",
+  "x": 1844.34,
+  "y": 599.93,
+  "z": 4.3
+ },
+ {
+  "name": "Gatorshack",
+  "x": -5554.57,
+  "y": -1445.72,
+  "z": 41.55
+ },
+ {
+  "name": "Gellhorn International Raceway Changing Rooms Refreshments",
+  "x": -6867.14,
+  "y": 2220.79,
+  "z": 18.7
+ },
+ {
+  "name": "Ginos Nitrogen Icecream",
+  "x": -989.8,
+  "y": -1019.0,
+  "z": 2.6
+ },
+ {
+  "name": "Goliath Global #1",
+  "x": -3758.7,
+  "y": -993.6,
+  "z": 4.0
+ },
+ {
+  "name": "Goliath Global #2",
+  "x": -4803.49,
+  "y": -307.97,
+  "z": 3.1
+ },
+ {
+  "name": "Goliath Global #3",
+  "x": -4273.4,
+  "y": -861.18,
+  "z": 6.77
+ },
+ {
+  "name": "Goliath Global #4",
+  "x": -4757.82,
+  "y": 2236.17,
+  "z": 15.96
+ },
+ {
+  "name": "Grainoftruth",
+  "x": 1344.9,
+  "y": 505.6,
+  "z": 4.4
+ },
+ {
+  "name": "Grimefighters Restoration",
+  "x": -1376.3,
+  "y": -1090.6,
+  "z": 3.7
+ },
+ {
+  "name": "Grubbies",
+  "x": 1743.2,
+  "y": -146.0,
+  "z": 4.3
+ },
+ {
+  "name": "Hazelwood Nursery",
+  "x": -2249.19,
+  "y": -2543.59,
+  "z": 4.2
+ },
+ {
+  "name": "Health Self Happiness",
+  "x": -1320.6,
+  "y": 2896.2,
+  "z": 11.4
+ },
+ {
+  "name": "Heath",
+  "x": -818.11,
+  "y": -442.13,
+  "z": 4.8
+ },
+ {
+  "name": "Herman Rosa Certified Plastic Surgery",
+  "x": 1499.9,
+  "y": 2148.27,
+  "z": 6.32
+ },
+ {
+  "name": "Hickstonhaul",
+  "x": -4273.3,
+  "y": -353.0,
+  "z": 12.3
+ },
+ {
+  "name": "Homeslice #1",
+  "x": 1416.22,
+  "y": 1258.18,
+  "z": 3.2
+ },
+ {
+  "name": "Homeslice #2",
+  "x": 1732.33,
+  "y": 1048.54,
+  "z": 5.0
+ },
+ {
+  "name": "Hortigro Hydroponics",
+  "x": -3080.43,
+  "y": 2451.42,
+  "z": 15.7
+ },
+ {
+  "name": "Immaginazione",
+  "x": -372.96,
+  "y": 2143.46,
+  "z": 3.3
+ },
+ {
+  "name": "Int Brm 3",
+  "x": -7751.34,
+  "y": 4896.2,
+  "z": 7.78
+ },
+ {
+  "name": "Int Grg 13 Gfa",
+  "x": 261.9,
+  "y": 3902.4,
+  "z": 3.9
+ },
+ {
+  "name": "Int Grg 2",
+  "x": -4546.64,
+  "y": 7518.78,
+  "z": 4.1
+ },
+ {
+  "name": "Int Lok 1",
+  "x": -916.37,
+  "y": 877.47,
+  "z": 5.64
+ },
+ {
+  "name": "Int Lok 3 #1",
+  "x": -6633.94,
+  "y": 3663.08,
+  "z": 5.73
+ },
+ {
+  "name": "Int Lok 3 #2",
+  "x": -3987.83,
+  "y": -3006.46,
+  "z": 5.0
+ },
+ {
+  "name": "Int Lok 3 #3",
+  "x": 1825.74,
+  "y": 1019.59,
+  "z": 4.0
+ },
+ {
+  "name": "Int Lok 3 #4",
+  "x": -978.23,
+  "y": 1382.61,
+  "z": 5.61
+ },
+ {
+  "name": "Int Lok 3 #5",
+  "x": -1709.15,
+  "y": 2633.72,
+  "z": 14.0
+ },
+ {
+  "name": "Int Lok 3 #6",
+  "x": -6835.76,
+  "y": 16.7,
+  "z": 10.11
+ },
+ {
+  "name": "Int Lok 5",
+  "x": -670.44,
+  "y": 1385.73,
+  "z": 3.28
+ },
+ {
+  "name": "Int Pns 1 #1",
+  "x": -444.0,
+  "y": 1744.5,
+  "z": 3.1
+ },
+ {
+  "name": "Int Pns 1 #2",
+  "x": -4204.3,
+  "y": -262.5,
+  "z": 12.1
+ },
+ {
+  "name": "Int Pns 1 #3",
+  "x": -2698.0,
+  "y": 4015.0,
+  "z": 30.0
+ },
+ {
+  "name": "Int Pns 1 #4",
+  "x": -4979.9,
+  "y": -3442.9,
+  "z": 3.0
+ },
+ {
+  "name": "Int Pns 1 #5",
+  "x": -2484.97,
+  "y": -6041.51,
+  "z": 5.06
+ },
+ {
+  "name": "Int Pns 1 #6",
+  "x": 312.31,
+  "y": 3756.74,
+  "z": 2.77
+ },
+ {
+  "name": "Int Pns 1 #7",
+  "x": -1572.12,
+  "y": -1631.77,
+  "z": 4.39
+ },
+ {
+  "name": "Int Pns 2 #1",
+  "x": 141.94,
+  "y": 293.3,
+  "z": 3.57
+ },
+ {
+  "name": "Int Pns 2 #10",
+  "x": -1828.15,
+  "y": 358.32,
+  "z": 3.5
+ },
+ {
+  "name": "Int Pns 2 #11",
+  "x": -1134.52,
+  "y": 1209.14,
+  "z": 5.59
+ },
+ {
+  "name": "Int Pns 2 #12",
+  "x": -6582.12,
+  "y": 3905.45,
+  "z": 7.7
+ },
+ {
+  "name": "Int Pns 2 #13",
+  "x": -2962.41,
+  "y": -3442.11,
+  "z": 9.39
+ },
+ {
+  "name": "Int Pns 2 #2",
+  "x": -6301.03,
+  "y": -664.48,
+  "z": 8.42
+ },
+ {
+  "name": "Int Pns 2 #3",
+  "x": -5747.0,
+  "y": 6637.0,
+  "z": 15.0
+ },
+ {
+  "name": "Int Pns 2 #4",
+  "x": -632.0,
+  "y": -253.0,
+  "z": 15.0
+ },
+ {
+  "name": "Int Pns 2 #5",
+  "x": 1478.0,
+  "y": 2146.0,
+  "z": 15.0
+ },
+ {
+  "name": "Int Pns 2 #6",
+  "x": -1086.6,
+  "y": 6522.8,
+  "z": 28.9
+ },
+ {
+  "name": "Int Pns 2 #7",
+  "x": -6432.0,
+  "y": -6282.0,
+  "z": 2.7
+ },
+ {
+  "name": "Int Pns 2 #8",
+  "x": -6443.2,
+  "y": 3284.9,
+  "z": 4.5
+ },
+ {
+  "name": "Int Pns 2 #9",
+  "x": 1826.1,
+  "y": 917.1,
+  "z": 4.1
+ },
+ {
+  "name": "Int Trl 1 #1",
+  "x": -3837.4,
+  "y": -4953.69,
+  "z": 2.9
+ },
+ {
+  "name": "Int Trl 1 #2",
+  "x": -4757.46,
+  "y": 2466.66,
+  "z": 17.96
+ },
+ {
+  "name": "Int Trl 1 #3",
+  "x": -1424.4,
+  "y": 7149.8,
+  "z": 32.8
+ },
+ {
+  "name": "Int Trl 1 #4",
+  "x": -2206.66,
+  "y": 7970.76,
+  "z": 5.02
+ },
+ {
+  "name": "Int Trl 2 Gfa #1",
+  "x": -2685.4,
+  "y": 415.6,
+  "z": 3.9
+ },
+ {
+  "name": "Int Trl 2 Gfa #10",
+  "x": -3190.7,
+  "y": 3883.9,
+  "z": 25.5
+ },
+ {
+  "name": "Int Trl 2 Gfa #11",
+  "x": -1507.95,
+  "y": -648.1,
+  "z": 3.46
+ },
+ {
+  "name": "Int Trl 2 Gfa #12",
+  "x": -685.76,
+  "y": 1614.41,
+  "z": 4.68
+ },
+ {
+  "name": "Int Trl 2 Gfa #13",
+  "x": -3267.88,
+  "y": 7995.82,
+  "z": 30.55
+ },
+ {
+  "name": "Int Trl 2 Gfa #14",
+  "x": -917.07,
+  "y": 4020.7,
+  "z": 29.3
+ },
+ {
+  "name": "Int Trl 2 Gfa #2",
+  "x": -2618.4,
+  "y": 660.5,
+  "z": 3.7
+ },
+ {
+  "name": "Int Trl 2 Gfa #3",
+  "x": -6402.0,
+  "y": 2741.7,
+  "z": 10.7
+ },
+ {
+  "name": "Int Trl 2 Gfa #4",
+  "x": -6383.7,
+  "y": 3256.7,
+  "z": 5.6
+ },
+ {
+  "name": "Int Trl 2 Gfa #5",
+  "x": -6468.8,
+  "y": 3691.4,
+  "z": 9.0
+ },
+ {
+  "name": "Int Trl 2 Gfa #6",
+  "x": -6378.2,
+  "y": 4200.72,
+  "z": 14.56
+ },
+ {
+  "name": "Int Trl 2 Gfa #7",
+  "x": -6422.7,
+  "y": 4389.3,
+  "z": 10.6
+ },
+ {
+  "name": "Int Trl 2 Gfa #8",
+  "x": -6800.6,
+  "y": 3949.9,
+  "z": 3.9
+ },
+ {
+  "name": "Int Trl 2 Gfa #9",
+  "x": -6768.5,
+  "y": 3779.7,
+  "z": 3.9
+ },
+ {
+  "name": "Int Trl 3 Gfa #1",
+  "x": -2646.7,
+  "y": 458.5,
+  "z": 3.7
+ },
+ {
+  "name": "Int Trl 3 Gfa #2",
+  "x": -668.6,
+  "y": 1553.0,
+  "z": 3.5
+ },
+ {
+  "name": "Int Trl 3 Gfa #3",
+  "x": -6497.1,
+  "y": 3781.7,
+  "z": 12.0
+ },
+ {
+  "name": "Int Trl 3 Gfa #4",
+  "x": -6945.3,
+  "y": 3685.6,
+  "z": 4.0
+ },
+ {
+  "name": "Int Trl 3 Gfa #5",
+  "x": -3056.6,
+  "y": 4182.5,
+  "z": 25.0
+ },
+ {
+  "name": "Int Trl 3 Gfa #6",
+  "x": -3158.0,
+  "y": 4047.6,
+  "z": 26.8
+ },
+ {
+  "name": "Int Trl 5 #1",
+  "x": -1487.9,
+  "y": -641.3,
+  "z": 4.1
+ },
+ {
+  "name": "Int Trl 5 #10",
+  "x": -5128.33,
+  "y": -3080.09,
+  "z": 4.73
+ },
+ {
+  "name": "Int Trl 5 #11",
+  "x": -6761.84,
+  "y": 3802.33,
+  "z": 4.62
+ },
+ {
+  "name": "Int Trl 5 #12",
+  "x": -3106.44,
+  "y": 3885.81,
+  "z": 24.54
+ },
+ {
+  "name": "Int Trl 5 #13",
+  "x": -2658.67,
+  "y": 643.78,
+  "z": 4.51
+ },
+ {
+  "name": "Int Trl 5 #14",
+  "x": -5624.68,
+  "y": 6298.33,
+  "z": 88.77
+ },
+ {
+  "name": "Int Trl 5 #15",
+  "x": -2738.47,
+  "y": -1740.8,
+  "z": 4.4
+ },
+ {
+  "name": "Int Trl 5 #2",
+  "x": -2208.7,
+  "y": -5221.8,
+  "z": 4.2
+ },
+ {
+  "name": "Int Trl 5 #3",
+  "x": -2349.77,
+  "y": -5572.38,
+  "z": 5.23
+ },
+ {
+  "name": "Int Trl 5 #4",
+  "x": -2883.19,
+  "y": -6527.82,
+  "z": 7.56
+ },
+ {
+  "name": "Int Trl 5 #5",
+  "x": -7613.8,
+  "y": 3026.6,
+  "z": 2.9
+ },
+ {
+  "name": "Int Trl 5 #6",
+  "x": -733.57,
+  "y": 1574.51,
+  "z": 4.71
+ },
+ {
+  "name": "Int Trl 5 #7",
+  "x": -6500.13,
+  "y": 3869.46,
+  "z": 11.2
+ },
+ {
+  "name": "Int Trl 5 #8",
+  "x": -3209.29,
+  "y": 4156.31,
+  "z": 29.83
+ },
+ {
+  "name": "Int Trl 5 #9",
+  "x": -2723.36,
+  "y": 485.31,
+  "z": 4.68
+ },
+ {
+  "name": "Int Trl 6",
+  "x": -6429.8,
+  "y": 2723.6,
+  "z": 9.9
+ },
+ {
+  "name": "Int Utl 1 Gfa #1",
+  "x": -6418.97,
+  "y": 3750.81,
+  "z": 13.04
+ },
+ {
+  "name": "Int Utl 1 Gfa #2",
+  "x": -6326.4,
+  "y": 4496.9,
+  "z": 11.2
+ },
+ {
+  "name": "Int Utl 1 Gfa #3",
+  "x": -6781.0,
+  "y": 3865.1,
+  "z": 3.2
+ },
+ {
+  "name": "Int Utl 2 #1",
+  "x": -5273.86,
+  "y": 1740.3,
+  "z": 26.93
+ },
+ {
+  "name": "Int Utl 2 #2",
+  "x": -6233.28,
+  "y": -6804.25,
+  "z": 3.1
+ },
+ {
+  "name": "Int Utl 2 #3",
+  "x": -5300.5,
+  "y": -1134.0,
+  "z": 39.0
+ },
+ {
+  "name": "Int Utl 2 #4",
+  "x": -2973.12,
+  "y": -3060.17,
+  "z": 12.9
+ },
+ {
+  "name": "International Online Unlimited",
+  "x": -966.2,
+  "y": -1370.9,
+  "z": 3.5
+ },
+ {
+  "name": "Ironandoak",
+  "x": -266.27,
+  "y": 1846.61,
+  "z": 3.7
+ },
+ {
+  "name": "Jackofhearts",
+  "x": -676.6,
+  "y": 1231.9,
+  "z": 2.8
+ },
+ {
+  "name": "Jdm International",
+  "x": -4590.3,
+  "y": 3439.8,
+  "z": 31.2
+ },
+ {
+  "name": "Jet Set Lifestyle Photography",
+  "x": -1669.23,
+  "y": 246.4,
+  "z": 3.5
+ },
+ {
+  "name": "Jetsam Arielle",
+  "x": 559.32,
+  "y": -850.0,
+  "z": 16.17
+ },
+ {
+  "name": "Jetsam Iskra",
+  "x": -7385.2,
+  "y": -6196.85,
+  "z": 10.07
+ },
+ {
+  "name": "Kamar Devon Community Center",
+  "x": -1668.26,
+  "y": -1950.5,
+  "z": 5.1
+ },
+ {
+  "name": "Keylento Kahuna",
+  "x": -2177.66,
+  "y": -5768.46,
+  "z": 5.0
+ },
+ {
+  "name": "Keylinepainters",
+  "x": -2245.2,
+  "y": -5640.1,
+  "z": 4.4
+ },
+ {
+  "name": "Ky44 Trl 1",
+  "x": -2681.61,
+  "y": -6048.51,
+  "z": 3.5
+ },
+ {
+  "name": "La Perle Coin Laundry",
+  "x": -1159.1,
+  "y": 1189.7,
+  "z": 5.0
+ },
+ {
+  "name": "La Villette",
+  "x": 1909.72,
+  "y": 1933.98,
+  "z": 4.3
+ },
+ {
+  "name": "Lagoon",
+  "x": 1889.49,
+  "y": 1054.24,
+  "z": 4.8
+ },
+ {
+  "name": "Lake View Cabin",
+  "x": -2019.21,
+  "y": 7045.94,
+  "z": 41.8
+ },
+ {
+  "name": "Larrys Lagoon",
+  "x": 1844.77,
+  "y": 1311.53,
+  "z": 4.2
+ },
+ {
+  "name": "Lavacasabrosa",
+  "x": -1211.96,
+  "y": 25.85,
+  "z": 1.7
+ },
+ {
+  "name": "Lazaretto Cruise Ship",
+  "x": 340.5,
+  "y": -289.5,
+  "z": 37.9
+ },
+ {
+  "name": "Leonida Department Of Corrections",
+  "x": -2775.38,
+  "y": -2902.23,
+  "z": 13.06
+ },
+ {
+  "name": "Leonida Highway Patrol",
+  "x": -2529.1,
+  "y": 7934.0,
+  "z": 25.1
+ },
+ {
+  "name": "Leroys",
+  "x": -3170.63,
+  "y": -6654.38,
+  "z": 3.5
+ },
+ {
+  "name": "Lockup #1",
+  "x": 1766.01,
+  "y": 430.23,
+  "z": 3.5
+ },
+ {
+  "name": "Lockup #2",
+  "x": -985.61,
+  "y": 1343.61,
+  "z": 4.8
+ },
+ {
+  "name": "Lockup #3",
+  "x": -1323.07,
+  "y": -902.13,
+  "z": 3.6
+ },
+ {
+  "name": "Losbollos #1",
+  "x": -1217.66,
+  "y": -1809.81,
+  "z": 4.1
+ },
+ {
+  "name": "Losbollos #2",
+  "x": -1161.5,
+  "y": -1193.77,
+  "z": 4.76
+ },
+ {
+  "name": "Lucretia Lawgroup",
+  "x": -549.43,
+  "y": 185.71,
+  "z": 4.07
+ },
+ {
+  "name": "Maison Estaque",
+  "x": 1640.58,
+  "y": 2382.07,
+  "z": 3.7
+ },
+ {
+  "name": "Mammacitas #1",
+  "x": -937.3,
+  "y": -988.6,
+  "z": 2.6
+ },
+ {
+  "name": "Mammacitas #2",
+  "x": 1683.58,
+  "y": 1343.67,
+  "z": 3.3
+ },
+ {
+  "name": "Mammacitas #3",
+  "x": -531.07,
+  "y": -447.91,
+  "z": 5.65
+ },
+ {
+  "name": "Mammacitas #4",
+  "x": -723.51,
+  "y": -206.1,
+  "z": 3.2
+ },
+ {
+  "name": "Manatee Basin",
+  "x": -1290.06,
+  "y": 1308.37,
+  "z": 5.33
+ },
+ {
+  "name": "Marbles #1",
+  "x": -2006.8,
+  "y": -5333.8,
+  "z": 8.0
+ },
+ {
+  "name": "Marbles #2",
+  "x": -3096.8,
+  "y": 4308.0,
+  "z": 25.0
+ },
+ {
+  "name": "Marbles #3",
+  "x": -1283.8,
+  "y": -819.0,
+  "z": 3.7
+ },
+ {
+  "name": "Maroon Key Air Force Station",
+  "x": -4473.02,
+  "y": -6927.6,
+  "z": 3.9
+ },
+ {
+  "name": "Marshals",
+  "x": 1957.95,
+  "y": 1340.64,
+  "z": 4.4
+ },
+ {
+  "name": "Maven",
+  "x": -512.53,
+  "y": 530.43,
+  "z": 175.74
+ },
+ {
+  "name": "Megamundo",
+  "x": -475.66,
+  "y": -312.9,
+  "z": 4.1
+ },
+ {
+  "name": "Mid #1",
+  "x": 1630.53,
+  "y": 225.47,
+  "z": 16.9
+ },
+ {
+  "name": "Mid #2",
+  "x": -154.16,
+  "y": 4027.46,
+  "z": 6.8
+ },
+ {
+  "name": "Mid #3",
+  "x": 1781.0,
+  "y": 1350.58,
+  "z": 4.1
+ },
+ {
+  "name": "Mile Zero Air Station #1",
+  "x": -6976.9,
+  "y": -6599.2,
+  "z": 3.9
+ },
+ {
+  "name": "Mile Zero Air Station #2",
+  "x": -7357.35,
+  "y": -6384.14,
+  "z": 3.6
+ },
+ {
+  "name": "Mile Zero Air Station #3",
+  "x": -7142.96,
+  "y": -7174.41,
+  "z": 4.67
+ },
+ {
+  "name": "Mile Zero Air Station #4",
+  "x": -7160.4,
+  "y": -6921.73,
+  "z": 4.1
+ },
+ {
+  "name": "Mula De Los Mares",
+  "x": 1122.3,
+  "y": -808.6,
+  "z": 33.8
+ },
+ {
+  "name": "Nationalcoastguard #1",
+  "x": 1088.69,
+  "y": -49.81,
+  "z": 12.04
+ },
+ {
+  "name": "Navio De Lixo",
+  "x": 1474.4,
+  "y": -538.8,
+  "z": 34.2
+ },
+ {
+  "name": "Nine1nine",
+  "x": -669.54,
+  "y": 472.7,
+  "z": 4.91
+ },
+ {
+  "name": "Nm18 Lok 1",
+  "x": -840.35,
+  "y": 1129.84,
+  "z": 3.82
+ },
+ {
+  "name": "Nm18 Lok 2",
+  "x": -844.07,
+  "y": 1121.17,
+  "z": 3.54
+ },
+ {
+  "name": "Nm19 Lok 1 Gf",
+  "x": -663.23,
+  "y": 1168.74,
+  "z": 10.66
+ },
+ {
+  "name": "Nola #1",
+  "x": -1306.29,
+  "y": -1633.54,
+  "z": 8.61
+ },
+ {
+  "name": "Nola #2",
+  "x": -6892.03,
+  "y": 272.97,
+  "z": 14.4
+ },
+ {
+  "name": "Nola #3",
+  "x": 1753.28,
+  "y": -144.13,
+  "z": 4.1
+ },
+ {
+  "name": "Nola #4",
+  "x": 1666.94,
+  "y": 1321.59,
+  "z": 3.2
+ },
+ {
+  "name": "Nola #5",
+  "x": -245.11,
+  "y": 2178.63,
+  "z": 3.56
+ },
+ {
+  "name": "Ocean Beach Sixth Harper",
+  "x": 1564.53,
+  "y": 216.9,
+  "z": 3.1
+ },
+ {
+  "name": "Oomph",
+  "x": 1899.02,
+  "y": 1621.63,
+  "z": 5.6
+ },
+ {
+  "name": "Otaria",
+  "x": 352.45,
+  "y": 1682.07,
+  "z": 3.02
+ },
+ {
+  "name": "Paradise Taxi",
+  "x": -2375.58,
+  "y": 493.2,
+  "z": 3.5
+ },
+ {
+  "name": "Peacock",
+  "x": -305.26,
+  "y": 171.12,
+  "z": 4.52
+ },
+ {
+  "name": "Penny Haus",
+  "x": -752.64,
+  "y": -1268.51,
+  "z": 3.1
+ },
+ {
+  "name": "Piker Financial Center",
+  "x": -484.51,
+  "y": -450.61,
+  "z": 4.41
+ },
+ {
+  "name": "Pithheads",
+  "x": -246.17,
+  "y": 1799.66,
+  "z": 3.3
+ },
+ {
+  "name": "Platypus Iv",
+  "x": -719.9,
+  "y": 6925.8,
+  "z": 34.3
+ },
+ {
+  "name": "Podreira",
+  "x": -7806.52,
+  "y": 4217.37,
+  "z": 10.09
+ },
+ {
+  "name": "Pronto Contemporaryart",
+  "x": -316.75,
+  "y": 1667.28,
+  "z": 3.0
+ },
+ {
+  "name": "Psychicfortuneteller",
+  "x": -2956.1,
+  "y": -6511.99,
+  "z": 4.6
+ },
+ {
+  "name": "Quickscope",
+  "x": -662.12,
+  "y": 215.88,
+  "z": 3.3
+ },
+ {
+  "name": "Ranger Station #1",
+  "x": -4746.73,
+  "y": 5979.14,
+  "z": 229.56
+ },
+ {
+  "name": "Ranger Station #2",
+  "x": -8004.16,
+  "y": -529.37,
+  "z": 3.69
+ },
+ {
+  "name": "Rewind Video",
+  "x": -1410.49,
+  "y": 841.25,
+  "z": 5.74
+ },
+ {
+  "name": "Rideandglide",
+  "x": -1807.64,
+  "y": 108.19,
+  "z": 3.5
+ },
+ {
+  "name": "Rococorich",
+  "x": 1763.97,
+  "y": 656.43,
+  "z": 4.3
+ },
+ {
+  "name": "Rushwood Logging Co #1",
+  "x": -1422.6,
+  "y": 7043.5,
+  "z": 32.3
+ },
+ {
+  "name": "Rushwood Logging Co #2",
+  "x": -961.44,
+  "y": 6549.29,
+  "z": 7.41
+ },
+ {
+  "name": "Rushwood Logging Co #3",
+  "x": -1423.9,
+  "y": 6809.3,
+  "z": 34.3
+ },
+ {
+  "name": "Sabercargo",
+  "x": -1561.6,
+  "y": 592.3,
+  "z": 4.4
+ },
+ {
+  "name": "Sahara",
+  "x": -804.3,
+  "y": -1138.51,
+  "z": 4.0
+ },
+ {
+  "name": "Saharaarena",
+  "x": -367.45,
+  "y": 467.03,
+  "z": 7.3
+ },
+ {
+  "name": "Samuels Carpentry",
+  "x": -959.97,
+  "y": 1126.47,
+  "z": 4.6
+ },
+ {
+  "name": "Sandsoftime",
+  "x": 295.83,
+  "y": 4474.78,
+  "z": 8.5
+ },
+ {
+  "name": "Sb03 Lok 1 Gfa",
+  "x": 1817.06,
+  "y": 1049.12,
+  "z": 4.2
+ },
+ {
+  "name": "Sb17 Whs 1 Gfa",
+  "x": 1800.02,
+  "y": 609.09,
+  "z": 3.49
+ },
+ {
+  "name": "Sb41 Lok 1 Gfa",
+  "x": 2026.86,
+  "y": -504.17,
+  "z": 3.2
+ },
+ {
+  "name": "Shady Grove Mall",
+  "x": -791.75,
+  "y": -253.3,
+  "z": 3.0
+ },
+ {
+  "name": "Shellardfarm",
+  "x": -5115.38,
+  "y": 480.5,
+  "z": 15.19
+ },
+ {
+  "name": "Shipshapes",
+  "x": -1035.54,
+  "y": 1601.34,
+  "z": 5.1
+ },
+ {
+  "name": "Shorefront #1",
+  "x": 1621.8,
+  "y": 231.17,
+  "z": 10.78
+ },
+ {
+  "name": "Shorefront #3",
+  "x": -1354.03,
+  "y": 802.61,
+  "z": 4.7
+ },
+ {
+  "name": "Shorefront #4",
+  "x": 1766.1,
+  "y": 1145.4,
+  "z": 4.1
+ },
+ {
+  "name": "Shorefront #6",
+  "x": -761.94,
+  "y": -228.81,
+  "z": 3.2
+ },
+ {
+  "name": "Sirenschest",
+  "x": -3177.78,
+  "y": -6659.3,
+  "z": 3.5
+ },
+ {
+  "name": "Skisurgeon",
+  "x": 782.42,
+  "y": -1799.98,
+  "z": 3.2
+ },
+ {
+  "name": "Slicecity",
+  "x": 1792.09,
+  "y": 737.0,
+  "z": 4.33
+ },
+ {
+  "name": "Slinger #1",
+  "x": -1294.7,
+  "y": -1640.4,
+  "z": 4.4
+ },
+ {
+  "name": "Slinger #2",
+  "x": -344.63,
+  "y": 2097.68,
+  "z": 4.77
+ },
+ {
+  "name": "Slinger #3",
+  "x": -1761.95,
+  "y": -2422.84,
+  "z": 11.42
+ },
+ {
+  "name": "Slinger #4",
+  "x": 1673.25,
+  "y": 1342.72,
+  "z": 3.3
+ },
+ {
+  "name": "Slinger #5",
+  "x": -766.03,
+  "y": -283.18,
+  "z": 4.67
+ },
+ {
+  "name": "Slinger #6",
+  "x": -891.3,
+  "y": -1032.8,
+  "z": 7.8
+ },
+ {
+  "name": "Southside Ubermacht Dealers",
+  "x": -1625.12,
+  "y": -1876.75,
+  "z": 5.3
+ },
+ {
+  "name": "Spinitch #1",
+  "x": -299.26,
+  "y": 115.83,
+  "z": 9.23
+ },
+ {
+  "name": "Spinitch #2",
+  "x": -1067.24,
+  "y": -1239.9,
+  "z": 3.2
+ },
+ {
+  "name": "Ss15 Lok 1",
+  "x": -1133.6,
+  "y": 376.78,
+  "z": 3.9
+ },
+ {
+  "name": "St Vitus Perpetual Treatment Center",
+  "x": 1194.0,
+  "y": 2139.03,
+  "z": 2.9
+ },
+ {
+  "name": "Steamy Studios",
+  "x": -1247.88,
+  "y": 0.83,
+  "z": 1.62
+ },
+ {
+  "name": "Stock305",
+  "x": -342.91,
+  "y": 1765.38,
+  "z": 3.1
+ },
+ {
+  "name": "Stockyardhotrods",
+  "x": -249.85,
+  "y": 1947.04,
+  "z": 3.9
+ },
+ {
+  "name": "Stone Hills Sawmill",
+  "x": -4049.7,
+  "y": 6901.35,
+  "z": 98.94
+ },
+ {
+  "name": "Sumerian",
+  "x": -262.4,
+  "y": 833.09,
+  "z": 4.7
+ },
+ {
+  "name": "Superfriki",
+  "x": -1239.88,
+  "y": 285.56,
+  "z": 5.65
+ },
+ {
+  "name": "Superprecios",
+  "x": 1791.51,
+  "y": 45.73,
+  "z": 3.6
+ },
+ {
+  "name": "Swaffelaar",
+  "x": 4705.3,
+  "y": -3719.06,
+  "z": 26.81
+ },
+ {
+  "name": "Tangelo Fruit Packing",
+  "x": -3149.57,
+  "y": 2675.34,
+  "z": 10.11
+ },
+ {
+  "name": "Tantaroba",
+  "x": -7084.42,
+  "y": 4622.27,
+  "z": 10.57
+ },
+ {
+  "name": "Telegraphe",
+  "x": -318.3,
+  "y": 156.0,
+  "z": 8.3
+ },
+ {
+  "name": "Tequesta Tides",
+  "x": -519.98,
+  "y": -798.6,
+  "z": 4.3
+ },
+ {
+  "name": "Thesweetiepie",
+  "x": -2735.4,
+  "y": 4389.1,
+  "z": 23.5
+ },
+ {
+  "name": "Thevault",
+  "x": -785.2,
+  "y": 489.36,
+  "z": 3.0
+ },
+ {
+  "name": "Thisthat #1",
+  "x": -240.36,
+  "y": 3952.36,
+  "z": 6.8
+ },
+ {
+  "name": "Thisthat #2",
+  "x": -234.02,
+  "y": 2324.7,
+  "z": 3.3
+ },
+ {
+  "name": "Thisthat #3",
+  "x": 1734.31,
+  "y": 579.71,
+  "z": 3.4
+ },
+ {
+  "name": "Thisthat #4",
+  "x": 1703.01,
+  "y": -144.96,
+  "z": 3.7
+ },
+ {
+  "name": "Trawls Deep",
+  "x": -3251.11,
+  "y": -6562.17,
+  "z": 3.1
+ },
+ {
+  "name": "Tropik Haze",
+  "x": -1216.2,
+  "y": 84.0,
+  "z": 1.2
+ },
+ {
+  "name": "Tureaud Block Company",
+  "x": -5525.46,
+  "y": -589.16,
+  "z": 3.8
+ },
+ {
+  "name": "Twaponya",
+  "x": -1053.94,
+  "y": 1393.84,
+  "z": 4.7
+ },
+ {
+  "name": "Twowheelfury",
+  "x": -2074.02,
+  "y": -2097.82,
+  "z": 5.0
+ },
+ {
+  "name": "Underwater Research Facility",
+  "x": -8784.27,
+  "y": -6747.81,
+  "z": -33.61
+ },
+ {
+  "name": "Urban Legendz",
+  "x": -643.6,
+  "y": 1174.57,
+  "z": 4.39
+ },
+ {
+  "name": "Urbanedge",
+  "x": 1510.42,
+  "y": 1345.56,
+  "z": 3.6
+ },
+ {
+  "name": "Valdemar On The River",
+  "x": -1116.65,
+  "y": -284.51,
+  "z": 4.24
+ },
+ {
+  "name": "Vcia #1",
+  "x": -1628.14,
+  "y": -1280.53,
+  "z": 2.7
+ },
+ {
+  "name": "Vcia #2",
+  "x": -1712.91,
+  "y": -1405.31,
+  "z": 2.7
+ },
+ {
+  "name": "Vcia #3",
+  "x": -1927.47,
+  "y": -502.56,
+  "z": 3.2
+ },
+ {
+  "name": "Vcia #4",
+  "x": -2218.3,
+  "y": -772.0,
+  "z": 21.0
+ },
+ {
+  "name": "Vcia Centralterminal",
+  "x": -2337.45,
+  "y": -763.49,
+  "z": 10.1
+ },
+ {
+  "name": "Vcia Northterminal Concourse",
+  "x": -2380.75,
+  "y": -509.29,
+  "z": 5.0
+ },
+ {
+  "name": "Vcia Northterminal D6",
+  "x": -2493.53,
+  "y": -508.42,
+  "z": 5.0
+ },
+ {
+  "name": "Vcia Walkway",
+  "x": -2254.1,
+  "y": -831.7,
+  "z": 24.1
+ },
+ {
+  "name": "Vcimports",
+  "x": -1621.2,
+  "y": 412.14,
+  "z": 3.5
+ },
+ {
+  "name": "Vi11 Grg 1",
+  "x": 966.5,
+  "y": 519.6,
+  "z": 4.8
+ },
+ {
+  "name": "Vice City Casino",
+  "x": -107.5,
+  "y": 3136.7,
+  "z": 3.0
+ },
+ {
+  "name": "Vice City Oceanarium #1",
+  "x": -14.12,
+  "y": -1746.58,
+  "z": 8.61
+ },
+ {
+  "name": "Vice City Oceanarium #2",
+  "x": 131.78,
+  "y": -1599.06,
+  "z": 4.71
+ },
+ {
+  "name": "Vice Civic Center",
+  "x": -915.03,
+  "y": 90.0,
+  "z": 2.9
+ },
+ {
+  "name": "Vicecity Hall",
+  "x": -971.54,
+  "y": -2165.63,
+  "z": 3.7
+ },
+ {
+  "name": "Vicecity Metrostation #1",
+  "x": -1484.9,
+  "y": -167.1,
+  "z": 3.5
+ },
+ {
+  "name": "Vicecity Metrostation #2",
+  "x": -2163.0,
+  "y": -772.0,
+  "z": 16.3
+ },
+ {
+  "name": "Viceredesigned",
+  "x": 1481.91,
+  "y": 2164.33,
+  "z": 5.62
+ },
+ {
+  "name": "Vicevinyl",
+  "x": -400.6,
+  "y": 1674.07,
+  "z": 3.1
+ },
+ {
+  "name": "Walker Livestock Farm",
+  "x": -4739.32,
+  "y": 4143.47,
+  "z": 43.84
+ },
+ {
+  "name": "Warren Thacker Manor",
+  "x": -1265.85,
+  "y": 836.44,
+  "z": 10.41
+ },
+ {
+  "name": "Wash Haus",
+  "x": 1690.1,
+  "y": 2273.6,
+  "z": 9.2
+ },
+ {
+  "name": "Waste Transfer Services #2",
+  "x": -2416.32,
+  "y": 2689.35,
+  "z": 25.04
+ },
+ {
+  "name": "Waterfront Suites",
+  "x": 1137.92,
+  "y": 2365.65,
+  "z": 5.63
+ },
+ {
+  "name": "Waterwaycoastalsupply",
+  "x": -1190.14,
+  "y": -717.69,
+  "z": 3.5
+ },
+ {
+  "name": "Waves",
+  "x": 1845.33,
+  "y": 1348.7,
+  "z": 4.3
+ },
+ {
+  "name": "Wellsrosa",
+  "x": -1271.34,
+  "y": -1766.37,
+  "z": 4.1
+ },
+ {
+  "name": "Wildlandzoo",
+  "x": 379.32,
+  "y": 425.05,
+  "z": 4.69
+ },
+ {
+  "name": "Williesservicecenter",
+  "x": -1425.06,
+  "y": -550.36,
+  "z": 3.4
+ },
+ {
+  "name": "Wonderwhale",
+  "x": -2936.94,
+  "y": -6408.3,
+  "z": 4.4
+ },
+ {
+  "name": "Woodhatch",
+  "x": -6764.32,
+  "y": -105.21,
+  "z": 7.6
+ },
+ {
+  "name": "Woodland Whisper Cabin",
+  "x": -1911.62,
+  "y": 7065.48,
+  "z": 48.38
+ },
+ {
+  "name": "Zenith",
+  "x": -817.72,
+  "y": -566.52,
+  "z": 4.92
+ }
+]

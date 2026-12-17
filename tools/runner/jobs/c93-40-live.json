@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.56-c963.dll"
+ ],
+ "id": "c93-40-live",
+ "max_seconds": 2400,
+ "world_seconds": 2000,
+ "screenshot_every": 0,
+ "about": "c963 (0.0.56), release candidate 2: c93-39 with the test's repositioning off showed player 2 moved 21 m in one 10 s span and 1-8 m in others while standing by the road. Traffic copies now hold still rather than drive or be placed into the local player; a jolt meter counts throws and what was nearest. Same scripts, watch off at the road.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52850",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.56-c963",
+  "port": 52850,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "2222A1026319CD6AB64A60E2AD574EDC97682274CD62E8792323DF0AD737E2B0",
+   "revived-bot.exe": "1FF6279EFEED13E36F68535C3668154CBBD66C50330A6B884EC3A2F91029E9FD"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

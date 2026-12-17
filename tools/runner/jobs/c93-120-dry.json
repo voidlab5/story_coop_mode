@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.87-c1025.dll"
+ ],
+ "id": "c93-120-dry",
+ "max_seconds": 640,
+ "world_seconds": 170,
+ "screenshot_every": 0,
+ "about": "0.0.87 store: (1) two clerks: game 2 walks in at t=30; own staff on a copy's spot becomes the copy (staff_claimed), ownpeds. (2) game 2 points a gun at the nearest copy (facenpc + fire 0 clicks): threats_sent on game 2, threats_applied on game 1, the copy gives in (shots f1). (3) counter case glass top: objtest bones ed86c391 on game 2 (shots s3 before / s4 after); game 1 applies it from the report (REVIVED_OBJ_BONES=1).",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52937",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1",
+  "REVIVED_OBJ_BONES": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.87-c1025",
+  "port": 52937,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "C3420195636CD5E2A2C87F34DA64A4BC46E98953E90ABCBFFEC5363E3C698D3E",
+   "revived-bot.exe": "1055EB6B011ABC553F0B75059AF062803DBAA2D85C8376B44D15B2BC3BFB06D1"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

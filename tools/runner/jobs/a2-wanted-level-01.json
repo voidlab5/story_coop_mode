@@ -1,0 +1,65 @@
+{
+  "id": "a2-wanted-level-01",
+  "about": "Agent A-2 checks the native getter against the UI before, during and after a scripted two-star wanted level.",
+  "console": "series-s",
+  "max_seconds": 300,
+  "world_seconds": 75,
+  "screenshot_every": 0,
+  "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+  "mods": [
+    "revived-probe-0.0.3.dll",
+    "revived-0.0.49-a2-wanted.dll"
+  ],
+  "env": {
+    "REVIVED_SERVER": "127.0.0.1:52760",
+    "REVIVED_NAME": "choccy",
+    "REVIVED_PUPPETS": "1",
+    "REVIVED_OVERLAY": "0",
+    "REVIVED_DEDICATED": "1",
+    "REVIVED_TEST_WANTED": "1"
+  },
+  "bot": {
+    "bin": "revived-0.0.49-a90",
+    "port": 52760,
+    "bots_at": "world",
+    "sha256": {
+      "revived-server.exe": "A76664D3A0378799F2EAF412188AA858E582D7498C8BB80F183D084F25655192",
+      "revived-bot.exe": "15D819590B79DC484D1F27709BF031EA59FB346D083CA4054B89E0FD47E54510"
+    },
+    "bots": []
+  },
+  "actions": [
+    {
+      "shot": "wanted-10",
+      "at": 10
+    },
+    {
+      "shot": "wanted-16",
+      "at": 16
+    },
+    {
+      "shot": "wanted-22",
+      "at": 22
+    },
+    {
+      "shot": "wanted-27",
+      "at": 27
+    },
+    {
+      "shot": "wanted-33",
+      "at": 33
+    },
+    {
+      "shot": "wanted-39",
+      "at": 39
+    },
+    {
+      "shot": "wanted-45",
+      "at": 45
+    },
+    {
+      "shot": "wanted-58",
+      "at": 58
+    }
+  ]
+}

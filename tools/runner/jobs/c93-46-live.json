@@ -1,0 +1,51 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.62-c969.dll"
+ ],
+ "id": "c93-46-live",
+ "max_seconds": 2400,
+ "world_seconds": 2000,
+ "screenshot_every": 0,
+ "about": "c969 (0.0.62): area hosting (A118) and the vehicle health scale fix. Both games start together (game 2 follows host 1). t=40 game 1 dies and respawns ~320 m away: game 2 should become the host of its area and keep its copies as its own NPCs (area line: hosting=true, taken_peds/cars, peds_on_foot_100m before and after). t=100 game 1 is brought back to game 2 (watch on): game 1 should follow game 2 and get its NPCs as copies. t=180 game 2 dies and respawns away: game 1 takes the area over. vstat on both games at the start: body and engine must read fa (250) on host cars and copies, not 00.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52856",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1",
+  "REVIVED_GREY": "watch",
+  "REVIVED_TEST_WATCH": "viewer@0-99999",
+  "REVIVED_TEST_WATCH_OFF": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999",
+   "REVIVED_TEST_WATCH_OFF": "0"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.62-c969",
+  "port": 52856,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "9D63EEA903789AD7E206B8E37BE4A61B1110A4984F37DF1867962384A4747B37",
+   "revived-bot.exe": "DA7E69880432047C6EE85AC0498853F68E5B6AFD2E95808F7F7E3E2ED989C731"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

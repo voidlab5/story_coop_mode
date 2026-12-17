@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.72-c1014.dll"
+ ],
+ "id": "c93-106-dry",
+ "max_seconds": 780,
+ "world_seconds": 280,
+ "screenshot_every": 0,
+ "about": "A123 batch, round 2 (client c1014), with pictures: a new `view` test command stands a game in front of a thing and cuts its camera to it. (1) bag: game 2 puts the stash bag reference on its body of game 1 (bodyref 2, then 3) and looks at the body: shots bag2, bag3. (2) glass: game 1 looks at wall display 0bf59581, fragment damage then BREAK_ENTITY_GLASS (c93-104: that order turned 'broken' on; c93-105: BREAK_ENTITY_GLASS alone did not), game 2 looks at the same one: shots glass0/1; the same on counter case ed86c391: case0/1/2; a bullet at 9614e598: case3. (3) NPC reactions (the tester's c93-105 marks: a guard on his knees and a clerk in a corner on his screen, both standing on the other; the guard ran task 366, the title's intimidated task): game 2 forces two copies (reactcopy surrender / cower; reactmode intim, then hands) and looks: copies1/2; then game 1 gives three of its NPCs the intimidated, hands-up and cower tasks (react) and game 2's copies must follow by the new report bits: pedscan rh/rf, shots host1/2. (4) last: bodyfire trig.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52933",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.72-c1011",
+  "port": 52933,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "D34168E249FB5307D4D4E03F0B2079EFD39B4774954EA3E5C2383859EA9477B1",
+   "revived-bot.exe": "8F58AC8B12B07F3FE4675100137CBE78B57880C332EB9B89F7D40E83E652C2D5"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

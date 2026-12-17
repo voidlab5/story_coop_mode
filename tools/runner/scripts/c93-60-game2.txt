@@ -1,0 +1,34 @@
+ready choccy
+wait 3
+align 20
+report a0
+world a0
+until 12.5
+leave_car
+until 20
+watch off
+until 26
+cloth a1 copies
+world a1
+npcs a1
+until 30
+weapon 7f0243fe
+until 39
+world b0
+until 40
+wanted 3
+until 42.5
+world s1
+until 44.5
+world s2
+until 47.5
+world s3
+until 52.5
+world s4
+until 60.5
+world s5
+cloth s5
+until 76
+world p1
+until 101
+world p2

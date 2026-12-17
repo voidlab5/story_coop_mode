@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.58-c965.dll"
+ ],
+ "id": "c93-42-live",
+ "max_seconds": 2400,
+ "world_seconds": 2000,
+ "screenshot_every": 0,
+ "about": "c965 (0.0.58): up to 40 walker copies (was 16) and 64 with drivers, own walkers cleared 8 per half second (was 3): the tester saw NPCs on the host's screen that players lacked and the reverse. Same scripts as c93-41; the host's pedscan counts its peds on foot, game 2's npcs line the copies.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52852",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.58-c965",
+  "port": 52852,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "758D149130D9D9AA0C28479E90993530659EBEA2104FA4107D21969216B5B6C0",
+   "revived-bot.exe": "098D2E4E7251B8006839E23E299746FEB4CD6D0113CFD2B300DA49C0C179FCA9"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

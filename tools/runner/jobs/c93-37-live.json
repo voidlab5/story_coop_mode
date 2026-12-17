@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.53-c960.dll"
+ ],
+ "id": "c93-37-live",
+ "max_seconds": 2400,
+ "world_seconds": 2000,
+ "screenshot_every": 0,
+ "about": "c960 (0.0.53), rerun of c93-36 (the host went down in the title's GET_ITEM_INTERACTION_STATE on a ped without a task component; every NPC query now checks the component first). NPC reader on the host, copies at 10 Hz and up to 60 per player, scenario mimic from t=100, NPC death both ways (killcopy at t=160 and t=200), standing cars left to the game, jack guard.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52847",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.53-c960",
+  "port": 52847,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "341B580CB46FB51BFFD857A39EC38EA7395C0DF4A4DFA0C09E71A8938CF2C006",
+   "revived-bot.exe": "9C4DD4AB44BDC3FBC1A9EF9EE434189C8DFD50B52D78E7A52BD861E0D5208686"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

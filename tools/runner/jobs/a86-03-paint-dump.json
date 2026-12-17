@@ -1,0 +1,61 @@
+{
+ "id": "a86-03-paint-dump",
+ "about": "A86: mode 3 dumps the first 0x200 bytes of each car-within-60 m shader params (f32) once, to diff same-model cars with different paint (a86-02: installed items empty and tint 255,0,143 on every car)",
+ "console": "series-s",
+ "max_seconds": 300,
+ "world_seconds": 50,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.48-a86dump.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52737",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_GAME_THREAD": "0",
+  "REVIVED_PAINT_PROBE": "3"
+ },
+ "bot": {
+  "bin": "revived-0.0.41-rel",
+  "port": 52737,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "7212EA7CA87BA37AFFB07C31FC867E621ECA59D03D8AAEFE9BCCD84DA56D5733",
+   "revived-bot.exe": "F4D96476A950F859CCA63B67B0B7D2C3901893D1B323F0F94BE87E9F8759884D"
+  },
+  "bots": [
+   {
+    "name": "jason",
+    "circle": "-948.0,-1840.0,2.2"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 10,
+   "shot": "s10"
+  },
+  {
+   "at": 12,
+   "mouse_dx": 900,
+   "mouse_dy": 0
+  },
+  {
+   "at": 14,
+   "shot": "s14"
+  },
+  {
+   "at": 16,
+   "mouse_dx": 900,
+   "mouse_dy": 0
+  },
+  {
+   "at": 18,
+   "shot": "s18"
+  }
+ ]
+}

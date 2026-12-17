@@ -1,0 +1,86 @@
+{
+ "id": "a74-14-death-respawn",
+ "about": "A74 (A-1) 0.0.25: remote death (game's own, health 0) and respawn (one new body)",
+ "console": "series-s",
+ "max_seconds": 200,
+ "world_seconds": 62,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\0009000000000001.zip",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.25-a1-death.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52715",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_GAME_THREAD": "0",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1"
+ },
+ "bot": {
+  "bin": "revived-0.0.25-a1-death",
+  "port": 52715,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "4D8D069634AC71453C2785E7008FC2E85506788355AD04B39DEC9B577D23294F",
+   "revived-bot.exe": "039056C67BCED96F279B7BDB7B5F41AEFD11BDFDFE37B54305CB035197251598"
+  },
+  "bots": [
+   {
+    "name": "dier",
+    "path": "paths\\boat-walk-1.txt",
+    "offset": "1,1,0",
+    "die_at": 18,
+    "respawn_after": 14
+   },
+   {
+    "name": "alive",
+    "path": "paths\\boat-walk-1.txt",
+    "offset": "-1,0.5,0"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 14,
+   "shot": "s14"
+  },
+  {
+   "at": 19,
+   "shot": "s19"
+  },
+  {
+   "at": 21,
+   "shot": "s21"
+  },
+  {
+   "at": 23,
+   "shot": "s23"
+  },
+  {
+   "at": 26,
+   "shot": "s26"
+  },
+  {
+   "at": 29,
+   "shot": "s29"
+  },
+  {
+   "at": 33,
+   "shot": "s33"
+  },
+  {
+   "at": 38,
+   "shot": "s38"
+  },
+  {
+   "at": 45,
+   "shot": "s45"
+  },
+  {
+   "at": 55,
+   "shot": "s55"
+  }
+ ]
+}

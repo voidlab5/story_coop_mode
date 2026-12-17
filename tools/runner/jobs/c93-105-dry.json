@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.72-c1013.dll"
+ ],
+ "id": "c93-105-dry",
+ "max_seconds": 720,
+ "world_seconds": 250,
+ "screenshot_every": 0,
+ "about": "A123 batch experiments (client c1013): (1) car park: game 2 makes its body of game 1 fire (bodyfire force / coord) while game 1 aims a pistol; (2) game 2 puts the stash bag reference on its body of game 1 two ways (bodyref 2 = asset applied with the last argument true; bodyref 3 = asset streamed, then its reference written into the items outfit): rec: body#1 outfit items/refs; (3) store: game 1 tries frag / glass / bullet on display-case glass 0bf59581 and 2ef90805, game 2 (brought by the watch step) records what arrives; (4) game 1 gives 2 NPCs the cower task: do its report and game 2's copies follow (rec: copy host_down bits)? c93-104-dry ran out of time after the first glass step: fragment damage leaves glass 0bf59581 whole, BREAK_ENTITY_GLASS breaks it; c1013 applies both on the receiving game. Longer waits for the bag asset (it takes about 10 s to stream).",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52932",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.72-c1011",
+  "port": 52932,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "D34168E249FB5307D4D4E03F0B2079EFD39B4774954EA3E5C2383859EA9477B1",
+   "revived-bot.exe": "8F58AC8B12B07F3FE4675100137CBE78B57880C332EB9B89F7D40E83E652C2D5"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

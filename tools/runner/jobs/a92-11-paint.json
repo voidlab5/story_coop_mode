@@ -1,0 +1,90 @@
+{
+ "id": "a92-11-paint",
+ "about": "A92 paint, fourth run (DLL revived-0.0.49-a92grey3, 04935de9...51f9): 75 s in the world; a92-09's 35 s ended before the probe's 12 s of interactive time. Logs _GET_VEHICLE_CUSTOMIZATION_VALUE_BY_KEY keys 0..119 on the three nearest cars.",
+ "console": "series-s",
+ "max_seconds": 330,
+ "world_seconds": 75,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.49-a92grey3.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52791",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_GREY": "paint",
+  "REVIVED_TEST_SPAWN_CAR": "bc7992d1,-967.3,-1835.9,2.3,2.72,6"
+ },
+ "bot": {
+  "bin": "revived-0.0.49-a90",
+  "port": 52791,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "A76664D3A0378799F2EAF412188AA858E582D7498C8BB80F183D084F25655192",
+   "revived-bot.exe": "15D819590B79DC484D1F27709BF031EA59FB346D083CA4054B89E0FD47E54510"
+  },
+  "bots": [
+   {
+    "name": "jason",
+    "circle": "-948.0,-1840.0,2.2",
+    "model": "1545b75d",
+    "outfit": "025f155a:1155669136,0a10293e:1155669136,1aa4451f:1155669136,1ffa54dc:1155669136,25789079:1155669136,32fe9e34:1155669136,38c92bd2:1155669136,404369b4:1155669136,4763f298:1155669136,55a08b23:1155669136,5d08bce5:1155669136,6f26d753:1155669136,76978833:1155669136,7d49e472:866041274,879757f2:1155669136,90355d25:1155669136,97cea2b6:1155669136,9b355f82:1155669136,9bb292b4:1155669136,af03009b:1155669136,af85056d:1155669136,b0d52151:1155669136,b2024167:1155669136,b543c553:1155669136,b9bab173:1155669136,bb795106:1155669136,bdbfef4d:1155669136,bf43d9dd:1155669136,c8c73da0:1155669136,ca00e972:1155669136,8595c4c1:1155669136,6bfbdc1a:1155669136,e2e1e38b:1155669136,5f119040:506398772,683e9b0a:1155669136,afec22c6:1155669136,f454bfe1:1832015068"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 4,
+   "key": "w",
+   "hold": 0.25
+  },
+  {
+   "at": 12,
+   "key": "s",
+   "hold": 0.25
+  },
+  {
+   "at": 20,
+   "key": "w",
+   "hold": 0.25
+  },
+  {
+   "at": 28,
+   "key": "s",
+   "hold": 0.25
+  },
+  {
+   "at": 36,
+   "key": "w",
+   "hold": 0.25
+  },
+  {
+   "at": 44,
+   "key": "s",
+   "hold": 0.25
+  },
+  {
+   "at": 52,
+   "key": "w",
+   "hold": 0.25
+  },
+  {
+   "at": 60,
+   "shot": "s060"
+  },
+  {
+   "at": 60,
+   "key": "s",
+   "hold": 0.25
+  },
+  {
+   "at": 68,
+   "key": "w",
+   "hold": 0.25
+  }
+ ]
+}

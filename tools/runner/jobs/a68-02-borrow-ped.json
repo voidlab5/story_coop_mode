@@ -1,0 +1,99 @@
+{
+  "id": "a68-02-borrow-ped",
+  "about": "A68 borrow test: revived.dll 0.0.5 with REVIVED_PUPPETS=1 borrows the nearest ambient ped and writes the bot's position + heading into its transform each tick; logs put-backs (game moved it back) per 5 s. First game-memory writes. Shots every 5 s: does a body stand under bot1's tag?",
+  "console": "series-s",
+  "max_seconds": 1500,
+  "world_seconds": 95,
+  "screenshot_every": 0,
+  "saves_from": "C:\\Users\\<user>\\Downloads\\0009000000000001.zip",
+  "mods": [
+    "revived-probe-0.0.3.dll",
+    "revived-0.0.5.dll"
+  ],
+  "env": {
+    "REVIVED_SERVER": "127.0.0.1:7777",
+    "REVIVED_NAME": "choccy",
+    "REVIVED_PUPPETS": "1"
+  },
+  "bot": {
+    "bin": "revived-0.0.1",
+    "port": 7777,
+    "bots_at": "start",
+    "sha256": {
+      "revived-server.exe": "48DFB31EC96D72B9D73BC9D1D517FE4EAB6728C39CF4677F8E09A7C9821BB506",
+      "revived-bot.exe": "E3D2CC1FD011E78A09651E54058D1C3F99CA04C33B63634414F4E7B4EAC3A347"
+    },
+    "bots": [
+      {
+        "name": "bot1",
+        "circle": "-2350,-5528,7"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "at": 15,
+      "shot": "tags-15"
+    },
+    {
+      "at": 20,
+      "shot": "tags-20"
+    },
+    {
+      "at": 25,
+      "shot": "tags-25"
+    },
+    {
+      "at": 30,
+      "shot": "tags-30"
+    },
+    {
+      "at": 35,
+      "shot": "tags-35"
+    },
+    {
+      "at": 40,
+      "shot": "tags-40"
+    },
+    {
+      "at": 45,
+      "shot": "tags-45"
+    },
+    {
+      "at": 50,
+      "shot": "tags-50"
+    },
+    {
+      "at": 55,
+      "shot": "tags-55"
+    },
+    {
+      "at": 60,
+      "shot": "tags-60"
+    },
+    {
+      "at": 65,
+      "shot": "tags-65"
+    },
+    {
+      "at": 70,
+      "shot": "tags-70"
+    },
+    {
+      "at": 75,
+      "shot": "tags-75"
+    },
+    {
+      "at": 80,
+      "shot": "tags-80"
+    },
+    {
+      "at": 85,
+      "shot": "tags-85"
+    },
+    {
+      "at": 90,
+      "shot": "tags-90"
+    }
+  ]
+}

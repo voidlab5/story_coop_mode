@@ -1,0 +1,46 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.90-c1028.dll"
+ ],
+ "id": "c93-123-dry",
+ "max_seconds": 640,
+ "world_seconds": 170,
+ "screenshot_every": 0,
+ "about": "0.0.90 store take-over: game 2 (follower) aims at the clerk copy -> rob_asked, game 2 hosts the area, shadows_back>=1, its own clerk back, copy gone; game 1 sees a copy of game 2's clerk.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52937",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.90-c1028",
+  "port": 52937,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "69FCD6AB4C86CBD8DFD986385D0C691A3152979BA21ECCCEA179EA95E4F16A5B",
+   "revived-bot.exe": "0DFD24EB57934C08578622C0361B4B69E6DA3F8189444B57C27B8D86105B92FB"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

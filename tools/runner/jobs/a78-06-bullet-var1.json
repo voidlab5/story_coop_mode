@@ -1,0 +1,54 @@
+{
+ "id": "a78-06-bullet-var1",
+ "about": "A78 bullet variant 1 (bits: 1 no owner/ignore, 2 4th arg false, 4 speed 1000), straight down at us, damage 40",
+ "console": "series-s",
+ "max_seconds": 300,
+ "world_seconds": 40,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.48-a78var.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52737",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_GAME_THREAD": "0",
+  "REVIVED_TEST_BULLET_AT_ME": "40",
+  "REVIVED_BULLET_VARIANT": "1"
+ },
+ "bot": {
+  "bin": "revived-0.0.41-rel",
+  "port": 52737,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "7212EA7CA87BA37AFFB07C31FC867E621ECA59D03D8AAEFE9BCCD84DA56D5733",
+   "revived-bot.exe": "F4D96476A950F859CCA63B67B0B7D2C3901893D1B323F0F94BE87E9F8759884D"
+  },
+  "bots": [
+   {
+    "name": "jason",
+    "circle": "-948.0,-1840.0,2.2",
+    "model": "1545b75d",
+    "outfit": "025f155a:1155669136,0a10293e:1155669136,1aa4451f:1155669136,1ffa54dc:1155669136,25789079:1155669136,32fe9e34:1155669136,38c92bd2:1155669136,404369b4:1155669136,4763f298:1155669136,55a08b23:1155669136,5d08bce5:1155669136,6f26d753:1155669136,76978833:1155669136,7d49e472:866041274,879757f2:1155669136,90355d25:1155669136,97cea2b6:1155669136,9b355f82:1155669136,9bb292b4:1155669136,af03009b:1155669136,af85056d:1155669136,b0d52151:1155669136,b2024167:1155669136,b543c553:1155669136,b9bab173:1155669136,bb795106:1155669136,bdbfef4d:1155669136,bf43d9dd:1155669136,c8c73da0:1155669136,ca00e972:1155669136,8595c4c1:1155669136,6bfbdc1a:1155669136,e2e1e38b:1155669136,5f119040:506398772,683e9b0a:1155669136,afec22c6:1155669136,f454bfe1:1832015068",
+    "die_at": 200,
+    "respawn_after": 12
+   },
+   {
+    "name": "gunner",
+    "path": "paths\\gunner-front.txt",
+    "weapon": "1b06d571",
+    "shoot_every": 2
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 30,
+   "shot": "s30"
+  }
+ ]
+}

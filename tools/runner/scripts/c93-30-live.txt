@@ -1,0 +1,7 @@
+shot start
+on aimp shot aimp
+on aimr shot aimr
+on firego fire f1 3
+on oncar shot oncar
+on inother shot inother
+on respawned shot road

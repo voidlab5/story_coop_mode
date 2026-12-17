@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.83-c1021.dll"
+ ],
+ "id": "c93-116-dry",
+ "max_seconds": 720,
+ "world_seconds": 260,
+ "screenshot_every": 0,
+ "about": "0.0.83: (1) the tester's crash: game 2 sits in a car (model bc7992d1, his), game 1 gets in as passenger (trainer intocar). Pass: game 2 alive, passenger_last 'sent 2 -> seat 0'. (2) PvP aim: game 1 aims at game 2's body with a pistol, baseline then group removal, relationship 3, relationship 5; bodyaim diag between. Read: at_body frames, hits_sent, screenshots.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52937",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.83-c1021",
+  "port": 52937,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "7B9E89786258904061AFCBBC7ECA443232A519FDF438EE5910D6A4301279C2D2",
+   "revived-bot.exe": "EE566FE6FF66185457739422331161FC4FCEB17CDB3807EEF5F1EE00B6CEDF9C"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

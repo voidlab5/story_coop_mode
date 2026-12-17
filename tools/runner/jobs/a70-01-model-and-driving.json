@@ -1,0 +1,79 @@
+{
+ "id": "a70-01-model-and-driving",
+ "about": "A77+A70 (A-1) 0.0.32: Jason-model bot beside Lucia; a driver bot in a car 10-45 s, then on foot",
+ "console": "series-s",
+ "max_seconds": 240,
+ "world_seconds": 65,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.32-a1-cars.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52722",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_GAME_THREAD": "0",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1"
+ },
+ "bot": {
+  "bin": "revived-0.0.32-a1-cars",
+  "port": 52722,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "3C2F46EBA4F299B03422A09DB9E674A75AE2AA8899F7A79510ABF09B2E95976D",
+   "revived-bot.exe": "5ABD2CA97CF91B76E7D1661D869382DA78AC5E17D15B21F29CC05A3FF8160840"
+  },
+  "bots": [
+   {
+    "name": "jason",
+    "circle": "-948.0,-1840.0,2.2",
+    "model": "1545b75d"
+   },
+   {
+    "name": "driver",
+    "circle": "-935.0,-1835.0,2.2",
+    "speed": 8,
+    "vehicle": "0",
+    "drive_from": 10,
+    "drive_to": 45
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 8,
+   "shot": "s8"
+  },
+  {
+   "at": 14,
+   "shot": "s14"
+  },
+  {
+   "at": 20,
+   "shot": "s20"
+  },
+  {
+   "at": 26,
+   "shot": "s26"
+  },
+  {
+   "at": 32,
+   "shot": "s32"
+  },
+  {
+   "at": 40,
+   "shot": "s40"
+  },
+  {
+   "at": 50,
+   "shot": "s50"
+  },
+  {
+   "at": 58,
+   "shot": "s58"
+  }
+ ]
+}

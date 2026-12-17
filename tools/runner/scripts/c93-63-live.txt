@@ -1,0 +1,4 @@
+on a0 shot start
+on h4 fire f1 12 second
+on end shot end
+end

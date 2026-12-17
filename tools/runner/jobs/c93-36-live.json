@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.52-c959.dll"
+ ],
+ "id": "c93-36-live",
+ "max_seconds": 2400,
+ "world_seconds": 2000,
+ "screenshot_every": 0,
+ "about": "c959 at the busy road: vehicles get the title's whole post-create step from the start; the host logs what its NPCs are doing (pedscan: task lists, scenario, phone, item, group, gait); copies follow tighter, carry the host ped's activity, take its scenario from t=100 (amb act on); NPC death both ways (killcopy on game 2 at t=160 and t=200, the host's peds must die).",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52846",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.52-c959",
+  "port": 52846,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "3758DF9CCF1E580937C0CEADD0853F94A9C5FCAD550B9B88B265C631FFD4C364",
+   "revived-bot.exe": "348477CB87697EA659673C5AD53B964EF4DF715AAF5FDDC6EDEE42F9ACF1528E"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

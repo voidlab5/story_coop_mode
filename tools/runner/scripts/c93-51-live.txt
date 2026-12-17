@@ -1,0 +1,4 @@
+on a0 shot start
+on w3 shot police
+on w5 shot chase
+on end shot end

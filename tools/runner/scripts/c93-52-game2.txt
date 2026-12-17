@@ -1,0 +1,87 @@
+ready choccy
+wait 3
+align 20
+report a0
+world a0
+until 12.5
+leave_car
+until 20
+watch off
+until 30
+wanted 3
+until 46
+law f1
+law f1c copies
+combat f1
+world f1
+until 61
+law f2
+law f2c copies
+combat f2
+world f2
+until 76
+law f3
+law f3c copies
+combat f3
+world f3
+until 91
+law f4
+law f4c copies
+combat f4
+world f4
+until 106
+law f5
+law f5c copies
+combat f5
+world f5
+until 121
+law f6
+law f6c copies
+combat f6
+world f6
+until 126
+wanted 0
+until 171
+law h1c copies
+combat h1
+report h1
+until 186
+law h2c copies
+combat h2
+report h2
+until 196
+law h3c copies
+combat h3
+report h3
+until 201
+law h4c copies
+combat h4
+report h4
+until 206
+law h5c copies
+combat h5
+report h5
+until 211
+law h6c copies
+combat h6
+report h6
+until 216
+law h7c copies
+combat h7
+report h7
+until 221
+law h8c copies
+combat h8
+report h8
+until 231
+law h9c copies
+combat h9
+report h9
+until 241
+law h10c copies
+combat h10
+report h10
+npcs end
+world end
+vlook end
+report end

@@ -1,0 +1,47 @@
+{
+ "id": "a80-06-host-e2e",
+ "about": "A80 end to end, client as ambient host: server --ambient, client REVIVED_AMBIENT=1, a plain bot 10 m away logs the host and how many entities it got (real wire, real scan)",
+ "console": "series-s",
+ "max_seconds": 300,
+ "world_seconds": 80,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.48-a80e2e.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52743",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1"
+ },
+ "bot": {
+  "bin": "revived-0.0.48-rel",
+  "port": 52743,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "5C8FC61E7A49B6BD30304F064ED09D27052ABA0B930F2840170BDFFE66A983DF",
+   "revived-bot.exe": "D4F454F79031AFCB5BC5E32DDA497B5F4EA90AFE4DD34988248EBE78D1D8151D"
+  },
+  "ambient": true,
+  "bots": [
+   {
+    "name": "watcher",
+    "circle": "-948.0,-1840.0,2.2"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 30,
+   "shot": "s30"
+  },
+  {
+   "at": 60,
+   "shot": "s60"
+  }
+ ]
+}

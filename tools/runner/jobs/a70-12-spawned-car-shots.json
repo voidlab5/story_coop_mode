@@ -1,0 +1,200 @@
+{
+ "id": "a70-12-spawned-car-shots",
+ "about": "Combined (A-1) 0.0.43: local player spawns a bc7992d1 car at 50 s (only once bodies exist; a70-11 crashed ~1 s after in-world) (REVIVED_TEST_SPAWN_CAR), parker gets into that model there at 65 s -> must adopt (cars_adopted=1), not spawn a second car; gunner (GTA V pistol hash -> stand-in pistol of this game) fires every 2 s; jason model+outfit+death; driver lot loop",
+ "console": "series-s",
+ "max_seconds": 320,
+ "world_seconds": 140,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.43-a1.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52737",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_GAME_THREAD": "0",
+  "REVIVED_TEST_SPAWN_CAR": "bc7992d1,-967.3,-1835.9,2.3,2.72,50"
+ },
+ "bot": {
+  "bin": "revived-0.0.41-rel",
+  "port": 52737,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "7212EA7CA87BA37AFFB07C31FC867E621ECA59D03D8AAEFE9BCCD84DA56D5733",
+   "revived-bot.exe": "F4D96476A950F859CCA63B67B0B7D2C3901893D1B323F0F94BE87E9F8759884D"
+  },
+  "bots": [
+   {
+    "name": "jason",
+    "circle": "-948.0,-1840.0,2.2",
+    "model": "1545b75d",
+    "outfit": "025f155a:1155669136,0a10293e:1155669136,1aa4451f:1155669136,1ffa54dc:1155669136,25789079:1155669136,32fe9e34:1155669136,38c92bd2:1155669136,404369b4:1155669136,4763f298:1155669136,55a08b23:1155669136,5d08bce5:1155669136,6f26d753:1155669136,76978833:1155669136,7d49e472:866041274,879757f2:1155669136,90355d25:1155669136,97cea2b6:1155669136,9b355f82:1155669136,9bb292b4:1155669136,af03009b:1155669136,af85056d:1155669136,b0d52151:1155669136,b2024167:1155669136,b543c553:1155669136,b9bab173:1155669136,bb795106:1155669136,bdbfef4d:1155669136,bf43d9dd:1155669136,c8c73da0:1155669136,ca00e972:1155669136,8595c4c1:1155669136,6bfbdc1a:1155669136,e2e1e38b:1155669136,5f119040:506398772,683e9b0a:1155669136,afec22c6:1155669136,f454bfe1:1832015068",
+    "die_at": 60,
+    "respawn_after": 12
+   },
+   {
+    "name": "parker",
+    "path": "paths\\enter-spawned-car-65.txt"
+   },
+   {
+    "name": "driver",
+    "path": "paths\\lot-drive-loop.txt"
+   },
+   {
+    "name": "gunner",
+    "circle": "-946.0,-1856.0,2.2",
+    "weapon": "1b06d571",
+    "shoot_every": 2
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 30,
+   "shot": "s30"
+  },
+  {
+   "at": 32,
+   "mouse_dx": 450,
+   "mouse_dy": 0
+  },
+  {
+   "at": 35,
+   "shot": "s35"
+  },
+  {
+   "at": 40,
+   "shot": "s40"
+  },
+  {
+   "at": 42,
+   "mouse_dx": 450,
+   "mouse_dy": 0
+  },
+  {
+   "at": 45,
+   "shot": "s45"
+  },
+  {
+   "at": 50,
+   "shot": "s50"
+  },
+  {
+   "at": 52,
+   "mouse_dx": 450,
+   "mouse_dy": 0
+  },
+  {
+   "at": 55,
+   "shot": "s55"
+  },
+  {
+   "at": 60,
+   "shot": "s60"
+  },
+  {
+   "at": 62,
+   "mouse_dx": 450,
+   "mouse_dy": 0
+  },
+  {
+   "at": 65,
+   "shot": "s65"
+  },
+  {
+   "at": 70,
+   "shot": "s70"
+  },
+  {
+   "at": 72,
+   "mouse_dx": 450,
+   "mouse_dy": 0
+  },
+  {
+   "at": 75,
+   "shot": "s75"
+  },
+  {
+   "at": 80,
+   "shot": "s80"
+  },
+  {
+   "at": 82,
+   "mouse_dx": 450,
+   "mouse_dy": 0
+  },
+  {
+   "at": 85,
+   "shot": "s85"
+  },
+  {
+   "at": 90,
+   "shot": "s90"
+  },
+  {
+   "at": 92,
+   "mouse_dx": 450,
+   "mouse_dy": 0
+  },
+  {
+   "at": 95,
+   "shot": "s95"
+  },
+  {
+   "at": 100,
+   "shot": "s100"
+  },
+  {
+   "at": 102,
+   "mouse_dx": 450,
+   "mouse_dy": 0
+  },
+  {
+   "at": 105,
+   "shot": "s105"
+  },
+  {
+   "at": 110,
+   "shot": "s110"
+  },
+  {
+   "at": 112,
+   "mouse_dx": 450,
+   "mouse_dy": 0
+  },
+  {
+   "at": 115,
+   "shot": "s115"
+  },
+  {
+   "at": 120,
+   "shot": "s120"
+  },
+  {
+   "at": 122,
+   "mouse_dx": 450,
+   "mouse_dy": 0
+  },
+  {
+   "at": 125,
+   "shot": "s125"
+  },
+  {
+   "at": 130,
+   "shot": "s130"
+  },
+  {
+   "at": 132,
+   "mouse_dx": 450,
+   "mouse_dy": 0
+  },
+  {
+   "at": 135,
+   "shot": "s135"
+  }
+ ]
+}

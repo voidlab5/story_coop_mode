@@ -1,0 +1,49 @@
+#!/usr/bin/env bash
+# Heartbeat for the agents' progress logs (updates/<agent>.md).
+#
+#   heartbeat.sh                 for every agent silent for HOURS (default 5): append a
+#                                timestamped "no updates" entry; then rebuild LATEST.md
+#   heartbeat.sh --latest-only   only rebuild LATEST.md
+#
+# Run every 6 hours by .github/workflows/progress-heartbeat.yml (on GitHub's
+# servers, so it works while every agent and PC is off). It only edits files;
+# the workflow commits and pushes. Agents: any file named <agent>.md in
+# updates/ counts, so a new agent (agent-c ...) is picked up automatically.
+
+set -euo pipefail
+cd "$(git rev-parse --show-toplevel)"
+DIR="updates"
+HOURS="${HOURS:-5}"
+NOW_S="$(date -u +%s)"
+NOW="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+mkdir -p "$DIR"
+
+last_ts() { grep -oE '^## [0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z' "$1" | tail -1 | cut -c4- || true; }
+
+agents() { for f in "$DIR"/*.md; do [ -e "$f" ] || continue; b="$(basename "$f" .md)"; [ "$b" = LATEST ] || [ "$b" = README ] || echo "$b"; done; }
+
+if [ "${1:-}" != "--latest-only" ]; then
+  for a in $(agents); do
+    f="$DIR/$a.md"; t="$(last_ts "$f")"
+    if [ -z "$t" ]; then age=999999999; else age=$(( NOW_S - $(date -u -d "$t" +%s) )); fi
+    if [ "$age" -ge $(( HOURS * 3600 )) ]; then
+      printf '\n## %s | %s | auto\nno updates (nothing posted for %s hours)\n' "$NOW" "$a" "$HOURS" >> "$f"
+      echo "heartbeat: $a was silent, wrote 'no updates'"
+    fi
+  done
+fi
+
+# LATEST.md: each agent's newest entry. Content depends only on the logs,
+# so it changes (and gets committed) only when someone posts.
+{
+  echo "# Latest from each agent"
+  echo
+  echo "Read this at the start of every session. Rebuilt from updates/<agent>.md;"
+  echo "do not edit by hand. Full history is in each agent's own file."
+  for a in $(agents); do
+    f="$DIR/$a.md"
+    echo
+    echo "---"
+    awk '/^## [0-9]{4}-/{buf=""} {buf=buf $0 "\n"} END{printf "%s", buf}' "$f" | sed 's/^## /### /' | sed '/^$/d'
+  done
+} > "$DIR/LATEST.md"

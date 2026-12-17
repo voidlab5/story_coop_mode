@@ -1,0 +1,48 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.69-c998.dll"
+ ],
+ "id": "c93-85-dry",
+ "max_seconds": 420,
+ "world_seconds": 120,
+ "screenshot_every": 0,
+ "about": "A123 store guard (client c998): c93-74 m5-6 / c93-71 m26, a guard or NPC the host killed or knocked out stood on the follower. Both games inside the jewellery store. Each lists its own NPCs and its copies near it (pedscan), game 1 knocks out its 2 nearest NPCs (ko 2), both list again. Question: does game 2 show copies of the store's people, or people of its own?",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52896",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999",
+   "REVIVED_TEST_WATCH_OFF": "1"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.69-c997",
+  "port": 52896,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "4B8B49725E82CF4F4CB26E00D282055524BDD7A80D2FD06353ABD22448C4CF80",
+   "revived-bot.exe": "2995AF2598E98FE6982DE4EEBF8D7021C53F7C74A2AFB342C4E01BDCA9EA6DF2"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

@@ -1,0 +1,77 @@
+{
+ "id": "a88-04-crowd-badlink",
+ "about": "Regression A75 row 6 on the new tick: six bodies, three on bad links (150-250 ms, 10-20% loss): bodies=6, max_travel, no crash; Frozen samples now stand still (build 0.0.48-a87 ce0eb099, every-frame tick)",
+ "console": "series-s",
+ "max_seconds": 300,
+ "world_seconds": 90,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.48-a87.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52754",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1"
+ },
+ "bot": {
+  "bin": "revived-0.0.48-rel",
+  "port": 52754,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "5C8FC61E7A49B6BD30304F064ED09D27052ABA0B930F2840170BDFFE66A983DF",
+   "revived-bot.exe": "D4F454F79031AFCB5BC5E32DDA497B5F4EA90AFE4DD34988248EBE78D1D8151D"
+  },
+  "bots": [
+   {
+    "name": "crowd0",
+    "circle": "-950.0,-1840.0,2.2"
+   },
+   {
+    "name": "crowd1",
+    "circle": "-947.0,-1842.0,2.2"
+   },
+   {
+    "name": "crowd2",
+    "circle": "-944.0,-1844.0,2.2"
+   },
+   {
+    "name": "crowd3",
+    "circle": "-941.0,-1846.0,2.2",
+    "latency_ms": 150,
+    "jitter_ms": 40,
+    "loss": 0.1,
+    "seed": 3
+   },
+   {
+    "name": "crowd4",
+    "circle": "-938.0,-1848.0,2.2",
+    "latency_ms": 200,
+    "jitter_ms": 60,
+    "loss": 0.15000000000000002,
+    "seed": 4
+   },
+   {
+    "name": "crowd5",
+    "circle": "-935.0,-1850.0,2.2",
+    "latency_ms": 250,
+    "jitter_ms": 80,
+    "loss": 0.2,
+    "seed": 5
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 30,
+   "shot": "s30"
+  },
+  {
+   "at": 60,
+   "shot": "s60"
+  }
+ ]
+}

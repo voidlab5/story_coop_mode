@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.68-c990.dll"
+ ],
+ "id": "c93-69-play",
+ "max_seconds": 2400,
+ "world_seconds": 2000,
+ "screenshot_every": 0,
+ "about": "Second take of the hand-played recording (the tester ran out of time in c93-68-play). A123: a session the tester plays by hand in game 1 (left window) while the recorder (record.rs) logs what the title changes: his outfit (hat, glasses, mask on/off/up/down), stance (crouch), objects within 14 m (broken, fragment health, looted, looter, pickups: glass counters, valuables, stash bags), vehicle alarms. Game 2 (right) stands next to him and records what it shows of him. F4 in game 1 is the marker: MARK n in the log and a screenshot of both games. Up to 33 minutes; ends when a game window is closed.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52880",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.68-c989",
+  "port": 52880,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "7A65762747EBE0788EE59288077529511CC9C1E43C074905B524265EC2AA8817",
+   "revived-bot.exe": "CE8987A70A034CDF623F1E6DEFCEC78B7BBF6AC3BE47A4C81680B68FE009422A"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

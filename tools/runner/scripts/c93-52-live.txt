@@ -1,0 +1,4 @@
+on a0 shot start
+on f4 shot follower
+on h5 shot shots
+on end shot end

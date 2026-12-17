@@ -1,0 +1,104 @@
+{
+ "id": "a85-02-ui-blips",
+ "about": "A85 (A-3) 0.0.43-a85, retry of a85-01 (its path bots had no path file in revived-0.0.41-rel): circle bots near (6 m), 45 m and 180 m from the boat-save spawn. Look at: tag style, session bar, minimap blips (BLIP_STYLE_BUDDY + FRIENDLY), pause menu/map.",
+ "console": "series-s",
+ "max_seconds": 260,
+ "world_seconds": 78,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\0009000000000001.zip",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.43-a85.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52746",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_GAME_THREAD": "0"
+ },
+ "bot": {
+  "bin": "revived-0.0.41-rel",
+  "port": 52746,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "7212EA7CA87BA37AFFB07C31FC867E621ECA59D03D8AAEFE9BCCD84DA56D5733",
+   "revived-bot.exe": "F4D96476A950F859CCA63B67B0B7D2C3901893D1B323F0F94BE87E9F8759884D"
+  },
+  "bots": [
+   {
+    "name": "synthiiil",
+    "circle": "-2349.0,-5516.0,6.0"
+   },
+   {
+    "name": "TomixhdXx",
+    "circle": "-2315.0,-5495.0,6.0"
+   },
+   {
+    "name": "Zigzag",
+    "circle": "-2200.0,-5420.0,6.0"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 25,
+   "shot": "s25-tags-bar"
+  },
+  {
+   "at": 30,
+   "shot": "s30-tags-bar"
+  },
+  {
+   "at": 32,
+   "mouse_dx": 900,
+   "mouse_dy": 0
+  },
+  {
+   "at": 36,
+   "shot": "s36-edge"
+  },
+  {
+   "at": 38,
+   "mouse_dx": 900,
+   "mouse_dy": 0
+  },
+  {
+   "at": 42,
+   "shot": "s42-back"
+  },
+  {
+   "at": 48,
+   "key": "0x1B",
+   "hold": 0.2
+  },
+  {
+   "at": 51,
+   "key": "0x0D",
+   "hold": 0.2
+  },
+  {
+   "at": 56,
+   "shot": "s56-map"
+  },
+  {
+   "at": 60,
+   "shot": "s60-map"
+  },
+  {
+   "at": 62,
+   "key": "0x1B",
+   "hold": 0.2
+  },
+  {
+   "at": 64,
+   "key": "0x1B",
+   "hold": 0.2
+  },
+  {
+   "at": 69,
+   "shot": "s69-after"
+  }
+ ]
+}

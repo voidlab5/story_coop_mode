@@ -1,0 +1,47 @@
+{
+ "console": "series-s",
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.63-c972.dll"
+ ],
+ "id": "c93-49-live",
+ "max_seconds": 2400,
+ "world_seconds": 2000,
+ "screenshot_every": 0,
+ "about": "c972 (0.0.63): NPC copies dressed by filling the outfit directly (as the title's capture does) instead of the script add-item command, which refused 324 items in c93-48. npcs on game 2: outfits compared/exact and the worst copy's items. Police: the host gets wanted level 4 at t=30 and fires its pistol at t=75 and t=95; law lines on both games (are the police armed, do the copies hold the gun, shots). A copy that only goes limp no longer knocks the host's ped out.",
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52859",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_AMBIENT": "1",
+  "REVIVED_AMBIENT_PEDS": "1"
+ },
+ "second": {
+  "name": "viewer",
+  "settle": 5,
+  "env": {
+   "REVIVED_GREY": "watch",
+   "REVIVED_TEST_WATCH": "choccy@0-99999"
+  }
+ },
+ "bot": {
+  "bin": "revived-0.0.63-c972",
+  "port": 52859,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "E9E5C7E59FCEC662E628A01F0C2AD3A2EFF7B636390001EC082A1198CB5E0CF5",
+   "revived-bot.exe": "A161D61902DBB48A1DA127855816015BF8896BEF674308819F53EC7851A6AD5E"
+  },
+  "bots": [
+   {
+    "name": "idle",
+    "circle": "-900.0,-1800.0,2.2"
+   }
+  ],
+  "ambient": true
+ },
+ "actions": []
+}

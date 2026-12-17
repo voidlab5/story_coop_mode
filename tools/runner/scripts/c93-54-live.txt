@@ -1,0 +1,7 @@
+on a0 shot start
+on s5 shot swapped
+on p2 fire f1 6 second
+on p4 shot police
+on p6 fire f2 6 second
+on p8 shot police2
+on end shot end

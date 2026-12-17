@@ -1,0 +1,4 @@
+ready viewer
+wait 3
+record on
+report a0

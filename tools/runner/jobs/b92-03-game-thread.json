@@ -1,0 +1,48 @@
+{
+  "id": "b92-03-game-thread",
+  "about": "B92 game-thread tick step 1: revived.dll 0.0.10 with REVIVED_GAME_THREAD=1 entry-hooks look_pull (callhook port; prologue checked) with a routine that only counts calls and notes the thread. Is it once per frame on one game thread? Puppets off.",
+  "console": "series-s",
+  "max_seconds": 1500,
+  "world_seconds": 60,
+  "screenshot_every": 30,
+  "saves_from": "C:\\Users\\<user>\\Downloads\\0009000000000001.zip",
+  "mods": [
+    "revived-probe-0.0.3.dll",
+    "revived-0.0.10.dll"
+  ],
+  "env": {
+    "REVIVED_SERVER": "127.0.0.1:7777",
+    "REVIVED_NAME": "choccy",
+    "REVIVED_GAME_THREAD": "1"
+  },
+  "bot": {
+    "bin": "revived-0.0.1",
+    "port": 7777,
+    "bots_at": "start",
+    "sha256": {
+      "revived-server.exe": "48DFB31EC96D72B9D73BC9D1D517FE4EAB6728C39CF4677F8E09A7C9821BB506",
+      "revived-bot.exe": "E3D2CC1FD011E78A09651E54058D1C3F99CA04C33B63634414F4E7B4EAC3A347"
+    },
+    "bots": [
+      {
+        "name": "bot1",
+        "path": "paths\\boat-walk-1.txt"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "at": 20,
+      "shot": "gt-20"
+    },
+    {
+      "at": 30,
+      "mouse_dx": 400,
+      "mouse_dy": 0
+    },
+    {
+      "at": 40,
+      "shot": "gt-40"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+ "id": "a85-03-slim-ui",
+ "about": "A85 (A-3) 0.0.44-a85b: slim tags, small top bar (players only until set_session is wired), blip grace. Pause map: Esc, then Enter; then P.",
+ "console": "series-s",
+ "max_seconds": 280,
+ "world_seconds": 85,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\0009000000000001.zip",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.44-a85b.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52747",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_GAME_THREAD": "0"
+ },
+ "bot": {
+  "bin": "revived-0.0.41-rel",
+  "port": 52747,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "7212EA7CA87BA37AFFB07C31FC867E621ECA59D03D8AAEFE9BCCD84DA56D5733",
+   "revived-bot.exe": "F4D96476A950F859CCA63B67B0B7D2C3901893D1B323F0F94BE87E9F8759884D"
+  },
+  "bots": [
+   {
+    "name": "synthiiil",
+    "circle": "-2349.0,-5516.0,6.0"
+   },
+   {
+    "name": "TomixhdXx",
+    "circle": "-2315.0,-5495.0,6.0"
+   },
+   {
+    "name": "Zigzag",
+    "circle": "-2200.0,-5420.0,6.0"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 25,
+   "shot": "s25-tags-bar"
+  },
+  {
+   "at": 30,
+   "shot": "s30-tags-bar"
+  },
+  {
+   "at": 32,
+   "mouse_dx": 900,
+   "mouse_dy": 0
+  },
+  {
+   "at": 36,
+   "shot": "s36-edge"
+  },
+  {
+   "at": 38,
+   "mouse_dx": 900,
+   "mouse_dy": 0
+  },
+  {
+   "at": 42,
+   "shot": "s42-back"
+  },
+  {
+   "at": 48,
+   "key": "0x1B",
+   "hold": 0.1
+  },
+  {
+   "at": 50,
+   "shot": "s50-pause"
+  },
+  {
+   "at": 52,
+   "key": "0x0D",
+   "hold": 0.1
+  },
+  {
+   "at": 56,
+   "shot": "s56-map"
+  },
+  {
+   "at": 59,
+   "shot": "s59-map"
+  },
+  {
+   "at": 61,
+   "key": "0x1B",
+   "hold": 0.1
+  },
+  {
+   "at": 63,
+   "key": "0x1B",
+   "hold": 0.1
+  },
+  {
+   "at": 66,
+   "shot": "s66-back"
+  },
+  {
+   "at": 69,
+   "key": "P",
+   "hold": 0.1
+  },
+  {
+   "at": 73,
+   "shot": "s73-p"
+  },
+  {
+   "at": 76,
+   "key": "0x1B",
+   "hold": 0.1
+  },
+  {
+   "at": 80,
+   "shot": "s80-end"
+  }
+ ]
+}

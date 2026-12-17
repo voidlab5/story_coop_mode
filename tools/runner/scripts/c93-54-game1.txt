@@ -1,0 +1,79 @@
+ready viewer
+wait 3
+align 20
+report a0
+world a0
+until 12
+leave_car
+until 25
+cloth a1
+world a1
+until 38
+world b0
+until 42
+world s1
+until 44
+world s2
+until 47
+world s3
+until 52
+world s4
+until 60
+world s5
+npcs s5
+vlook s5
+cloth s5 copies
+report s5
+until 75
+law p1 copies
+combat p1
+world p1
+report p1
+until 90
+law p2 copies
+combat p2
+world p2
+report p2
+until 100
+law p3 copies
+combat p3
+world p3
+report p3
+until 110
+law p4 copies
+combat p4
+world p4
+report p4
+until 120
+law p5 copies
+combat p5
+world p5
+report p5
+until 130
+law p6 copies
+combat p6
+world p6
+report p6
+until 140
+law p7 copies
+combat p7
+world p7
+report p7
+until 150
+law p8 copies
+combat p8
+world p8
+report p8
+until 160
+law p9 copies
+combat p9
+world p9
+report p9
+until 170
+law p10 copies
+combat p10
+world p10
+npcs end
+cloth end copies
+vlook end
+report end

@@ -1,0 +1,75 @@
+{
+ "id": "a92-01-aim",
+ "about": "A92 grey area 'aim task' (DLL revived-0.0.49-a92grey, sha256 474e471b...9c06): REVIVED_GREY=aim. From 14 s the gunner body gets TASK_GO_TO_COORD_WHILE_AIMING_AT_COORD (0xC7A4753FEECEA54C; go-to = its path goal, aim point = us) instead of the nav task; from 45 s it stands and aims. Shots before (s010) and during show whether the pistol is raised at us.",
+ "console": "series-s",
+ "max_seconds": 315,
+ "world_seconds": 75,
+ "screenshot_every": 0,
+ "saves_from": "C:\\Users\\<user>\\Downloads\\revived\\saves\\vice city cpt3",
+ "mods": [
+  "revived-probe-0.0.3.dll",
+  "revived-0.0.49-a92grey.dll"
+ ],
+ "env": {
+  "REVIVED_SERVER": "127.0.0.1:52771",
+  "REVIVED_NAME": "choccy",
+  "REVIVED_PUPPETS": "1",
+  "REVIVED_OVERLAY": "0",
+  "REVIVED_DEDICATED": "1",
+  "REVIVED_GREY": "aim"
+ },
+ "bot": {
+  "bin": "revived-0.0.49-a90",
+  "port": 52771,
+  "bots_at": "world",
+  "sha256": {
+   "revived-server.exe": "A76664D3A0378799F2EAF412188AA858E582D7498C8BB80F183D084F25655192",
+   "revived-bot.exe": "15D819590B79DC484D1F27709BF031EA59FB346D083CA4054B89E0FD47E54510"
+  },
+  "bots": [
+   {
+    "name": "gunner",
+    "circle": "-946.0,-1846.0,2.2",
+    "weapon": "7f0243fe"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "at": 10,
+   "shot": "s010"
+  },
+  {
+   "at": 20,
+   "shot": "s020"
+  },
+  {
+   "at": 26,
+   "shot": "s026"
+  },
+  {
+   "at": 32,
+   "shot": "s032"
+  },
+  {
+   "at": 40,
+   "shot": "s040"
+  },
+  {
+   "at": 50,
+   "shot": "s050"
+  },
+  {
+   "at": 56,
+   "shot": "s056"
+  },
+  {
+   "at": 62,
+   "shot": "s062"
+  },
+  {
+   "at": 70,
+   "shot": "s070"
+  }
+ ]
+}
