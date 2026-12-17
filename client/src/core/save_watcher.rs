@@ -27,26 +27,40 @@ use revived_net::proto::{coop_flags, hex32, safe_entry_name, sha256};
 const USER_DIR: &str = "0009000000000001";
 const TITLE_ID: &str = "7952987A";
 
-/// Derives `<larp-root>\data\7952987A\saves\0009000000000001` from `larp.exe`'s path
-/// (`<larp-root>\bin\larp.exe` or `<larp-root>\larp.exe`), or returns `REVIVED_SAVE_DIR`.
-pub fn detect_save_dir(larp_exe: &str) -> Option<PathBuf> {
+/// Derives `<data>\7952987A\saves\0009000000000001` across all supported runtimes:
+/// 1. `REVIVED_SAVE_DIR` (explicit override from launcher/scripts),
+/// 2. `LARP_DATA_DIR` (used by VODKA, Nerr, Bandaid, larp-more-better, and LarpCity custom data dirs),
+/// 3. `<exe-dir>\..\data\7952987A\saves\0009000000000001` (`bin\larp.exe`, `bin\larp-znver5.exe`,
+///    `runtime\bin\larp.exe`, `bin\bandaid.exe`),
+/// 4. `<exe-dir>\data\7952987A\saves\0009000000000001` (`vodka.exe`, root `bandaid.exe`),
+/// 5. `%LOCALAPPDATA%\larp\data\7952987A\saves\0009000000000001` (Bandaid default).
+pub fn detect_save_dir(runtime_exe: &str) -> Option<PathBuf> {
     if let Ok(explicit) = std::env::var("REVIVED_SAVE_DIR") {
         let p = PathBuf::from(explicit.trim());
         if !p.as_os_str().is_empty() {
             return Some(p);
         }
     }
-    let exe_dir = Path::new(larp_exe).parent()?;
-    let candidates = [
-        exe_dir.parent().map(|r| r.join("data").join(TITLE_ID).join("saves").join(USER_DIR)),
-        Some(exe_dir.join("data").join(TITLE_ID).join("saves").join(USER_DIR)),
-    ];
-    for c in candidates.into_iter().flatten() {
-        if c.is_dir() {
-            return Some(c);
+    let save_sub = |data_root: PathBuf| data_root.join(TITLE_ID).join("saves").join(USER_DIR);
+    if let Ok(data_dir) = std::env::var("LARP_DATA_DIR") {
+        let trimmed = data_dir.trim();
+        if !trimmed.is_empty() {
+            return Some(save_sub(PathBuf::from(trimmed)));
         }
     }
-    exe_dir.parent().map(|r| r.join("data").join(TITLE_ID).join("saves").join(USER_DIR))
+    let exe_dir = Path::new(runtime_exe).parent()?;
+    let mut candidates = Vec::new();
+    if let Some(parent) = exe_dir.parent() {
+        candidates.push(save_sub(parent.join("data")));
+    }
+    candidates.push(save_sub(exe_dir.join("data")));
+    if let Some(local) = std::env::var_os("LOCALAPPDATA") {
+        candidates.push(save_sub(PathBuf::from(local).join("larp").join("data")));
+    }
+    if let Some(found) = candidates.iter().find(|c| c.is_dir()) {
+        return Some(found.clone());
+    }
+    candidates.into_iter().next()
 }
 
 fn is_story_host() -> bool {

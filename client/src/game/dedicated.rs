@@ -309,8 +309,9 @@ pub fn install(base: usize) -> Result<(), String> {
     }
 }
 
-/// Larp rewrites the thread-local load in this function to its per-register
-/// adapter. Verify the full untouched prefix, call site and target shape.
+/// Larp (and its forks: VODKA, larp-more-better, Nerr, Bandaid) rewrites the thread-local
+/// load in `LOCK_ENTER` (`mov rax, gs:[0x58]`) to its per-register adapter thunk (`call rel32; nop4`).
+/// Verify the full untouched prefix, call site, and target thunk shape (both disp32 and disp8 `lea`).
 fn translated_lock(base: usize, site: viper_rt::layout::Site) -> bool {
     if site != g::LOCK_ENTER {
         return false;
@@ -328,9 +329,17 @@ fn translated_lock(base: usize, site: viper_rt::layout::Site) -> bool {
     let delta = i32::from_le_bytes(code[i + 1..i + 5].try_into().unwrap());
     let target = (at + i + 5).wrapping_add_signed(delta as isize);
     let mut thunk = [0; 17];
-    super::mem::read_into(target, &mut thunk)
-        && thunk[..12] == [0x65, 0x48, 0x8b, 4, 0x25, 0x58, 0, 0, 0, 0x48, 0x8d, 0x80]
-        && thunk[16] == 0xc3
+    if !super::mem::read_into(target, &mut thunk) {
+        return false;
+    }
+    // `mov rax, gs:[0x58]` = `65 48 8b 04 25 58 00 00 00`
+    let load_rax = [0x65, 0x48, 0x8b, 0x04, 0x25, 0x58, 0, 0, 0];
+    if thunk[..9] != load_rax {
+        return false;
+    }
+    // `lea rax, [rax + disp32]; ret` (17 bytes) or `lea rax, [rax + disp8]; ret` (14 bytes).
+    (thunk[9..12] == [0x48, 0x8d, 0x80] && thunk[16] == 0xc3)
+        || (thunk[9..12] == [0x48, 0x8d, 0x40] && thunk[13] == 0xc3)
 }
 
 /// Death announcer on screen; `REVIVED_DEATH_ALERTS=0` turns it off.

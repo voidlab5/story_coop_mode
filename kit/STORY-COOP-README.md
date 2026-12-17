@@ -1,13 +1,23 @@
 # GTA VI Online Story Mode Co-op (Jason & Lucia)
 
-Built on **ReVIved-MP** for **LarpCity v1.4-rc.1** (`game_scarlett_master.exe` Xbox Series `1.0.2.1`), tailored for 2-player online Story Mode co-op with independent cameras, automatic **Jason + Lucia** protagonist roles, and a **shared savegame**.
+Built on **ReVIved-MP** for GTA VI (`game_scarlett_master.exe`, Xbox Series `1.0.2.1`) across **LarpCity**, **`larp-more-better`**, **VODKA**, **Nerr**, and **Bandaid**, tailored for 2-player online Story Mode co-op with independent cameras, automatic **Jason + Lucia** protagonist roles, and a **shared savegame**.
+
+## Supported Runtimes (`0.9.5`)
+Point the launcher's **Settings** tab (or the CLI script) at your runtime folder — it auto-detects:
+- **LarpCity (`larp`)**: `bin\larp.exe`, mods in `mods\`, saves in `data\` (or `options.ini` `data_dir`).
+- **`larp-more-better`**: `bin\larp.exe` / `bin\larp-znver5.exe`, mods in `mods\`, saves in `data\` (or `options.ini` `data_dir`).
+- **VODKA**: `vodka.exe`, reads `launcher-config.json` (portable or `%APPDATA%\app.skuza.vodka\`), mods in `mods\`.
+- **Nerr**: `runtime\bin\larp.exe`, mods in `runtime\mods\`, saves in `runtime\data\` (or `runtime\data-dir.txt`).
+- **Bandaid**: `bin\bandaid.exe` / `bandaid.exe` / `target\release\bandaid.exe`, loads `mods\story-coop.dll` via `LARP_MFG_UNLOCKER_DLL`, saves in `options.ini` `data_dir` or `%LOCALAPPDATA%\larp\data`.
+
+Host and Friend do not need to use the same runtime fork — e.g., Host on LarpCity can play with Friend on VODKA, Nerr, `larp-more-better`, or Bandaid.
 
 ## Shared Savegame
-Pick any of your LarpCity save slots (or an existing co-op campaign `.zip`) in the launcher's **Saves** tab — the launcher packages it into `shared-save\current.zip` automatically.
-- Both you and your friend keep your own personal saves untouched — the launchers back up your personal saves to `Larp\save-backups\personal-*\` before activating Story Co-op, and **`Restore-Personal-Saves.cmd`** switches you back anytime.
+Pick any of your personal save slots (or an existing co-op campaign `.zip`) in the launcher's **Saves** tab — the launcher packages it into `shared-save\current.zip` automatically.
+- Both you and your friend keep your own personal saves untouched — the launchers back up your personal saves to `<runtime>\save-backups\personal-*\` before activating Story Co-op, and **`Restore-Personal-Saves.cmd`** (or the Saves tab button) switches you back anytime.
 - Your personal graphics/audio/control settings (`SettingsProfileSettings`) stay on your own PC: they are not part of the shared save.
-- If LarpCity holds a newer save than the shared one (the game was closed right after saving, or you played alone meanwhile), **Host & Play** asks which of the two goes on. The other one is kept in `shared-save\backups\`.
-- A save that a later launch or restore replaces is kept too (`Larp\save-backups\previous-*\`, the last 5). Close LarpCity before launching or restoring: with the save folder in use, nothing is changed.
+- If your runtime holds a newer save than the shared one (the game was closed right after saving, or you played alone meanwhile), **Host & Play** asks which of the two goes on. The other one is kept in `shared-save\backups\`.
+- A save that a later launch or restore replaces is kept too (`<runtime>\save-backups\previous-*\`, the last 5). Close the game before launching or restoring: with the save folder in use, nothing is changed.
 
 ## Quick Start
 
@@ -29,14 +39,14 @@ Port forwarding sends everything unencrypted, the session password included: any
 4. Share your IP (click **Copy** in the right-hand Quick Stats panel, or send your Public IP if port-forwarded).
 
 ### 3. Friend PC (Lucia by default)
-1. Send your friend **`StoryCoop-Friend-Kit.zip`** (inside `dist/`).
+1. Send your friend **`StoryCoop-Friend-Kit-v0.9.5.zip`**.
 2. They extract it and double-click **`StoryCoop-Launcher.exe`** (or CLI fallback `Join-StoryCoop.cmd`).
-3. In the **Settings** tab they confirm their LarpCity folder, then on the **Join** tab they enter your Host IP and click **Check Host** -> **Download Save & Join**.
+3. In the **Settings** tab they confirm their runtime folder (LarpCity, `larp-more-better`, VODKA, Nerr, or Bandaid), then on the **Join** tab they enter your Host IP and click **Check Host** -> **Download Save & Join**.
 4. The launcher automatically:
    - Downloads your exact latest shared save (SHA-256 verified) over TCP `7778`,
    - Backs up their personal saves safely (keeps their own `SettingsProfileSettings`),
    - Installs `story-coop.dll`, and
-   - Launches LarpCity connected to you!
+   - Launches the game connected to you!
 5. As soon as they load into the world, the mod automatically switches them to **Lucia**!
 
 ## In-Game Controls (F8 Menu)

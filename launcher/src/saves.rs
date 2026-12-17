@@ -12,9 +12,9 @@ use std::path::{Path, PathBuf};
 pub const TITLE_ID: &str = "7952987A";
 pub const USER: &str = "0009000000000001";
 
-/// larp's saves folder (`Larp\data\7952987A\saves`).
+/// Saves folder for any supported runtime (`<data_dir>\7952987A\saves`).
 pub fn larp_saves(larp_root: &Path) -> PathBuf {
-    larp_root.join("data").join(TITLE_ID).join("saves")
+    crate::larp::data_dir(larp_root).join(TITLE_ID).join("saves")
 }
 
 /// One save slot in a save.

@@ -22,7 +22,7 @@ use sha2::{Digest, Sha256};
 use crate::larp::{self, Console};
 use crate::saves::{self, Slot, USER};
 
-pub const COOP_VERSION: &str = "0.9.4";
+pub const COOP_VERSION: &str = "0.9.5";
 pub const MARKER_NAME: &str = ".story-coop-active";
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
@@ -949,7 +949,13 @@ pub fn restore_personal_saves(larp_root: &Path) -> io::Result<PathBuf> {
     let _ = fs::remove_file(user_save.join(MARKER_NAME));
 
     let mods_off = larp_root.join("mods-off");
-    for dir in [larp_root.join("mods"), larp_root.join("bin").join("mods")] {
+    let primary_mods = larp::mods_dir(larp_root);
+    for dir in [
+        primary_mods,
+        larp_root.join("mods"),
+        larp_root.join("bin").join("mods"),
+        larp_root.join("runtime").join("bin").join("mods"),
+    ] {
         let dll = dir.join("story-coop.dll");
         if dll.is_file() {
             let _ = fs::create_dir_all(&mods_off);
@@ -962,8 +968,9 @@ pub fn restore_personal_saves(larp_root: &Path) -> io::Result<PathBuf> {
     Ok(bak_dir)
 }
 
-/// Installs `mods\story-coop.dll` into `Larp\mods\` and moves conflicting `revived*.dll`/`revived.toml`
-/// from both `mods\` and `bin\mods\` into `mods-off\`.
+/// Installs `mods\story-coop.dll` into the detected runtime's mods folder (`mods\` for LarpCity /
+/// larp-more-better / VODKA / Bandaid, `runtime\mods\` for Nerr) and moves conflicting
+/// `revived*.dll`/`revived.toml` into `mods-off\`.
 pub fn install_story_coop_dll(kit_dir: &Path, larp_root: &Path) -> io::Result<()> {
     let src_dll = kit_dir.join("mods").join("story-coop.dll");
     if !src_dll.is_file() {
@@ -972,12 +979,13 @@ pub fn install_story_coop_dll(kit_dir: &Path, larp_root: &Path) -> io::Result<()
             format!("Missing story-coop.dll at {}", src_dll.display()),
         ));
     }
-    let mods_dir = larp_root.join("mods");
+    let mods_dir = larp::mods_dir(larp_root);
     let bin_mods = larp_root.join("bin").join("mods");
+    let rt_bin_mods = larp_root.join("runtime").join("bin").join("mods");
     let mods_off = larp_root.join("mods-off");
     fs::create_dir_all(&mods_dir)?;
 
-    for dir in [&mods_dir, &bin_mods] {
+    for dir in [&mods_dir, &bin_mods, &rt_bin_mods] {
         if let Ok(rd) = fs::read_dir(dir) {
             for e in rd.flatten() {
                 let name = e.file_name().to_string_lossy().into_owned();
@@ -993,9 +1001,13 @@ pub fn install_story_coop_dll(kit_dir: &Path, larp_root: &Path) -> io::Result<()
             }
         }
     }
-    let stale_bin = bin_mods.join("story-coop.dll");
-    if stale_bin.is_file() {
-        let _ = fs::remove_file(&stale_bin);
+    for stale_dir in [&bin_mods, &rt_bin_mods] {
+        if stale_dir != &mods_dir {
+            let stale = stale_dir.join("story-coop.dll");
+            if stale.is_file() {
+                let _ = fs::remove_file(&stale);
+            }
+        }
     }
     fs::copy(&src_dll, mods_dir.join("story-coop.dll"))?;
     Ok(())
@@ -1077,7 +1089,235 @@ pub fn spawn_server(kit_dir: &Path, toml_path: &Path) -> io::Result<Child> {
     cmd.spawn()
 }
 
-/// Launches LarpCity via `bin\launch.ps1` with all Story Co-op `REVIVED_*` env vars configured.
+/// Resolved process invocation for launching any of the 5 supported runtimes.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct LaunchSpec {
+    pub runtime: larp::RuntimeKind,
+    pub program: PathBuf,
+    pub args: Vec<String>,
+    pub cwd: PathBuf,
+    pub clear_larp_env: bool,
+    pub env: Vec<(String, String)>,
+}
+
+fn require_title_exe(check: &larp::LarpCheck) -> io::Result<PathBuf> {
+    let Some(game_dir) = &check.game_dir else {
+        let hint = match check.runtime {
+            larp::RuntimeKind::Vodka => "Set the GTA VI game folder in VODKA Launcher (launcher-config.json) or create game-dir.txt in the VODKA folder.",
+            larp::RuntimeKind::Nerr => "Set the GTA VI game folder in Nerr Launcher (runtime\\game-dir.txt).",
+            larp::RuntimeKind::Bandaid => "Run Bandaid's configure.cmd or create game-dir.txt in the Bandaid folder.",
+            larp::RuntimeKind::LarpCity | larp::RuntimeKind::LarpMoreBetter => "Run configure.cmd or create game-dir.txt in the runtime folder.",
+        };
+        return Err(io::Error::new(
+            io::ErrorKind::NotFound,
+            format!("{} game folder is not configured. {hint}", check.runtime.label()),
+        ));
+    };
+    Ok(game_dir.join(larp::GAME_EXE))
+}
+
+/// Builds the exact command, arguments, working directory, and environment for any of the 5 supported runtimes.
+pub fn build_launch_spec(
+    kit_dir: &Path,
+    larp_root: &Path,
+    server_addr: &str,
+    player_name: &str,
+    password: &str,
+    console: Console,
+    is_host: bool,
+    initial_save_rev: Option<u32>,
+) -> io::Result<LaunchSpec> {
+    let check = larp::check(larp_root);
+    let user_save = saves::larp_saves(larp_root).join(USER);
+    let log_path = check
+        .mods_dir
+        .join(if is_host { "story-coop-host.log" } else { "story-coop-friend.log" });
+    let presets = kit_dir.join("presets").join("locations.tsv");
+    let p_str = |p: &Path| p.to_string_lossy().into_owned();
+
+    let (program, args, cwd, clear_larp_env, mut env): (PathBuf, Vec<String>, PathBuf, bool, Vec<(String, String)>) =
+        match check.runtime {
+            larp::RuntimeKind::LarpCity | larp::RuntimeKind::LarpMoreBetter => {
+                let launch_ps1 = larp_root.join("bin").join("launch.ps1");
+                if launch_ps1.is_file() {
+                    let mut a = vec![
+                        "-NoProfile".into(),
+                        "-ExecutionPolicy".into(),
+                        "Bypass".into(),
+                        "-File".into(),
+                        p_str(&launch_ps1),
+                    ];
+                    if console == Console::SeriesS {
+                        a.push("-SeriesS".into());
+                    }
+                    (PathBuf::from("powershell.exe"), a, larp_root.to_path_buf(), false, Vec::new())
+                } else if larp_root.join(console.script()).is_file() {
+                    (
+                        PathBuf::from("cmd.exe"),
+                        vec!["/C".into(), console.script().into()],
+                        larp_root.to_path_buf(),
+                        false,
+                        Vec::new(),
+                    )
+                } else {
+                    let title = require_title_exe(&check)?;
+                    let mut a = vec!["run".into(), p_str(&title), "--execute".into()];
+                    if console == Console::SeriesS {
+                        a.extend(["--console".into(), "series-s".into()]);
+                    }
+                    if let Some(sb) = larp::read_ini_key(larp_root, "stream_budget") {
+                        if !sb.eq_ignore_ascii_case("default") {
+                            a.extend(["--stream-budget".into(), sb]);
+                        }
+                    }
+                    a.extend(["--".into(), "-skipToIIS".into()]);
+                    let mut e = vec![
+                        ("LARP_DATA_DIR".into(), p_str(&check.data_dir)),
+                        ("LARP_CACHE_DIR".into(), p_str(&check.cache_dir)),
+                        ("LARP_MODS_DIR".into(), p_str(&check.mods_dir)),
+                        (
+                            "LARP_FRAME_RATE".into(),
+                            larp::read_ini_key(larp_root, "frame_rate").unwrap_or_else(|| "60".into()),
+                        ),
+                    ];
+                    let bin = larp_root.join("bin");
+                    if bin.join("dlss").is_dir() {
+                        e.push(("LARP_DLSS_PATH".into(), p_str(&bin.join("dlss"))));
+                    }
+                    if bin.join("fsr").is_dir() {
+                        e.push(("LARP_FSR_PATH".into(), p_str(&bin.join("fsr"))));
+                    }
+                    (check.exe.clone(), a, larp_root.to_path_buf(), true, e)
+                }
+            }
+            larp::RuntimeKind::Vodka => {
+                let title = require_title_exe(&check)?;
+                let console_arg = if console == Console::SeriesS { "series-s" } else { "series-x" };
+                let a = vec![
+                    "run".into(),
+                    p_str(&title),
+                    "--execute".into(),
+                    "--console".into(),
+                    console_arg.into(),
+                    "--".into(),
+                    "-skipToIIS".into(),
+                ];
+                let e = vec![
+                    ("LARP_DATA_DIR".into(), p_str(&check.data_dir)),
+                    ("LARP_CACHE_DIR".into(), p_str(&check.cache_dir)),
+                    ("LARP_MODS_DIR".into(), p_str(&check.mods_dir)),
+                ];
+                (check.exe.clone(), a, larp_root.to_path_buf(), true, e)
+            }
+            larp::RuntimeKind::Nerr => {
+                let title = require_title_exe(&check)?;
+                let rt = larp_root.join("runtime");
+                let mut a = vec!["run".into(), p_str(&title), "--execute".into()];
+                if console == Console::SeriesS {
+                    a.extend(["--console".into(), "series-s".into()]);
+                }
+                a.extend(["--".into(), "-skipToIIS".into()]);
+                let mut e = vec![
+                    ("LARP_DATA_DIR".into(), p_str(&check.data_dir)),
+                    ("LARP_CACHE_DIR".into(), p_str(&check.cache_dir)),
+                    ("LARP_MODS_DIR".into(), p_str(&check.mods_dir)),
+                    ("LARP_DS_TRIGGERS".into(), "1".into()),
+                    ("LARP_PROMPTS".into(), "auto".into()),
+                    ("LARP_TRAINER".into(), "1".into()),
+                ];
+                let bin = rt.join("bin");
+                if bin.join("dlss").is_dir() {
+                    e.push(("LARP_DLSS_PATH".into(), p_str(&bin.join("dlss"))));
+                }
+                if bin.join("fsr").is_dir() {
+                    e.push(("LARP_FSR_PATH".into(), p_str(&bin.join("fsr"))));
+                }
+                (check.exe.clone(), a, rt, true, e)
+            }
+            larp::RuntimeKind::Bandaid => {
+                // Bandaid's scripts\launch.ps1 clears every LARP_* env var and has no mods\ loader.
+                // Launch bandaid.exe directly with Bandaid's default switches + options.ini +
+                // LARP_MFG_UNLOCKER_DLL pointing at story-coop.dll.
+                let title = require_title_exe(&check)?;
+                let mut a = vec!["run".into(), p_str(&title), "--execute".into()];
+                if console == Console::SeriesS {
+                    a.extend(["--console".into(), "series-s".into()]);
+                }
+                if let Some(sb) = larp::read_ini_key(larp_root, "stream_budget") {
+                    if !sb.eq_ignore_ascii_case("default") {
+                        a.extend(["--stream-budget".into(), sb]);
+                    }
+                }
+                a.extend(["--".into(), "-skipToIIS".into()]);
+
+                let frame_rate = larp::read_ini_key(larp_root, "frame_rate").unwrap_or_else(|| "60".into());
+                let mut e = vec![
+                    ("LARP_CACHE_DIR".into(), p_str(&check.cache_dir)),
+                    ("LARP_DATA_DIR".into(), p_str(&check.data_dir)),
+                    ("LARP_FRAME_RATE".into(), frame_rate),
+                    ("LARP_DS_TRIGGERS".into(), "1".into()),
+                    ("LARP_PROMPTS".into(), "auto".into()),
+                    ("LARP_TRAINER".into(), "1".into()),
+                    ("LARP_MFG_UNLOCKER_DLL".into(), p_str(&check.mods_dir.join("story-coop.dll"))),
+                ];
+                if let Some(dlss) = larp::read_ini_path(larp_root, "dlss_dir")
+                    .or_else(|| larp_root.join("bin").join("dlss").is_dir().then(|| larp_root.join("bin").join("dlss")))
+                {
+                    e.push(("LARP_DLSS_PATH".into(), p_str(&dlss)));
+                }
+                if let Some(fsr) = larp::read_ini_path(larp_root, "fsr_dir")
+                    .or_else(|| larp_root.join("bin").join("fsr").is_dir().then(|| larp_root.join("bin").join("fsr")))
+                {
+                    e.push(("LARP_FSR_PATH".into(), p_str(&fsr)));
+                }
+                for (ini_k, env_k) in [
+                    ("resolution", "LARP_RESOLUTION"),
+                    ("display_mode", "LARP_DISPLAY_MODE"),
+                    ("monitor", "LARP_MONITOR"),
+                    ("warm_up", "LARP_WARM_UP"),
+                ] {
+                    if let Some(v) = larp::read_ini_key(larp_root, ini_k) {
+                        if !v.eq_ignore_ascii_case("default") {
+                            e.push((env_k.into(), v));
+                        }
+                    }
+                }
+                (check.exe.clone(), a, larp_root.to_path_buf(), true, e)
+            }
+        };
+
+    env.extend([
+        ("REVIVED_SERVER".into(), server_addr.to_string()),
+        ("REVIVED_NAME".into(), player_name.to_string()),
+        ("REVIVED_PASSWORD".into(), password.to_string()),
+        ("REVIVED_ENABLED".into(), "1".into()),
+        ("REVIVED_PUPPETS".into(), "1".into()),
+        ("REVIVED_DEDICATED".into(), "1".into()),
+        ("REVIVED_OVERLAY".into(), "0".into()),
+        ("REVIVED_GAME_THREAD".into(), "0".into()),
+        ("REVIVED_AMBIENT".into(), "1".into()),
+        ("REVIVED_AMBIENT_PEDS".into(), "1".into()),
+        ("REVIVED_SAVE_DIR".into(), p_str(&user_save)),
+        ("REVIVED_LOG".into(), p_str(&log_path)),
+    ]);
+    if let Some(rev) = initial_save_rev {
+        env.push(("REVIVED_INITIAL_SAVE_REV".into(), rev.to_string()));
+    }
+    if presets.is_file() {
+        env.push(("REVIVED_PRESETS".into(), p_str(&presets)));
+    }
+
+    Ok(LaunchSpec {
+        runtime: check.runtime,
+        program,
+        args,
+        cwd,
+        clear_larp_env,
+        env,
+    })
+}
+
+/// Launches the detected runtime (LarpCity, larp-more-better, VODKA, Nerr, or Bandaid) with all Story Co-op env vars.
 pub fn launch_larp(
     kit_dir: &Path,
     larp_root: &Path,
@@ -1088,45 +1328,32 @@ pub fn launch_larp(
     is_host: bool,
     initial_save_rev: Option<u32>,
 ) -> io::Result<Child> {
-    let user_save = saves::larp_saves(larp_root).join(USER);
-    let log_path = larp_root
-        .join("mods")
-        .join(if is_host { "story-coop-host.log" } else { "story-coop-friend.log" });
-    let presets = kit_dir.join("presets").join("locations.tsv");
-    let launch_ps1 = larp_root.join("bin").join("launch.ps1");
-
-    let mut cmd = if launch_ps1.is_file() {
-        let mut c = Command::new("powershell.exe");
-        c.args(["-NoProfile", "-ExecutionPolicy", "Bypass", "-File"]);
-        c.arg(&launch_ps1);
-        if console == Console::SeriesS {
-            c.arg("-SeriesS");
-        }
-        c
-    } else {
-        let mut c = Command::new("cmd.exe");
-        c.args(["/C", console.script()]);
-        c
-    };
-
-    cmd.current_dir(larp_root)
-        .env("REVIVED_SERVER", server_addr)
-        .env("REVIVED_NAME", player_name)
-        .env("REVIVED_PASSWORD", password)
-        .env("REVIVED_ENABLED", "1")
-        .env("REVIVED_PUPPETS", "1")
-        .env("REVIVED_DEDICATED", "1")
-        .env("REVIVED_OVERLAY", "0")
-        .env("REVIVED_GAME_THREAD", "0")
-        .env("REVIVED_AMBIENT", "1")
-        .env("REVIVED_AMBIENT_PEDS", "1")
-        .env("REVIVED_SAVE_DIR", &user_save)
-        .env("REVIVED_LOG", &log_path);
-    if let Some(rev) = initial_save_rev {
-        cmd.env("REVIVED_INITIAL_SAVE_REV", rev.to_string());
+    let check = larp::check(larp_root);
+    let spec = build_launch_spec(
+        kit_dir,
+        larp_root,
+        server_addr,
+        player_name,
+        password,
+        console,
+        is_host,
+        initial_save_rev,
+    )?;
+    if spec.clear_larp_env {
+        let _ = fs::create_dir_all(&check.data_dir);
+        let _ = fs::create_dir_all(&check.cache_dir);
     }
-    if presets.is_file() {
-        cmd.env("REVIVED_PRESETS", &presets);
+    let mut cmd = Command::new(&spec.program);
+    if spec.clear_larp_env {
+        for (k, _) in std::env::vars_os().filter_map(|(k, v)| Some((k.into_string().ok()?, v))) {
+            if k.to_ascii_uppercase().starts_with("LARP_") {
+                cmd.env_remove(k);
+            }
+        }
+    }
+    cmd.args(&spec.args).current_dir(&spec.cwd);
+    for (k, v) in &spec.env {
+        cmd.env(k, v);
     }
     cmd.spawn()
 }
@@ -1487,5 +1714,92 @@ mod tests {
         let raw = fs::read(&path).unwrap();
         assert!(!raw.starts_with(&[0xEF, 0xBB, 0xBF]), "must not write UTF-8 BOM");
         assert!(String::from_utf8(raw).unwrap().starts_with("port = 7777"));
+    }
+
+    #[test]
+    fn multi_runtime_install_and_launch_specs() {
+        let tmp = tempfile::tempdir().unwrap();
+        let kit = tmp.path().join("kit");
+        fs::create_dir_all(kit.join("mods")).unwrap();
+        fs::write(kit.join("mods/story-coop.dll"), b"DLL").unwrap();
+        let game = tmp.path().join("GTA6");
+        fs::create_dir_all(&game).unwrap();
+        fs::write(game.join(larp::GAME_EXE), b"MZ").unwrap();
+
+        let env_val = |spec: &LaunchSpec, key: &str| -> Option<String> {
+            spec.env.iter().find(|(k, _)| k == key).map(|(_, v)| v.clone())
+        };
+
+        // 1. LarpCity via launch.ps1
+        let lc = tmp.path().join("larpcity");
+        fs::create_dir_all(lc.join("bin")).unwrap();
+        fs::write(lc.join("bin/larp.exe"), b"MZ").unwrap();
+        fs::write(lc.join("bin/launch.ps1"), b"#").unwrap();
+        fs::write(lc.join("series-s.cmd"), b"@").unwrap();
+        install_story_coop_dll(&kit, &lc).unwrap();
+        assert!(lc.join("mods/story-coop.dll").is_file());
+        let s = build_launch_spec(&kit, &lc, "127.0.0.1:7777", "Jason", "", Console::SeriesS, true, None).unwrap();
+        assert_eq!(s.runtime, larp::RuntimeKind::LarpCity);
+        assert_eq!(s.program, PathBuf::from("powershell.exe"));
+        assert!(s.args.contains(&"-SeriesS".to_string()));
+
+        // 2. larp-more-better direct exe (without launch.ps1)
+        let lmb = tmp.path().join("lmb");
+        fs::create_dir_all(lmb.join("bin")).unwrap();
+        fs::write(lmb.join("bin/larp-znver5.exe"), b"MZ").unwrap();
+        larp::write_game_dir(&lmb, &game).unwrap();
+        install_story_coop_dll(&kit, &lmb).unwrap();
+        assert!(lmb.join("mods/story-coop.dll").is_file());
+        let s = build_launch_spec(&kit, &lmb, "127.0.0.1:7777", "Jason", "", Console::SeriesX, true, None).unwrap();
+        assert_eq!(s.runtime, larp::RuntimeKind::LarpMoreBetter);
+        assert_eq!(s.program, lmb.join("bin").join("larp-znver5.exe"));
+        assert!(s.clear_larp_env);
+
+        // 3. VODKA
+        let vk = tmp.path().join("vodka");
+        fs::create_dir_all(&vk).unwrap();
+        fs::write(vk.join("vodka.exe"), b"MZ").unwrap();
+        let cfg = serde_json::json!({ "paths": { "game_dir": game.to_string_lossy() } });
+        fs::write(vk.join("launcher-config.json"), cfg.to_string()).unwrap();
+        install_story_coop_dll(&kit, &vk).unwrap();
+        assert!(vk.join("mods").join("story-coop.dll").is_file());
+        let s = build_launch_spec(&kit, &vk, "1.2.3.4:7777", "Lucia", "pw", Console::SeriesS, false, Some(3)).unwrap();
+        assert_eq!(s.runtime, larp::RuntimeKind::Vodka);
+        assert_eq!(s.program, vk.join("vodka.exe"));
+        assert!(s.args.windows(2).any(|w| w == ["--console", "series-s"]));
+        assert_eq!(env_val(&s, "LARP_MODS_DIR"), Some(vk.join("mods").to_string_lossy().into_owned()));
+        assert_eq!(env_val(&s, "REVIVED_INITIAL_SAVE_REV"), Some("3".into()));
+
+        // 4. Nerr
+        let nr = tmp.path().join("nerr");
+        fs::create_dir_all(nr.join("runtime").join("bin")).unwrap();
+        fs::write(nr.join("runtime").join("bin").join("larp.exe"), b"MZ").unwrap();
+        larp::write_game_dir(&nr, &game).unwrap();
+        install_story_coop_dll(&kit, &nr).unwrap();
+        assert!(nr.join("runtime").join("mods").join("story-coop.dll").is_file());
+        let s = build_launch_spec(&kit, &nr, "127.0.0.1:7777", "Jason", "", Console::SeriesX, true, None).unwrap();
+        assert_eq!(s.runtime, larp::RuntimeKind::Nerr);
+        assert_eq!(s.program, nr.join("runtime").join("bin").join("larp.exe"));
+        assert_eq!(s.cwd, nr.join("runtime"));
+        assert!(env_val(&s, "REVIVED_LOG").unwrap().contains("runtime"));
+
+        // 5. Bandaid
+        let bd = tmp.path().join("bandaid");
+        fs::create_dir_all(bd.join("bin")).unwrap();
+        fs::write(bd.join("bin").join("bandaid.exe"), b"MZ").unwrap();
+        fs::write(bd.join("game-dir.txt"), format!("{}\r\n", game.join(larp::GAME_EXE).display())).unwrap();
+        fs::write(bd.join("options.ini"), "frame_rate = 40\nstream_budget = 1800\n").unwrap();
+        install_story_coop_dll(&kit, &bd).unwrap();
+        assert!(bd.join("mods").join("story-coop.dll").is_file());
+        let s = build_launch_spec(&kit, &bd, "127.0.0.1:7777", "Jason", "", Console::SeriesS, true, None).unwrap();
+        assert_eq!(s.runtime, larp::RuntimeKind::Bandaid);
+        assert_eq!(s.program, bd.join("bin").join("bandaid.exe"));
+        assert!(s.clear_larp_env);
+        assert_eq!(
+            env_val(&s, "LARP_MFG_UNLOCKER_DLL"),
+            Some(bd.join("mods").join("story-coop.dll").to_string_lossy().into_owned())
+        );
+        assert_eq!(env_val(&s, "LARP_FRAME_RATE"), Some("40".into()));
+        assert!(s.args.windows(2).any(|w| w == ["--stream-budget", "1800"]));
     }
 }

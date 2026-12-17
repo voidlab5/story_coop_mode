@@ -1,3 +1,27 @@
+# Handoff: Story Co-op 0.9.5
+
+## 0.9.5: multi-runtime support (LarpCity, larp-more-better, VODKA, Nerr, Bandaid)
+
+Built, tested, and packaged into a separate folder (`dist\multi-runtime-0.9.5\`, leaving the live 0.9.4 `dist\Host-Kit` and
+`dist\Friend-Kit` untouched). Plays with 0.9.x, and lets Host and Friend mix any of the 5 Xbox Series `1.0.2.1` runtimes.
+
+- **In-game DLL (`client/src/core/save_watcher.rs`, `client/src/game/dedicated.rs`):**
+  - `detect_save_dir` now checks `REVIVED_SAVE_DIR`, `LARP_DATA_DIR`, `<exe-dir>\..\data\...` (LarpCity / `larp-more-better` /
+    Nerr / Bandaid in `bin\`), `<exe-dir>\data\...` (VODKA / root `bandaid.exe`), and `%LOCALAPPDATA%\larp\data\...` (Bandaid default).
+  - `translated_lock` now accepts both `disp32` (`48 8d 80 <i32> c3`, 17 bytes) and `disp8` (`48 8d 40 <i8> c3`, 14 bytes)
+    TLS adapter thunks, in addition to untouched `LOCK_ENTER` bytes (covering `larp-more-better`'s `LARP_TLS_KEEP_INDEX=1`).
+- **Launcher & CLI scripts (`launcher/src/larp.rs`, `saves.rs`, `story_coop.rs`, `story_coop_main.rs`, `kit/*.ps1`):**
+  - Added `RuntimeKind` (`LarpCity`, `LarpMoreBetter`, `Vodka`, `Nerr`, `Bandaid`) with auto-detection, path normalization
+    (`root_of`), per-runtime `data_dir`/`mods_dir`/`cache_dir`/`game_dir` resolution, and process detection across
+    `larp.exe`, `larp-znver5.exe`, `vodka.exe`, and `bandaid.exe`.
+  - **LarpCity / `larp-more-better`:** launches via `bin\launch.ps1` / `series-*.cmd` or direct `exe` (supporting `bin\larp-znver5.exe` and `options.ini` `data_dir`).
+  - **VODKA:** reads portable or `%APPDATA%\app.skuza.vodka\launcher-config.json` and launches `vodka.exe run ... --console <series-x|series-s>` with `LARP_MODS_DIR`, `LARP_DATA_DIR`, `LARP_CACHE_DIR`.
+  - **Nerr:** installs `story-coop.dll` to `runtime\mods\`, reads `runtime\game-dir.txt` / `data-dir.txt` / `cache-dir.txt`, and launches `runtime\bin\larp.exe` directly with clean `LARP_*` env (never setting `LARP_MODS_DISABLE`).
+  - **Bandaid:** reads `options.ini` and `game-dir.txt` (accepting either folder or full path to `game_scarlett_master.exe`), resolves saves from `options.ini` `data_dir` or `%LOCALAPPDATA%\larp\data`, and launches `bandaid.exe` directly with `LARP_MFG_UNLOCKER_DLL=<mods>\story-coop.dll` (bypassing Bandaid's `scripts\launch.ps1`, which strips `LARP_*`).
+- **Packaging (`kit/package-kits.ps1`):** added `-OutDir` and `-VersionTag` parameters so release builds can be staged into separate directories without overwriting an active `Host-Kit`.
+
+---
+
 # Handoff: Story Co-op 0.9.4
 
 ## 0.9.4: pause menu stops the world when alone, keeps it running when a friend is connected

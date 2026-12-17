@@ -326,7 +326,7 @@ impl App {
     fn host_and_play(&mut self) {
         if !self.larp_check.is_larp() {
             self.tab = Tab::Settings;
-            self.set_banner(c32(self.pal().bad), "Set your LarpCity folder first (Settings tab).");
+            self.set_banner(c32(self.pal().bad), "Set your runtime folder first (Settings tab).");
             return;
         }
         if let Err(e) = self.settle_last_save() {
@@ -363,14 +363,15 @@ impl App {
                 self.set_banner(
                     c32(self.pal().good),
                     format!(
-                        "Launched LarpCity as {} ({}) — Save: '{}'",
+                        "Launched {} as {} ({}) — Save: '{}'",
+                        self.larp_check.runtime.label(),
                         self.cfg.name,
                         self.cfg.character.to_uppercase(),
                         title
                     ),
                 );
             }
-            Err(e) => self.set_banner(c32(self.pal().bad), format!("Failed to launch LarpCity: {e}")),
+            Err(e) => self.set_banner(c32(self.pal().bad), format!("Failed to launch {}: {e}", self.larp_check.runtime.label())),
         }
     }
 
@@ -394,7 +395,7 @@ impl App {
     fn join_host(&mut self) {
         if !self.larp_check.is_larp() {
             self.tab = Tab::Settings;
-            self.set_banner(c32(self.pal().bad), "Set your LarpCity folder first (Settings tab).");
+            self.set_banner(c32(self.pal().bad), "Set your runtime folder first (Settings tab).");
             return;
         }
         let ip = self.cfg.host_ip.trim().to_string();
@@ -432,7 +433,8 @@ impl App {
                 install_res.map_err(|e| format!("Save install failed: {e}"))?;
                 story_coop::install_story_coop_dll(&kit_dir, &larp_root)
                     .map_err(|e| format!("Mod install failed: {e}"))?;
-                let _ = tx.send(JoinJobMsg::Status(format!("Launching LarpCity -> {ip}:{port}...")));
+                let rt_name = larp::check(&larp_root).runtime.label();
+                let _ = tx.send(JoinJobMsg::Status(format!("Launching {rt_name} -> {ip}:{port}...")));
                 story_coop::launch_larp(
                     &kit_dir,
                     &larp_root,
@@ -443,7 +445,7 @@ impl App {
                     false,
                     Some(meta.revision),
                 )
-                .map_err(|e| format!("Failed to launch LarpCity: {e}"))?;
+                .map_err(|e| format!("Failed to launch {rt_name}: {e}"))?;
                 Ok(format!(
                     "Connected to {ip}:{port} as {name} — Save '{}' (Rev #{}) synced!",
                     meta.title, meta.revision
@@ -554,12 +556,12 @@ impl App {
                     ui.label(RichText::new(save_label).size(12.5).color(c32(p.muted)));
 
                     ui.label(RichText::new("|").color(c32(p.line)));
-                    let larp_txt = if self.larp_check.is_larp() {
-                        ("LarpCity OK", c32(p.good))
+                    let (larp_txt, larp_col) = if self.larp_check.is_larp() {
+                        (format!("{} OK", self.larp_check.runtime.label()), c32(p.good))
                     } else {
-                        ("Set LarpCity folder in Settings", c32(p.warn))
+                        ("Set runtime folder in Settings".into(), c32(p.warn))
                     };
-                    ui.label(RichText::new(larp_txt.0).size(12.5).color(larp_txt.1));
+                    ui.label(RichText::new(larp_txt).size(12.5).color(larp_col));
 
                     ui.with_layout(Layout::right_to_left(Align::Center), |ui| {
                         ui.label(RichText::new(format!("Story Co-op v{COOP_VERSION} · GTA VI 1.0.2.1")).size(12.0).color(c32(p.faint)));
@@ -704,7 +706,7 @@ impl App {
                         });
                         ui.end_row();
 
-                        ui.label(RichText::new("LarpCity preset").color(c32(p.silver)));
+                        ui.label(RichText::new("Console preset").color(c32(p.silver)));
                         ui.horizontal(|ui| {
                             if chip(ui, p, self.cfg.console == Console::SeriesX, "Xbox Series X").clicked() {
                                 self.cfg.console = Console::SeriesX;
@@ -880,7 +882,7 @@ impl App {
                 ui.set_width(left_w);
                 ui.label(RichText::new("Join Friend's Story").size(26.0).strong().color(c32(p.ink)));
                 ui.label(
-                    RichText::new("Downloads your Host's exact shared savegame (SHA-256 verified), keeps your own settings, and launches LarpCity.")
+                    RichText::new("Downloads your Host's exact shared savegame (SHA-256 verified), keeps your own settings, and launches the game.")
                         .size(13.5)
                         .color(c32(p.muted)),
                 );
@@ -940,7 +942,7 @@ impl App {
                         }
                         ui.end_row();
 
-                        ui.label(RichText::new("LarpCity preset").color(c32(p.silver)));
+                        ui.label(RichText::new("Console preset").color(c32(p.silver)));
                         ui.horizontal(|ui| {
                             if chip(ui, p, self.cfg.console == Console::SeriesS, "Xbox Series S").clicked() {
                                 self.cfg.console = Console::SeriesS;
@@ -1414,18 +1416,24 @@ impl App {
         ui.add_space(12.0);
 
         card(ui, p, |ui| {
-            ui.label(RichText::new("LARPCITY INSTALL").size(11.5).strong().color(c32(p.accent_text)));
+            ui.label(
+                RichText::new("RUNTIME INSTALL (LarpCity / larp-more-better / VODKA / Nerr / Bandaid)")
+                    .size(11.5)
+                    .strong()
+                    .color(c32(p.accent_text)),
+            );
             ui.add_space(6.0);
             let mut larp_str = self.cfg.larp_root.to_string_lossy().into_owned();
             ui.horizontal(|ui| {
                 if ui.add(egui::TextEdit::singleline(&mut larp_str).desired_width(440.0)).changed() {
-                    self.cfg.larp_root = PathBuf::from(larp_str.trim());
+                    let typed = PathBuf::from(larp_str.trim());
+                    self.cfg.larp_root = larp::root_of(&typed);
                     self.save_cfg();
                     self.refresh_catalog();
                 }
                 if pill_btn(ui, p, "Browse...", false).clicked() {
                     if let Some(dir) = rfd::FileDialog::new().pick_folder() {
-                        self.cfg.larp_root = dir;
+                        self.cfg.larp_root = larp::root_of(&dir);
                         self.save_cfg();
                         self.refresh_catalog();
                     }
@@ -1435,19 +1443,31 @@ impl App {
                         self.cfg.larp_root = found;
                         self.save_cfg();
                         self.refresh_catalog();
-                        self.set_banner(c32(p.good), format!("Found LarpCity at {}", self.cfg.larp_root.display()));
+                        self.set_banner(
+                            c32(p.good),
+                            format!("Found {} at {}", self.larp_check.runtime.label(), self.cfg.larp_root.display()),
+                        );
                     } else {
-                        self.set_banner(c32(p.warn), "Could not auto-detect LarpCity; click Browse.");
+                        self.set_banner(c32(p.warn), "Could not auto-detect a runtime folder; click Browse.");
                     }
                 }
             });
             ui.add_space(8.0);
             ui.horizontal_wrapped(|ui| {
-                check_pill(ui, p, self.larp_check.has_exe, "bin\\larp.exe");
+                check_pill(ui, p, self.larp_check.is_larp(), self.larp_check.runtime.label());
+                check_pill(ui, p, self.larp_check.has_exe, self.larp_check.runtime.exe_label());
                 check_pill(ui, p, self.larp_check.game_ok, "game_scarlett_master.exe");
                 check_pill(ui, p, self.kit_dir.join("mods").join("story-coop.dll").is_file(), "mods\\story-coop.dll");
                 check_pill(ui, p, self.has_server_exe, "story-coop-server.exe");
             });
+            if self.larp_check.is_larp() && self.larp_check.runtime == larp::RuntimeKind::Bandaid {
+                ui.add_space(6.0);
+                ui.label(
+                    RichText::new("Bandaid detected — Story Co-op launches bandaid.exe directly and loads story-coop.dll via LARP_MFG_UNLOCKER_DLL.")
+                        .size(12.0)
+                        .color(c32(p.muted)),
+                );
+            }
         });
 
         ui.add_space(12.0);

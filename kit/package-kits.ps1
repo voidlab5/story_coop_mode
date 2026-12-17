@@ -4,11 +4,16 @@
     dist/Friend-Kit/
     dist/StoryCoop-Friend-Kit.zip
 #>
+param(
+    [string]$OutDir = '',
+    [string]$VersionTag = ''
+)
 $ErrorActionPreference = 'Stop'
 $Root = Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path)
 $Target = Join-Path $Root 'target\release'
 $Kit = Join-Path $Root 'kit'
-$Dist = Join-Path $Root 'dist'
+$Dist = if ([string]::IsNullOrWhiteSpace($OutDir)) { Join-Path $Root 'dist' } elseif ([IO.Path]::IsPathRooted($OutDir)) { $OutDir } else { Join-Path $Root $OutDir }
+New-Item -ItemType Directory -Path $Dist -Force | Out-Null
 $HostKit = Join-Path $Dist 'Host-Kit'
 $FriendKit = Join-Path $Dist 'Friend-Kit'
 
@@ -35,7 +40,7 @@ Copy-Item $LauncherSrc (Join-Path $HostKit 'StoryCoop-Launcher.exe') -Force
 Copy-Item $DllSrc (Join-Path $HostKit 'mods\story-coop.dll') -Force
 Copy-Item $SrvSrc (Join-Path $HostKit 'story-coop-server.exe') -Force
 if (Test-Path $Locations) { Copy-Item $Locations (Join-Path $HostKit 'presets\locations.tsv') -Force }
-if (-not (Test-Path (Join-Path $HostKit 'shared-save'))) { Copy-Item $SharedSave (Join-Path $HostKit 'shared-save') -Recurse }
+if (-not (Test-Path (Join-Path $HostKit 'shared-save')) -and (Test-Path $SharedSave)) { Copy-Item $SharedSave (Join-Path $HostKit 'shared-save') -Recurse }
 foreach ($f in @('Host-StoryCoop.cmd','Host-StoryCoop.ps1','Restore-Personal-Saves.cmd','Restore-Personal-Saves.ps1','STORY-COOP-README.md')) {
     Copy-Item (Join-Path $Kit $f) (Join-Path $HostKit $f) -Force
 }
@@ -49,13 +54,15 @@ foreach ($f in @('Join-StoryCoop.cmd','Join-StoryCoop.ps1','Restore-Personal-Sav
     Copy-Item (Join-Path $Kit $f) (Join-Path $FriendKit $f) -Force
 }
 
+$ZipSuffix = if ([string]::IsNullOrWhiteSpace($VersionTag)) { '' } else { "-$VersionTag" }
+
 # Zip Friend-Kit for easy sharing
-$FriendZip = Join-Path $Dist 'StoryCoop-Friend-Kit.zip'
+$FriendZip = Join-Path $Dist "StoryCoop-Friend-Kit$ZipSuffix.zip"
 if (Test-Path $FriendZip) { Remove-Item $FriendZip -Force }
 Compress-Archive -Path (Join-Path $FriendKit '*') -DestinationPath $FriendZip -Force
 
 # Zip a clean Host-Kit for public sharing (no personal saves, logs, launcher state, or live password)
-$HostZip = Join-Path $Dist 'StoryCoop-Host-Kit.zip'
+$HostZip = Join-Path $Dist "StoryCoop-Host-Kit$ZipSuffix.zip"
 $HostStage = Join-Path $Dist '.host-kit-stage'
 if (Test-Path $HostStage) { Remove-Item $HostStage -Recurse -Force }
 New-Item -ItemType Directory -Path (Join-Path $HostStage 'mods') -Force | Out-Null
