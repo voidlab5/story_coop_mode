@@ -5,7 +5,6 @@ members = [
     "crates/revived-net",
     "client",
     "server",
-    "bot",
 ]
 
 [workspace.package]

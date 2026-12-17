@@ -1,9 +1,10 @@
 /target/
 /launcher/target/
 /dist/
+/shared-save/
 *.zip
 *.tar.gz
-# Never commit game files, extracted images, screenshots or raw logs (CLAUDE.md).
+# Never commit game files, extracted images, screenshots or raw logs.
 *.log
 *.jsonl
 *.png
@@ -20,11 +21,7 @@
 *.sav
 /dump/
 /captures/
-# Exception (A85): the tester's own original icon pack ("ReVIved / Online play"), not game art.
+# In-game name-tag icon pack and launcher logo (original artwork, not game art).
 !client/src/overlay/nametags/icons/*.png
-# Exception (A120): the launcher's own neon palm logo, not game art.
 !launcher/assets/*.png
-# Branding: the banner, social preview and launcher-window screenshots with made-up data (A127; no game images)
-!docs/branding/*.png
-!docs/branding/screenshots/*.png
 __pycache__/

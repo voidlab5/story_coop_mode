@@ -1,3 +1,0 @@
-on respawned shot away
-on back shot back
-on end shot end

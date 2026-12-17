@@ -118,8 +118,8 @@ Pop-Location
 | `launcher/` | `StoryCoop-Launcher.exe` — GUI launcher for host & friend (save picker, safe backups, server management) |
 | `crates/revived-proto` | Shared wire protocol (`Event`, `PlayerState`, `AmbientEntity`, `Story` sync) |
 | `crates/revived-net` | UDP/TCP networking, reliability, clock sync, and safe archive path checks |
-| `kit/` | Packaging script (`package-kits.ps1`), CLI launchers, server template, and kit README |
-| `tools/` | Diagnostics (`diagnose/compare_worlds.py`), teleport presets, native references |
+| `kit/` | Packaging script (`package-kits.ps1`), CLI launchers, teleport presets (`locations.tsv`), server template, and kit README |
+| `tools/diagnose/` | World log diagnostics (`compare_worlds.py`, `log_digest.py`) |
 | `HANDOFF.md` | Release changelog and engineering notes (`0.9.0` – `0.9.4`) |
 
 ---

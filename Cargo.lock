@@ -81,13 +81,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "revived-bot"
-version = "0.9.4"
-dependencies = [
- "revived-net",
-]
-
-[[package]]
 name = "revived-net"
 version = "0.9.4"
 dependencies = [

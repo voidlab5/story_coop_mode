@@ -15,7 +15,7 @@ $FriendKit = Join-Path $Dist 'Friend-Kit'
 $DllSrc = Join-Path $Target 'revived.dll'
 $SrvSrc = Join-Path $Target 'revived-server.exe'
 $LauncherSrc = Join-Path $Root 'launcher\target\release\story-coop-launcher.exe'
-$Locations = Join-Path $Root 'tools\tester-release\locations.tsv'
+$Locations = Join-Path $Kit 'locations.tsv'
 $SharedSave = Join-Path $Root 'shared-save'
 
 if (-not (Test-Path $DllSrc)) { throw "Missing release DLL: $DllSrc" }
